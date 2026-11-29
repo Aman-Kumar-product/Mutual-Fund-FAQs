@@ -2,76 +2,76 @@
 
 3Y annualised
 
-+0.62% 1D
++2.80% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 27 Nov 2023 | ₹19.29 |
-| 14 Dec 2023 | ₹19.51 |
-| 01 Jan 2024 | ₹19.93 |
-| 18 Jan 2024 | ₹19.54 |
-| 07 Feb 2024 | ₹19.56 |
-| 27 Feb 2024 | ₹19.35 |
-| 17 Mar 2024 | ₹20.49 |
-| 07 Apr 2024 | ₹22.23 |
-| 28 Apr 2024 | ₹22.74 |
-| 16 May 2024 | ₹22.87 |
-| 05 Jun 2024 | ₹22.70 |
-| 25 Jun 2024 | ₹22.36 |
-| 10 Jul 2024 | ₹22.75 |
-| 30 Jul 2024 | ₹21.69 |
-| 18 Aug 2024 | ₹22.32 |
-| 03 Sep 2024 | ₹22.10 |
-| 22 Sep 2024 | ₹23.22 |
-| 10 Oct 2024 | ₹23.45 |
-| 28 Oct 2024 | ₹24.46 |
-| 18 Nov 2024 | ₹23.51 |
-| 05 Dec 2024 | ₹23.63 |
-| 23 Dec 2024 | ₹23.52 |
-| 12 Jan 2025 | ₹24.43 |
-| 28 Jan 2025 | ₹25.07 |
-| 16 Feb 2025 | ₹26.48 |
-| 06 Mar 2025 | ₹26.67 |
-| 26 Mar 2025 | ₹27.25 |
-| 16 Apr 2025 | ₹29.33 |
-| 07 May 2025 | ₹29.88 |
-| 26 May 2025 | ₹29.34 |
-| 11 Jun 2025 | ₹30.03 |
-| 29 Jun 2025 | ₹29.51 |
-| 16 Jul 2025 | ₹29.95 |
-| 03 Aug 2025 | ₹30.75 |
-| 21 Aug 2025 | ₹30.49 |
-| 09 Sep 2025 | ₹33.56 |
-| 28 Sep 2025 | ₹35.44 |
-| 15 Oct 2025 | ₹38.91 |
-| 06 Nov 2025 | ₹36.90 |
-| 24 Nov 2025 | ₹38.18 |
-| 10 Dec 2025 | ₹39.51 |
-| 30 Dec 2025 | ₹40.66 |
-| 18 Jan 2026 | ₹44.57 |
-| 04 Feb 2026 | ₹46.45 |
-| 23 Feb 2026 | ₹48.50 |
-| 12 Mar 2026 | ₹48.20 |
-| 31 Mar 2026 | ₹45.63 |
-| 21 Apr 2026 | ₹46.17 |
-| 10 May 2026 | ₹45.52 |
-| 28 May 2026 | ₹47.53 |
-| 14 Jun 2026 | ₹45.89 |
-| 02 Jul 2026 | ₹44.47 |
-| 20 Jul 2026 | ₹43.48 |
-| 06 Aug 2026 | ₹45.60 |
-| 24 Aug 2026 | ₹49.03 |
-| 10 Sep 2026 | ₹46.20 |
-| 29 Sep 2026 | ₹44.96 |
-| 20 Oct 2026 | ₹43.57 |
-| 04 Nov 2026 | ₹43.62 |
-| 25 Nov 2026 | ₹37.27 |
+| 28 Nov 2023 | ₹19.54 |
+| 17 Dec 2023 | ₹19.35 |
+| 02 Jan 2024 | ₹19.76 |
+| 22 Jan 2024 | ₹19.56 |
+| 08 Feb 2024 | ₹19.57 |
+| 28 Feb 2024 | ₹19.44 |
+| 18 Mar 2024 | ₹20.48 |
+| 09 Apr 2024 | ₹22.39 |
+| 29 Apr 2024 | ₹22.51 |
+| 20 May 2024 | ₹23.19 |
+| 06 Jun 2024 | ₹22.55 |
+| 26 Jun 2024 | ₹22.28 |
+| 11 Jul 2024 | ₹22.85 |
+| 31 Jul 2024 | ₹21.81 |
+| 19 Aug 2024 | ₹22.41 |
+| 04 Sep 2024 | ₹22.37 |
+| 23 Sep 2024 | ₹23.27 |
+| 13 Oct 2024 | ₹23.61 |
+| 29 Oct 2024 | ₹24.71 |
+| 20 Nov 2024 | ₹23.83 |
+| 08 Dec 2024 | ₹23.74 |
+| 25 Dec 2024 | ₹23.64 |
+| 13 Jan 2025 | ₹24.38 |
+| 29 Jan 2025 | ₹25.15 |
+| 17 Feb 2025 | ₹26.59 |
+| 09 Mar 2025 | ₹26.64 |
+| 27 Mar 2025 | ₹27.45 |
+| 20 Apr 2025 | ₹29.89 |
+| 08 May 2025 | ₹29.89 |
+| 27 May 2025 | ₹29.55 |
+| 12 Jun 2025 | ₹30.65 |
+| 30 Jun 2025 | ₹29.95 |
+| 17 Jul 2025 | ₹30.19 |
+| 04 Aug 2025 | ₹30.85 |
+| 24 Aug 2025 | ₹30.82 |
+| 10 Sep 2025 | ₹33.45 |
+| 29 Sep 2025 | ₹35.50 |
+| 16 Oct 2025 | ₹39.92 |
+| 09 Nov 2025 | ₹37.56 |
+| 25 Nov 2025 | ₹38.47 |
+| 11 Dec 2025 | ₹40.43 |
+| 31 Dec 2025 | ₹40.81 |
+| 19 Jan 2026 | ₹46.35 |
+| 05 Feb 2026 | ₹46.27 |
+| 24 Feb 2026 | ₹48.65 |
+| 15 Mar 2026 | ₹46.99 |
+| 01 Apr 2026 | ₹44.55 |
+| 22 Apr 2026 | ₹45.84 |
+| 11 May 2026 | ₹45.96 |
+| 30 May 2026 | ₹47.53 |
+| 15 Jun 2026 | ₹45.85 |
+| 05 Jul 2026 | ₹44.15 |
+| 21 Jul 2026 | ₹44.05 |
+| 09 Aug 2026 | ₹46.07 |
+| 25 Aug 2026 | ₹48.86 |
+| 14 Sep 2026 | ₹45.67 |
+| 30 Sep 2026 | ₹44.87 |
+| 21 Oct 2026 | ₹43.34 |
+| 05 Nov 2026 | ₹42.88 |
+| 26 Nov 2026 | ₹38.32 |
 
-NAV: 26 Nov '26
+NAV: 27 Nov '26
 
-₹37.27
+₹38.32
 
 Min. for SIP
 
@@ -128,7 +128,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +24.7% | +19.4% | +14.6% | +9.3% |
-| Category average (Commodities Gold) | +27.1% | +21.0% | +15.5% | +11.5% |
+| Category average (Commodities Gold) | +27.4% | +21.0% | +15.8% | +11.5% |
 | Rank (Commodities Gold) | 5 | 3 | 3 | -- |
 
 ## Understand terms
@@ -333,7 +333,7 @@ Also manages these schemes
 
 SBI Gold Direct Plan Growth is a Commodities Mutual Fund Scheme launched by SBI Mutual Fund. This scheme was made available to investors on 28 Jun 1987. Viral Chhadva is the Current Fund Manager of SBI Gold Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹12,70,297
 
-SBI Gold Direct Plan Growth is a Commodities Mutual Fund Scheme launched by SBI Mutual Fund. This scheme was made available to investors on 28 Jun 1987. Viral Chhadva is the Current Fund Manager of SBI Gold Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹12,70,297 Cr and the Latest NAV as of 26 Nov 2026 is ₹37.27.
+SBI Gold Direct Plan Growth is a Commodities Mutual Fund Scheme launched by SBI Mutual Fund. This scheme was made available to investors on 28 Jun 1987. Viral Chhadva is the Current Fund Manager of SBI Gold Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹12,70,297 Cr and the Latest NAV as of 27 Nov 2026 is ₹38.32.
 The SBI Gold Direct Plan Growth is rated High risk. Exit load of 1% if redeemed within 15 days.
 
 ...Read more
@@ -400,13 +400,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for SBI Gold Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of SBI Gold Direct Plan Growth is 0.20% as of 27 Nov 2026...
+The Expense Ratio of SBI Gold Direct Plan Growth is 0.20% as of 29 Nov 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of SBI Gold Direct Plan Growth is ₹16,744.49Cr as of 27 Nov 2026.
+of SBI Gold Direct Plan Growth is ₹16,744.49Cr as of 29 Nov 2026.
 
 ###
 
@@ -423,7 +423,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of SBI Gold Direct Plan Growth is ₹37.27 as of 26 Nov 2026.
+The NAV of SBI Gold Direct Plan Growth is ₹38.32 as of 27 Nov 2026.
 
 ###
 

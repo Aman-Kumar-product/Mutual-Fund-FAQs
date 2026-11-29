@@ -1,77 +1,77 @@
-+1012345678970123456789.5012345678950123456789%
++1012345678970123456789.1012345678960123456789%
 
 3Y annualised
 
--0.29% 1D
+-0.95% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 27 Nov 2023 | ₹177.98 |
-| 14 Dec 2023 | ₹191.79 |
-| 02 Jan 2024 | ₹193.34 |
-| 22 Jan 2024 | ₹193.85 |
-| 08 Feb 2024 | ₹198.82 |
-| 27 Feb 2024 | ₹203.82 |
-| 17 Mar 2024 | ₹203.35 |
-| 04 Apr 2024 | ₹210.51 |
-| 24 Apr 2024 | ₹213.32 |
-| 14 May 2024 | ₹214.28 |
-| 02 Jun 2024 | ₹224.04 |
-| 20 Jun 2024 | ₹232.11 |
-| 08 Jul 2024 | ₹237.64 |
-| 28 Jul 2024 | ₹240.17 |
-| 13 Aug 2024 | ₹234.52 |
-| 02 Sep 2024 | ₹245.82 |
-| 18 Sep 2024 | ₹249.97 |
-| 08 Oct 2024 | ₹247.97 |
-| 24 Oct 2024 | ₹243.91 |
-| 13 Nov 2024 | ₹240.25 |
-| 03 Dec 2024 | ₹248.01 |
-| 22 Dec 2024 | ₹242.26 |
-| 08 Jan 2025 | ₹240.13 |
-| 27 Jan 2025 | ₹232.71 |
-| 12 Feb 2025 | ₹234.82 |
-| 04 Mar 2025 | ₹230.18 |
-| 23 Mar 2025 | ₹243.42 |
-| 10 Apr 2025 | ₹237.42 |
-| 01 May 2025 | ₹250.21 |
-| 20 May 2025 | ₹255.41 |
-| 05 Jun 2025 | ₹256.76 |
-| 24 Jun 2025 | ₹260.10 |
-| 10 Jul 2025 | ₹260.60 |
-| 29 Jul 2025 | ₹259.08 |
-| 17 Aug 2025 | ₹262.95 |
-| 04 Sep 2025 | ₹263.06 |
-| 22 Sep 2025 | ₹268.53 |
-| 12 Oct 2025 | ₹268.64 |
-| 30 Oct 2025 | ₹271.14 |
-| 19 Nov 2025 | ₹273.88 |
-| 07 Dec 2025 | ₹270.53 |
-| 25 Dec 2025 | ₹270.34 |
-| 12 Jan 2026 | ₹271.92 |
-| 02 Feb 2026 | ₹270.94 |
-| 18 Feb 2026 | ₹273.00 |
-| 10 Mar 2026 | ₹256.11 |
-| 29 Mar 2026 | ₹238.13 |
-| 19 Apr 2026 | ₹261.06 |
-| 06 May 2026 | ₹259.60 |
-| 25 May 2026 | ₹254.94 |
-| 11 Jun 2026 | ₹255.70 |
-| 01 Jul 2026 | ₹265.88 |
-| 19 Jul 2026 | ₹266.76 |
-| 05 Aug 2026 | ₹271.90 |
-| 23 Aug 2026 | ₹269.93 |
-| 09 Sep 2026 | ₹264.13 |
-| 28 Sep 2026 | ₹256.79 |
-| 18 Oct 2026 | ₹258.57 |
-| 04 Nov 2026 | ₹273.52 |
-| 25 Nov 2026 | ₹288.34 |
+| 28 Nov 2023 | ₹179.78 |
+| 17 Dec 2023 | ₹191.50 |
+| 03 Jan 2024 | ₹194.77 |
+| 23 Jan 2024 | ₹195.58 |
+| 11 Feb 2024 | ₹197.66 |
+| 28 Feb 2024 | ₹203.70 |
+| 18 Mar 2024 | ₹202.22 |
+| 07 Apr 2024 | ₹211.41 |
+| 25 Apr 2024 | ₹212.75 |
+| 15 May 2024 | ₹216.66 |
+| 03 Jun 2024 | ₹213.65 |
+| 23 Jun 2024 | ₹232.60 |
+| 09 Jul 2024 | ₹237.09 |
+| 29 Jul 2024 | ₹240.11 |
+| 15 Aug 2024 | ₹237.84 |
+| 03 Sep 2024 | ₹246.07 |
+| 19 Sep 2024 | ₹252.93 |
+| 09 Oct 2024 | ₹248.59 |
+| 27 Oct 2024 | ₹244.63 |
+| 17 Nov 2024 | ₹239.86 |
+| 04 Dec 2024 | ₹249.40 |
+| 23 Dec 2024 | ₹241.99 |
+| 09 Jan 2025 | ₹237.64 |
+| 28 Jan 2025 | ₹234.73 |
+| 13 Feb 2025 | ₹233.00 |
+| 05 Mar 2025 | ₹232.13 |
+| 24 Mar 2025 | ₹243.42 |
+| 14 Apr 2025 | ₹242.09 |
+| 04 May 2025 | ₹250.74 |
+| 21 May 2025 | ₹254.43 |
+| 08 Jun 2025 | ₹258.46 |
+| 25 Jun 2025 | ₹261.93 |
+| 13 Jul 2025 | ₹261.06 |
+| 30 Jul 2025 | ₹258.40 |
+| 18 Aug 2025 | ₹264.23 |
+| 07 Sep 2025 | ₹263.89 |
+| 23 Sep 2025 | ₹267.81 |
+| 13 Oct 2025 | ₹267.43 |
+| 02 Nov 2025 | ₹272.00 |
+| 20 Nov 2025 | ₹272.35 |
+| 08 Dec 2025 | ₹269.71 |
+| 28 Dec 2025 | ₹269.40 |
+| 13 Jan 2026 | ₹271.49 |
+| 03 Feb 2026 | ₹271.79 |
+| 19 Feb 2026 | ₹274.18 |
+| 11 Mar 2026 | ₹252.75 |
+| 30 Mar 2026 | ₹238.13 |
+| 20 Apr 2026 | ₹263.41 |
+| 07 May 2026 | ₹257.36 |
+| 26 May 2026 | ₹255.36 |
+| 14 Jun 2026 | ₹258.24 |
+| 02 Jul 2026 | ₹266.57 |
+| 20 Jul 2026 | ₹267.33 |
+| 06 Aug 2026 | ₹271.46 |
+| 24 Aug 2026 | ₹271.29 |
+| 10 Sep 2026 | ₹263.31 |
+| 29 Sep 2026 | ₹256.26 |
+| 20 Oct 2026 | ₹255.68 |
+| 05 Nov 2026 | ₹277.68 |
+| 26 Nov 2026 | ₹285.61 |
 
-NAV: 26 Nov '26
+NAV: 27 Nov '26
 
-₹288.34
+₹285.61
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,304 | | +8.67% |
-| 3 years | ₹3,600 | ₹4,252 | | +18.11% |
-| 5 years | ₹6,000 | ₹9,096 | | +51.60% |
-| 10 years | ₹12,000 | ₹30,404 | | +153.37% |
+| 1 year | ₹1,200 | ₹1,293 | | +7.75% |
+| 3 years | ₹3,600 | ₹4,212 | | +17.00% |
+| 5 years | ₹6,000 | ₹9,007 | | +50.12% |
+| 10 years | ₹12,000 | ₹30,098 | | +150.82% |
 
 ## Holdings (33)
 
@@ -170,9 +170,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +17.6% | +19.2% | +16.4% | +15.2% |
-| Category average (Equity Focused) | +13.7% | +11.9% | +15.2% | +15.1% |
-| Rank (Equity Focused) | 3 | 1 | 4 | -- |
+| Fund returns | +17.2% | +18.9% | +16.3% | +15.1% |
+| Category average (Equity Focused) | +13.8% | +12.6% | +15.1% | +15.1% |
+| Rank (Equity Focused) | 3 | 1 | 3 | -- |
 
 ## Understand terms
 
@@ -228,11 +228,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Focused Fund Direct Growth](/mutual-funds/invesco-india-focused-fund-direct-growth) | +16.89% | +22.63% | 6,486.06 |
-| | [ICICI Prudential Focused Fund Direct Growth](/mutual-funds/icici-prudential-focused-fund-direct-growth) | +4.31% | +18.63% | 17,247.77 |
-| | [HDFC Focused Fund Direct Growth](/mutual-funds/hdfc-focused-fund-direct-growth) | +5.40% | +17.55% | 26,955.90 |
+| | [Invesco India Focused Fund Direct Growth](/mutual-funds/invesco-india-focused-fund-direct-growth) | +17.18% | +22.73% | 6,486.06 |
+| | [ICICI Prudential Focused Fund Direct Growth](/mutual-funds/icici-prudential-focused-fund-direct-growth) | +3.29% | +18.24% | 17,247.77 |
+| | [HDFC Focused Fund Direct Growth](/mutual-funds/hdfc-focused-fund-direct-growth) | +4.49% | +17.16% | 26,955.90 |
+| | [ITI Focused Fund Direct Growth](/mutual-funds/iti-focused-fund-direct-growth) | +5.66% | +15.92% | 594.40 |
 | | [SBI Focused Fund Direct Plan Growth](/mutual-funds/sbi-focused-fund-direct-plan-growth) | +8.64% | +15.91% | 50,423.05 |
-| | [ITI Focused Fund Direct Growth](/mutual-funds/iti-focused-fund-direct-growth) | +5.42% | +15.88% | 594.40 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-focused-fund-direct-growth) | | | | |
@@ -355,7 +355,7 @@ Also manages these schemes
 
 HDFC Focused Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Focused Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,6
 
-HDFC Focused Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Focused Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 26 Nov 2026 is ₹288.34.
+HDFC Focused Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Focused Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 27 Nov 2026 is ₹285.61.
 The HDFC Focused Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 
 ...Read more
@@ -420,7 +420,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Focused Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 15.20% since its inception.
+The HDFC Focused Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 15.11% since its inception.
 
 ###
 
@@ -428,13 +428,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Focused Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Focused Fund Direct Growth is 0.61% as of 27 Nov 2026...
+The Expense Ratio of HDFC Focused Fund Direct Growth is 0.61% as of 29 Nov 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Focused Fund Direct Growth is ₹26,955.90Cr as of 27 Nov 2026.
+of HDFC Focused Fund Direct Growth is ₹26,955.90Cr as of 29 Nov 2026.
 
 ###
 
@@ -451,7 +451,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Focused Fund Direct Growth is ₹288.34 as of 26 Nov 2026.
+The NAV of HDFC Focused Fund Direct Growth is ₹285.61 as of 27 Nov 2026.
 
 ###
 

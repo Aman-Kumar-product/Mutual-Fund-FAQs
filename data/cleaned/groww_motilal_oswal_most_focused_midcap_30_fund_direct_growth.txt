@@ -1,77 +1,77 @@
-+1012345678970123456789.0012345678900123456789%
++1012345678960123456789.5012345678910123456789%
 
 3Y annualised
 
-+0.05% 1D
+-0.21% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 03 Dec 2023 | ₹77.29 |
-| 20 Dec 2023 | ₹79.35 |
-| 08 Jan 2024 | ₹82.45 |
-| 29 Jan 2024 | ₹82.65 |
-| 14 Feb 2024 | ₹85.24 |
-| 04 Mar 2024 | ₹86.93 |
-| 21 Mar 2024 | ₹86.76 |
-| 11 Apr 2024 | ₹91.95 |
-| 01 May 2024 | ₹94.08 |
-| 21 May 2024 | ₹95.20 |
-| 06 Jun 2024 | ₹100.23 |
-| 26 Jun 2024 | ₹107.26 |
-| 14 Jul 2024 | ₹111.49 |
-| 01 Aug 2024 | ₹112.69 |
-| 20 Aug 2024 | ₹113.82 |
-| 08 Sep 2024 | ₹116.97 |
-| 24 Sep 2024 | ₹122.06 |
-| 14 Oct 2024 | ₹124.83 |
-| 30 Oct 2024 | ₹117.15 |
-| 21 Nov 2024 | ₹119.65 |
-| 10 Dec 2024 | ₹129.24 |
-| 29 Dec 2024 | ₹128.54 |
-| 15 Jan 2025 | ₹115.64 |
-| 02 Feb 2025 | ₹110.14 |
-| 19 Feb 2025 | ₹106.42 |
-| 10 Mar 2025 | ₹102.01 |
-| 30 Mar 2025 | ₹105.80 |
-| 20 Apr 2025 | ₹105.58 |
-| 08 May 2025 | ₹108.79 |
-| 26 May 2025 | ₹113.54 |
-| 12 Jun 2025 | ₹114.51 |
-| 30 Jun 2025 | ₹119.81 |
-| 17 Jul 2025 | ₹117.83 |
-| 04 Aug 2025 | ₹117.75 |
-| 24 Aug 2025 | ₹120.05 |
-| 10 Sep 2025 | ₹120.40 |
-| 29 Sep 2025 | ₹113.28 |
-| 16 Oct 2025 | ₹120.18 |
-| 09 Nov 2025 | ₹117.46 |
-| 25 Nov 2025 | ₹118.93 |
-| 14 Dec 2025 | ₹115.66 |
-| 01 Jan 2026 | ₹114.63 |
-| 20 Jan 2026 | ₹107.91 |
-| 09 Feb 2026 | ₹110.21 |
-| 25 Feb 2026 | ₹103.60 |
-| 17 Mar 2026 | ₹99.44 |
-| 06 Apr 2026 | ₹98.40 |
-| 26 Apr 2026 | ₹105.38 |
-| 13 May 2026 | ₹104.84 |
-| 02 Jun 2026 | ₹104.12 |
-| 18 Jun 2026 | ₹109.03 |
-| 08 Jul 2026 | ₹111.21 |
-| 26 Jul 2026 | ₹113.80 |
-| 12 Aug 2026 | ₹121.33 |
-| 30 Aug 2026 | ₹123.44 |
-| 17 Sep 2026 | ₹120.03 |
-| 06 Oct 2026 | ₹116.40 |
-| 26 Oct 2026 | ₹110.80 |
-| 12 Nov 2026 | ₹123.07 |
-| 02 Dec 2026 | ₹122.55 |
+| 04 Dec 2023 | ₹77.39 |
+| 21 Dec 2023 | ₹80.62 |
+| 09 Jan 2024 | ₹82.93 |
+| 30 Jan 2024 | ₹83.60 |
+| 15 Feb 2024 | ₹86.03 |
+| 05 Mar 2024 | ₹87.22 |
+| 25 Mar 2024 | ₹88.20 |
+| 14 Apr 2024 | ₹90.62 |
+| 02 May 2024 | ₹93.53 |
+| 22 May 2024 | ₹96.51 |
+| 09 Jun 2024 | ₹99.86 |
+| 27 Jun 2024 | ₹108.31 |
+| 15 Jul 2024 | ₹111.37 |
+| 04 Aug 2024 | ₹109.66 |
+| 21 Aug 2024 | ₹115.23 |
+| 09 Sep 2024 | ₹118.43 |
+| 25 Sep 2024 | ₹121.31 |
+| 15 Oct 2024 | ₹124.13 |
+| 03 Nov 2024 | ₹117.07 |
+| 24 Nov 2024 | ₹120.95 |
+| 11 Dec 2024 | ₹129.21 |
+| 30 Dec 2024 | ₹128.27 |
+| 16 Jan 2025 | ₹114.94 |
+| 03 Feb 2025 | ₹111.47 |
+| 20 Feb 2025 | ₹105.09 |
+| 11 Mar 2025 | ₹101.44 |
+| 31 Mar 2025 | ₹104.34 |
+| 21 Apr 2025 | ₹106.39 |
+| 11 May 2025 | ₹112.61 |
+| 27 May 2025 | ₹113.88 |
+| 15 Jun 2025 | ₹115.52 |
+| 01 Jul 2025 | ₹120.40 |
+| 20 Jul 2025 | ₹119.06 |
+| 05 Aug 2025 | ₹116.09 |
+| 25 Aug 2025 | ₹118.25 |
+| 11 Sep 2025 | ₹120.22 |
+| 30 Sep 2025 | ₹114.70 |
+| 19 Oct 2025 | ₹120.28 |
+| 10 Nov 2025 | ₹118.38 |
+| 26 Nov 2025 | ₹118.72 |
+| 15 Dec 2025 | ₹114.91 |
+| 04 Jan 2026 | ₹114.48 |
+| 21 Jan 2026 | ₹107.83 |
+| 10 Feb 2026 | ₹109.46 |
+| 26 Feb 2026 | ₹102.50 |
+| 18 Mar 2026 | ₹96.07 |
+| 07 Apr 2026 | ₹103.29 |
+| 27 Apr 2026 | ₹105.59 |
+| 14 May 2026 | ₹104.73 |
+| 03 Jun 2026 | ₹104.95 |
+| 21 Jun 2026 | ₹109.46 |
+| 09 Jul 2026 | ₹113.64 |
+| 27 Jul 2026 | ₹114.84 |
+| 13 Aug 2026 | ₹120.28 |
+| 31 Aug 2026 | ₹120.45 |
+| 20 Sep 2026 | ₹119.72 |
+| 07 Oct 2026 | ₹113.67 |
+| 27 Oct 2026 | ₹111.14 |
+| 15 Nov 2026 | ₹122.64 |
+| 03 Dec 2026 | ₹122.29 |
 
-NAV: 03 Dec '26
+NAV: 04 Dec '26
 
-₹122.55
+₹122.29
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,339 | | +11.58% |
-| 3 years | ₹3,600 | ₹4,087 | | +13.53% |
-| 5 years | ₹6,000 | ₹9,248 | | +54.13% |
-| 10 years | ₹12,000 | ₹35,523 | | +196.03% |
+| 1 year | ₹1,200 | ₹1,335 | | +11.25% |
+| 3 years | ₹3,600 | ₹4,077 | | +13.25% |
+| 5 years | ₹6,000 | ₹9,224 | | +53.73% |
+| 10 years | ₹12,000 | ₹35,428 | | +195.23% |
 
 ## Holdings (33)
 
@@ -170,7 +170,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +17.0% | +20.1% | +18.4% | +21.7% |
+| Fund returns | +16.5% | +20.0% | +18.4% | +21.6% |
 | Category average (Equity Mid Cap) | +14.6% | +15.7% | +17.3% | +18.4% |
 | Rank (Equity Mid Cap) | 7 | 2 | 5 | -- |
 
@@ -236,11 +236,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-mid-cap-fund-direct-growth) | +14.27% | +23.30% | 15,831.37 |
-| | [HSBC Midcap Fund Direct Growth](/mutual-funds/hsbc-midcap-fund-direct-growth) | +18.91% | +20.23% | 16,771.54 |
-| | [WhiteOak Capital Mid Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth) | +11.28% | +19.03% | 7,785.51 |
-| | [Edelweiss Mid Cap Direct Plan Growth](/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth) | +5.79% | +17.62% | 18,724.52 |
-| | [Nippon India Growth Mid Cap Fund Direct Growth](/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth) | +7.53% | +15.15% | 48,905.07 |
+| | [Invesco India Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-mid-cap-fund-direct-growth) | +14.46% | +22.95% | 15,831.37 |
+| | [HSBC Midcap Fund Direct Growth](/mutual-funds/hsbc-midcap-fund-direct-growth) | +19.44% | +19.76% | 16,771.54 |
+| | [WhiteOak Capital Mid Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth) | +11.37% | +18.46% | 7,785.51 |
+| | [Edelweiss Mid Cap Direct Plan Growth](/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth) | +5.42% | +17.17% | 18,724.52 |
+| | [Nippon India Growth Mid Cap Fund Direct Growth](/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth) | +7.25% | +14.56% | 48,905.07 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/motilal-oswal-most-focused-midcap-30-fund-direct-growth) | | | | |
@@ -615,7 +615,7 @@ Also manages these schemes
 
 Motilal Oswal Midcap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Motilal Oswal Mutual Fund. This scheme was made available to investors on 28 Dec 2009. Ankit Agarwal is the Current Fund Manager of Motilal Oswal Midcap Fund Direct Growth fund. The fund currently has an Asset Under M
 
-Motilal Oswal Midcap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Motilal Oswal Mutual Fund. This scheme was made available to investors on 28 Dec 2009. Ankit Agarwal is the Current Fund Manager of Motilal Oswal Midcap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,56,359 Cr and the Latest NAV as of 03 Dec 2026 is ₹122.55.
+Motilal Oswal Midcap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Motilal Oswal Mutual Fund. This scheme was made available to investors on 28 Dec 2009. Ankit Agarwal is the Current Fund Manager of Motilal Oswal Midcap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,56,359 Cr and the Latest NAV as of 04 Dec 2026 is ₹122.29.
 The Motilal Oswal Midcap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 365 days.
 
 ...Read more
@@ -680,7 +680,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The Motilal Oswal Midcap Fund Direct Growth has been there from 24 Feb 2014 and the average annual returns provided by this fund is 21.66% since its inception.
+The Motilal Oswal Midcap Fund Direct Growth has been there from 24 Feb 2014 and the average annual returns provided by this fund is 21.64% since its inception.
 
 ###
 
@@ -688,13 +688,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Motilal Oswal Midcap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.65% as of 04 Dec 2026...
+The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.65% as of 05 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Motilal Oswal Midcap Fund Direct Growth is ₹39,628.56Cr as of 04 Dec 2026.
+of Motilal Oswal Midcap Fund Direct Growth is ₹39,628.56Cr as of 05 Dec 2026.
 
 ###
 
@@ -711,7 +711,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of Motilal Oswal Midcap Fund Direct Growth is ₹122.55 as of 03 Dec 2026.
+The NAV of Motilal Oswal Midcap Fund Direct Growth is ₹122.29 as of 04 Dec 2026.
 
 ###
 

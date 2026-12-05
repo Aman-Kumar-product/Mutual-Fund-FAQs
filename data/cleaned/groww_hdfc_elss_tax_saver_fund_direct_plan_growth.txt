@@ -1,77 +1,77 @@
-+1012345678930123456789.1012345678990123456789%
++1012345678920123456789.5012345678950123456789%
 
 3Y annualised
 
--0.13% 1D
++0.42% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 03 Dec 2023 | ₹1,115.56 |
-| 20 Dec 2023 | ₹1,138.01 |
-| 08 Jan 2024 | ₹1,173.73 |
-| 29 Jan 2024 | ₹1,182.69 |
-| 14 Feb 2024 | ₹1,223.79 |
-| 04 Mar 2024 | ₹1,251.52 |
-| 21 Mar 2024 | ₹1,234.59 |
-| 11 Apr 2024 | ₹1,263.87 |
-| 01 May 2024 | ₹1,291.43 |
-| 21 May 2024 | ₹1,319.40 |
-| 06 Jun 2024 | ₹1,358.60 |
-| 26 Jun 2024 | ₹1,409.81 |
-| 14 Jul 2024 | ₹1,441.31 |
-| 01 Aug 2024 | ₹1,439.07 |
-| 20 Aug 2024 | ₹1,450.76 |
-| 08 Sep 2024 | ₹1,468.67 |
-| 24 Sep 2024 | ₹1,535.67 |
-| 14 Oct 2024 | ₹1,488.00 |
-| 30 Oct 2024 | ₹1,442.30 |
-| 21 Nov 2024 | ₹1,428.79 |
-| 10 Dec 2024 | ₹1,469.30 |
-| 29 Dec 2024 | ₹1,422.10 |
-| 15 Jan 2025 | ₹1,395.84 |
-| 02 Feb 2025 | ₹1,388.02 |
-| 19 Feb 2025 | ₹1,369.74 |
-| 10 Mar 2025 | ₹1,340.09 |
-| 30 Mar 2025 | ₹1,408.14 |
-| 20 Apr 2025 | ₹1,463.52 |
-| 08 May 2025 | ₹1,439.15 |
-| 26 May 2025 | ₹1,500.36 |
-| 12 Jun 2025 | ₹1,494.90 |
-| 30 Jun 2025 | ₹1,539.09 |
-| 17 Jul 2025 | ₹1,515.55 |
-| 04 Aug 2025 | ₹1,506.84 |
-| 24 Aug 2025 | ₹1,537.89 |
-| 10 Sep 2025 | ₹1,539.37 |
-| 29 Sep 2025 | ₹1,523.82 |
-| 16 Oct 2025 | ₹1,579.28 |
-| 09 Nov 2025 | ₹1,561.27 |
-| 25 Nov 2025 | ₹1,589.03 |
-| 14 Dec 2025 | ₹1,577.76 |
-| 01 Jan 2026 | ₹1,588.68 |
-| 20 Jan 2026 | ₹1,534.84 |
-| 09 Feb 2026 | ₹1,579.49 |
-| 25 Feb 2026 | ₹1,563.50 |
-| 17 Mar 2026 | ₹1,446.86 |
-| 06 Apr 2026 | ₹1,403.99 |
-| 26 Apr 2026 | ₹1,463.41 |
-| 13 May 2026 | ₹1,436.63 |
-| 02 Jun 2026 | ₹1,421.34 |
-| 18 Jun 2026 | ₹1,470.46 |
-| 08 Jul 2026 | ₹1,478.01 |
-| 26 Jul 2026 | ₹1,486.09 |
-| 12 Aug 2026 | ₹1,516.29 |
-| 30 Aug 2026 | ₹1,512.01 |
-| 17 Sep 2026 | ₹1,465.23 |
-| 06 Oct 2026 | ₹1,416.36 |
-| 26 Oct 2026 | ₹1,419.62 |
-| 12 Nov 2026 | ₹1,546.95 |
-| 02 Dec 2026 | ₹1,584.36 |
+| 04 Dec 2023 | ₹1,123.36 |
+| 21 Dec 2023 | ₹1,143.01 |
+| 09 Jan 2024 | ₹1,177.11 |
+| 30 Jan 2024 | ₹1,196.59 |
+| 15 Feb 2024 | ₹1,232.92 |
+| 05 Mar 2024 | ₹1,258.75 |
+| 25 Mar 2024 | ₹1,232.72 |
+| 14 Apr 2024 | ₹1,250.84 |
+| 02 May 2024 | ₹1,285.74 |
+| 22 May 2024 | ₹1,335.79 |
+| 09 Jun 2024 | ₹1,362.76 |
+| 27 Jun 2024 | ₹1,405.18 |
+| 15 Jul 2024 | ₹1,442.15 |
+| 04 Aug 2024 | ₹1,407.30 |
+| 21 Aug 2024 | ₹1,454.00 |
+| 09 Sep 2024 | ₹1,477.64 |
+| 25 Sep 2024 | ₹1,541.79 |
+| 15 Oct 2024 | ₹1,483.33 |
+| 03 Nov 2024 | ₹1,433.29 |
+| 24 Nov 2024 | ₹1,447.03 |
+| 11 Dec 2024 | ₹1,464.52 |
+| 30 Dec 2024 | ₹1,423.70 |
+| 16 Jan 2025 | ₹1,386.13 |
+| 03 Feb 2025 | ₹1,405.94 |
+| 20 Feb 2025 | ₹1,362.24 |
+| 11 Mar 2025 | ₹1,337.13 |
+| 31 Mar 2025 | ₹1,392.16 |
+| 21 Apr 2025 | ₹1,468.14 |
+| 11 May 2025 | ₹1,489.56 |
+| 27 May 2025 | ₹1,495.38 |
+| 15 Jun 2025 | ₹1,509.58 |
+| 01 Jul 2025 | ₹1,535.25 |
+| 20 Jul 2025 | ₹1,524.67 |
+| 05 Aug 2025 | ₹1,501.59 |
+| 25 Aug 2025 | ₹1,524.03 |
+| 11 Sep 2025 | ₹1,546.11 |
+| 30 Sep 2025 | ₹1,535.57 |
+| 19 Oct 2025 | ₹1,584.73 |
+| 10 Nov 2025 | ₹1,567.58 |
+| 26 Nov 2025 | ₹1,587.27 |
+| 15 Dec 2025 | ₹1,565.47 |
+| 04 Jan 2026 | ₹1,590.97 |
+| 21 Jan 2026 | ₹1,540.17 |
+| 10 Feb 2026 | ₹1,582.88 |
+| 26 Feb 2026 | ₹1,544.56 |
+| 18 Mar 2026 | ₹1,401.37 |
+| 07 Apr 2026 | ₹1,457.83 |
+| 27 Apr 2026 | ₹1,452.65 |
+| 14 May 2026 | ₹1,436.33 |
+| 03 Jun 2026 | ₹1,422.13 |
+| 21 Jun 2026 | ₹1,478.06 |
+| 09 Jul 2026 | ₹1,493.49 |
+| 27 Jul 2026 | ₹1,488.21 |
+| 13 Aug 2026 | ₹1,515.16 |
+| 31 Aug 2026 | ₹1,504.52 |
+| 20 Sep 2026 | ₹1,466.86 |
+| 07 Oct 2026 | ₹1,392.88 |
+| 27 Oct 2026 | ₹1,419.89 |
+| 15 Nov 2026 | ₹1,553.50 |
+| 03 Dec 2026 | ₹1,590.96 |
 
-NAV: 03 Dec '26
+NAV: 04 Dec '26
 
-₹1,584.36
+₹1,590.96
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹6,000 | ₹6,397 | | +6.62% |
-| 3 years | ₹18,000 | ₹19,906 | | +10.59% |
-| 5 years | ₹30,000 | ₹41,964 | | +39.88% |
-| 10 years | ₹60,000 | ₹1,31,509 | | +119.18% |
+| 1 year | ₹6,000 | ₹6,421 | | +7.02% |
+| 3 years | ₹18,000 | ₹19,985 | | +11.03% |
+| 5 years | ₹30,000 | ₹42,125 | | +40.42% |
+| 10 years | ₹60,000 | ₹1,32,067 | | +120.11% |
 
 ## Holdings (64)
 
@@ -201,9 +201,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +13.2% | +15.4% | +14.3% | +14.3% |
+| Fund returns | +12.6% | +15.5% | +14.3% | +14.3% |
 | Category average (Equity ELSS) | +12.3% | +12.2% | +14.7% | +17.3% |
-| Rank (Equity ELSS) | 8 | 3 | 18 | -- |
+| Rank (Equity ELSS) | 10 | 3 | 18 | -- |
 
 ## Understand terms
 
@@ -359,7 +359,7 @@ Also manages these schemes
 
 HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Unde
 
-HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 03 Dec 2026 is ₹1,584.36.
+HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹1,590.96.
 The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
 
 ...Read more
@@ -424,7 +424,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC ELSS Tax Saver Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 14.29% since its inception.
+The HDFC ELSS Tax Saver Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 14.32% since its inception.
 
 ###
 
@@ -432,13 +432,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC ELSS Tax Saver Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth is 0.96% as of 04 Dec 2026...
+The Expense Ratio of HDFC ELSS Tax Saver Fund Direct Plan Growth is 0.96% as of 05 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹15,108.43Cr as of 04 Dec 2026.
+of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹15,108.43Cr as of 05 Dec 2026.
 
 ###
 
@@ -455,7 +455,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹1,584.36 as of 03 Dec 2026.
+The NAV of HDFC ELSS Tax Saver Fund Direct Plan Growth is ₹1,590.96 as of 04 Dec 2026.
 
 ###
 

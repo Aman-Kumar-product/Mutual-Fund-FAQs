@@ -1,77 +1,77 @@
-+1012345678960123456789.7012345678950123456789%
++1012345678960123456789.1012345678900123456789%
 
 3Y annualised
 
-+0.21% 1D
++0.33% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 03 Dec 2023 | ₹1,558.03 |
-| 20 Dec 2023 | ₹1,594.53 |
-| 08 Jan 2024 | ₹1,639.42 |
-| 29 Jan 2024 | ₹1,648.81 |
-| 14 Feb 2024 | ₹1,706.58 |
-| 04 Mar 2024 | ₹1,747.38 |
-| 21 Mar 2024 | ₹1,726.51 |
-| 11 Apr 2024 | ₹1,767.61 |
-| 01 May 2024 | ₹1,799.82 |
-| 21 May 2024 | ₹1,832.90 |
-| 06 Jun 2024 | ₹1,892.25 |
-| 26 Jun 2024 | ₹1,966.97 |
-| 14 Jul 2024 | ₹2,007.90 |
-| 01 Aug 2024 | ₹2,008.97 |
-| 20 Aug 2024 | ₹2,017.53 |
-| 08 Sep 2024 | ₹2,051.47 |
-| 24 Sep 2024 | ₹2,143.47 |
-| 14 Oct 2024 | ₹2,090.43 |
-| 30 Oct 2024 | ₹2,043.15 |
-| 21 Nov 2024 | ₹2,026.70 |
-| 10 Dec 2024 | ₹2,083.37 |
-| 29 Dec 2024 | ₹2,024.35 |
-| 15 Jan 2025 | ₹1,983.62 |
-| 02 Feb 2025 | ₹1,977.30 |
-| 19 Feb 2025 | ₹1,956.72 |
-| 10 Mar 2025 | ₹1,917.44 |
-| 30 Mar 2025 | ₹2,014.47 |
-| 20 Apr 2025 | ₹2,089.22 |
-| 08 May 2025 | ₹2,055.95 |
-| 26 May 2025 | ₹2,130.18 |
-| 12 Jun 2025 | ₹2,124.34 |
-| 30 Jun 2025 | ₹2,184.41 |
-| 17 Jul 2025 | ₹2,158.19 |
-| 04 Aug 2025 | ₹2,146.40 |
-| 24 Aug 2025 | ₹2,192.32 |
-| 10 Sep 2025 | ₹2,200.81 |
-| 29 Sep 2025 | ₹2,192.76 |
-| 16 Oct 2025 | ₹2,264.65 |
-| 09 Nov 2025 | ₹2,250.20 |
-| 25 Nov 2025 | ₹2,284.26 |
-| 14 Dec 2025 | ₹2,268.67 |
-| 01 Jan 2026 | ₹2,293.12 |
-| 20 Jan 2026 | ₹2,231.24 |
-| 09 Feb 2026 | ₹2,293.46 |
-| 25 Feb 2026 | ₹2,286.45 |
-| 17 Mar 2026 | ₹2,119.29 |
-| 06 Apr 2026 | ₹2,066.24 |
-| 26 Apr 2026 | ₹2,165.41 |
-| 13 May 2026 | ₹2,130.76 |
-| 02 Jun 2026 | ₹2,115.54 |
-| 18 Jun 2026 | ₹2,199.96 |
-| 08 Jul 2026 | ₹2,218.45 |
-| 26 Jul 2026 | ₹2,232.42 |
-| 12 Aug 2026 | ₹2,295.28 |
-| 30 Aug 2026 | ₹2,303.72 |
-| 17 Sep 2026 | ₹2,242.76 |
-| 06 Oct 2026 | ₹2,168.23 |
-| 26 Oct 2026 | ₹2,152.61 |
-| 12 Nov 2026 | ₹2,363.76 |
-| 02 Dec 2026 | ₹2,430.90 |
+| 04 Dec 2023 | ₹1,569.33 |
+| 21 Dec 2023 | ₹1,600.25 |
+| 09 Jan 2024 | ₹1,645.82 |
+| 30 Jan 2024 | ₹1,667.20 |
+| 15 Feb 2024 | ₹1,717.33 |
+| 05 Mar 2024 | ₹1,754.28 |
+| 25 Mar 2024 | ₹1,723.91 |
+| 14 Apr 2024 | ₹1,750.38 |
+| 02 May 2024 | ₹1,793.88 |
+| 22 May 2024 | ₹1,856.91 |
+| 09 Jun 2024 | ₹1,899.07 |
+| 27 Jun 2024 | ₹1,958.08 |
+| 15 Jul 2024 | ₹2,009.72 |
+| 04 Aug 2024 | ₹1,964.23 |
+| 21 Aug 2024 | ₹2,024.03 |
+| 09 Sep 2024 | ₹2,066.79 |
+| 25 Sep 2024 | ₹2,154.06 |
+| 15 Oct 2024 | ₹2,085.23 |
+| 03 Nov 2024 | ₹2,034.48 |
+| 24 Nov 2024 | ₹2,050.93 |
+| 11 Dec 2024 | ₹2,075.00 |
+| 30 Dec 2024 | ₹2,026.15 |
+| 16 Jan 2025 | ₹1,969.04 |
+| 03 Feb 2025 | ₹1,998.66 |
+| 20 Feb 2025 | ₹1,946.61 |
+| 11 Mar 2025 | ₹1,915.53 |
+| 31 Mar 2025 | ₹1,994.09 |
+| 21 Apr 2025 | ₹2,095.01 |
+| 11 May 2025 | ₹2,121.24 |
+| 27 May 2025 | ₹2,125.13 |
+| 15 Jun 2025 | ₹2,142.58 |
+| 01 Jul 2025 | ₹2,178.21 |
+| 20 Jul 2025 | ₹2,170.94 |
+| 05 Aug 2025 | ₹2,138.67 |
+| 25 Aug 2025 | ₹2,174.26 |
+| 11 Sep 2025 | ₹2,210.57 |
+| 30 Sep 2025 | ₹2,211.34 |
+| 19 Oct 2025 | ₹2,270.30 |
+| 10 Nov 2025 | ₹2,257.01 |
+| 26 Nov 2025 | ₹2,281.66 |
+| 15 Dec 2025 | ₹2,250.72 |
+| 04 Jan 2026 | ₹2,296.88 |
+| 21 Jan 2026 | ₹2,239.56 |
+| 10 Feb 2026 | ₹2,301.47 |
+| 26 Feb 2026 | ₹2,261.53 |
+| 18 Mar 2026 | ₹2,055.93 |
+| 07 Apr 2026 | ₹2,145.48 |
+| 27 Apr 2026 | ₹2,146.72 |
+| 14 May 2026 | ₹2,128.27 |
+| 03 Jun 2026 | ₹2,118.50 |
+| 21 Jun 2026 | ₹2,210.49 |
+| 09 Jul 2026 | ₹2,240.66 |
+| 27 Jul 2026 | ₹2,237.16 |
+| 13 Aug 2026 | ₹2,291.32 |
+| 31 Aug 2026 | ₹2,287.23 |
+| 20 Sep 2026 | ₹2,249.69 |
+| 07 Oct 2026 | ₹2,128.25 |
+| 27 Oct 2026 | ₹2,166.29 |
+| 15 Nov 2026 | ₹2,371.43 |
+| 03 Dec 2026 | ₹2,438.96 |
 
-NAV: 03 Dec '26
+NAV: 04 Dec '26
 
-₹2,430.90
+₹2,438.96
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,316 | | +9.67% |
-| 3 years | ₹3,600 | ₹4,249 | | +18.03% |
-| 5 years | ₹6,000 | ₹9,063 | | +51.05% |
-| 10 years | ₹12,000 | ₹30,811 | | +156.76% |
+| 1 year | ₹1,200 | ₹1,319 | | +9.92% |
+| 3 years | ₹3,600 | ₹4,262 | | +18.39% |
+| 5 years | ₹6,000 | ₹9,089 | | +51.48% |
+| 10 years | ₹12,000 | ₹30,893 | | +157.44% |
 
 ## Holdings (90)
 
@@ -227,7 +227,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +16.8% | +18.6% | +17.2% | +16.3% |
+| Fund returns | +16.1% | +18.7% | +17.3% | +16.3% |
 | Category average (Equity Flexi Cap) | +12.8% | +12.2% | +14.7% | +14.3% |
 | Rank (Equity Flexi Cap) | 7 | 1 | 2 | -- |
 
@@ -273,11 +273,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [ITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +18.39% | +18.70% | 1,620.64 |
-| | [Helios Flexi Cap Fund Direct Growth](/mutual-funds/helios-flexi-cap-fund-direct-growth) | +9.79% | +17.92% | 9,057.32 |
-| | [HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +6.99% | +16.75% | 1,10,441.27 |
-| | [Bank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +14.46% | +16.72% | 3,137.40 |
-| | [HSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +9.29% | +15.20% | 5,610.75 |
+| | [ITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +18.83% | +18.09% | 1,620.64 |
+| | [Helios Flexi Cap Fund Direct Growth](/mutual-funds/helios-flexi-cap-fund-direct-growth) | +10.01% | +17.12% | 9,057.32 |
+| | [HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +7.26% | +16.10% | 1,10,441.27 |
+| | [Bank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +14.33% | +15.93% | 3,137.40 |
+| | [HSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +9.51% | +14.61% | 5,610.75 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-equity-fund-direct-growth) | | | | |
@@ -398,7 +398,7 @@ Also manages these schemes
 
 HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,
 
-HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 03 Dec 2026 is ₹2,430.90.
+HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹2,438.96.
 The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 
 ...Read more
@@ -463,7 +463,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Flexi Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.30% since its inception.
+The HDFC Flexi Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.32% since its inception.
 
 ###
 
@@ -471,13 +471,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Flexi Cap Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Flexi Cap Direct Plan Growth is 0.56% as of 04 Dec 2026...
+The Expense Ratio of HDFC Flexi Cap Direct Plan Growth is 0.56% as of 05 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Flexi Cap Direct Plan Growth is ₹1,10,441.27Cr as of 04 Dec 2026.
+of HDFC Flexi Cap Direct Plan Growth is ₹1,10,441.27Cr as of 05 Dec 2026.
 
 ###
 
@@ -494,7 +494,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Flexi Cap Direct Plan Growth is ₹2,430.90 as of 03 Dec 2026.
+The NAV of HDFC Flexi Cap Direct Plan Growth is ₹2,438.96 as of 04 Dec 2026.
 
 ###
 

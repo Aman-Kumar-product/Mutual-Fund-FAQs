@@ -8,65 +8,65 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 04 Dec 2023 | ₹187.03 |
-| 21 Dec 2023 | ₹190.24 |
-| 09 Jan 2024 | ₹195.35 |
-| 30 Jan 2024 | ₹198.14 |
-| 15 Feb 2024 | ₹203.65 |
-| 05 Mar 2024 | ₹207.61 |
-| 25 Mar 2024 | ₹204.99 |
-| 14 Apr 2024 | ₹208.22 |
-| 02 May 2024 | ₹214.31 |
-| 22 May 2024 | ₹221.09 |
-| 09 Jun 2024 | ₹226.83 |
-| 27 Jun 2024 | ₹234.02 |
-| 15 Jul 2024 | ₹239.19 |
-| 04 Aug 2024 | ₹233.54 |
-| 21 Aug 2024 | ₹240.54 |
-| 09 Sep 2024 | ₹246.44 |
-| 25 Sep 2024 | ₹257.36 |
-| 15 Oct 2024 | ₹248.88 |
-| 03 Nov 2024 | ₹243.18 |
-| 24 Nov 2024 | ₹245.53 |
-| 11 Dec 2024 | ₹247.48 |
-| 30 Dec 2024 | ₹242.71 |
-| 16 Jan 2025 | ₹235.99 |
-| 03 Feb 2025 | ₹239.59 |
-| 20 Feb 2025 | ₹234.19 |
-| 11 Mar 2025 | ₹231.00 |
-| 31 Mar 2025 | ₹239.67 |
-| 21 Apr 2025 | ₹250.87 |
-| 11 May 2025 | ₹253.98 |
-| 27 May 2025 | ₹255.42 |
-| 15 Jun 2025 | ₹256.48 |
-| 01 Jul 2025 | ₹261.59 |
-| 20 Jul 2025 | ₹261.14 |
-| 05 Aug 2025 | ₹256.87 |
-| 25 Aug 2025 | ₹261.64 |
-| 11 Sep 2025 | ₹265.89 |
-| 30 Sep 2025 | ₹265.08 |
-| 19 Oct 2025 | ₹272.63 |
-| 10 Nov 2025 | ₹270.15 |
-| 26 Nov 2025 | ₹273.34 |
-| 15 Dec 2025 | ₹269.02 |
+| 06 Dec 2023 | ₹187.34 |
+| 25 Dec 2023 | ₹191.57 |
+| 11 Jan 2024 | ₹196.38 |
+| 31 Jan 2024 | ₹198.59 |
+| 19 Feb 2024 | ₹205.41 |
+| 06 Mar 2024 | ₹207.37 |
+| 27 Mar 2024 | ₹206.93 |
+| 15 Apr 2024 | ₹208.04 |
+| 06 May 2024 | ₹212.28 |
+| 23 May 2024 | ₹221.51 |
+| 11 Jun 2024 | ₹227.45 |
+| 30 Jun 2024 | ₹235.41 |
+| 18 Jul 2024 | ₹237.94 |
+| 05 Aug 2024 | ₹232.79 |
+| 25 Aug 2024 | ₹241.91 |
+| 10 Sep 2024 | ₹245.96 |
+| 29 Sep 2024 | ₹253.29 |
+| 16 Oct 2024 | ₹245.45 |
+| 05 Nov 2024 | ₹247.91 |
+| 25 Nov 2024 | ₹245.90 |
+| 12 Dec 2024 | ₹248.54 |
+| 31 Dec 2024 | ₹243.52 |
+| 19 Jan 2025 | ₹237.28 |
+| 04 Feb 2025 | ₹239.87 |
+| 23 Feb 2025 | ₹232.53 |
+| 12 Mar 2025 | ₹230.00 |
+| 01 Apr 2025 | ₹241.19 |
+| 22 Apr 2025 | ₹251.75 |
+| 12 May 2025 | ₹252.66 |
+| 28 May 2025 | ₹256.19 |
+| 16 Jun 2025 | ₹255.85 |
+| 02 Jul 2025 | ₹260.82 |
+| 21 Jul 2025 | ₹260.85 |
+| 06 Aug 2025 | ₹257.44 |
+| 27 Aug 2025 | ₹260.08 |
+| 14 Sep 2025 | ₹265.82 |
+| 02 Oct 2025 | ₹265.77 |
+| 22 Oct 2025 | ₹273.10 |
+| 11 Nov 2025 | ₹270.62 |
+| 27 Nov 2025 | ₹272.82 |
+| 16 Dec 2025 | ₹268.45 |
 | 04 Jan 2026 | ₹275.43 |
-| 21 Jan 2026 | ₹266.74 |
+| 22 Jan 2026 | ₹263.62 |
 | 10 Feb 2026 | ₹276.27 |
-| 26 Feb 2026 | ₹271.51 |
+| 01 Mar 2026 | ₹268.05 |
 | 18 Mar 2026 | ₹246.32 |
-| 07 Apr 2026 | ₹255.88 |
+| 08 Apr 2026 | ₹253.91 |
 | 27 Apr 2026 | ₹256.04 |
-| 14 May 2026 | ₹253.25 |
+| 17 May 2026 | ₹251.30 |
 | 03 Jun 2026 | ₹251.41 |
-| 21 Jun 2026 | ₹262.81 |
+| 22 Jun 2026 | ₹261.22 |
 | 09 Jul 2026 | ₹267.10 |
-| 27 Jul 2026 | ₹266.36 |
+| 28 Jul 2026 | ₹268.18 |
 | 13 Aug 2026 | ₹270.41 |
-| 31 Aug 2026 | ₹270.07 |
+| 01 Sep 2026 | ₹268.01 |
 | 20 Sep 2026 | ₹264.19 |
-| 07 Oct 2026 | ₹252.89 |
+| 08 Oct 2026 | ₹256.10 |
 | 27 Oct 2026 | ₹256.71 |
-| 15 Nov 2026 | ₹282.44 |
+| 16 Nov 2026 | ₹283.57 |
 | 03 Dec 2026 | ₹288.48 |
 
 NAV: 04 Dec '26
@@ -171,8 +171,8 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +15.8% | +19.0% | +16.3% | +15.2% |
-| Category average (Equity Focused) | +13.8% | +12.7% | +15.1% | +15.1% |
-| Rank (Equity Focused) | 3 | 1 | 3 | -- |
+| Category average (Equity Focused) | +12.6% | +12.6% | +15.3% | +15.2% |
+| Rank (Equity Focused) | 3 | 1 | 4 | -- |
 
 ## Understand terms
 
@@ -229,9 +229,9 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
 | | [Invesco India Focused Fund Direct Growth](/mutual-funds/invesco-india-focused-fund-direct-growth) | +20.85% | +20.83% | 6,486.06 |
-| | [SBI Focused Fund Direct Plan Growth](/mutual-funds/sbi-focused-fund-direct-plan-growth) | +10.03% | +15.85% | 50,423.05 |
 | | [HDFC Focused Fund Direct Growth](/mutual-funds/hdfc-focused-fund-direct-growth) | +6.11% | +15.77% | 26,955.90 |
 | | [ITI Focused Fund Direct Growth](/mutual-funds/iti-focused-fund-direct-growth) | +9.09% | +15.55% | 594.40 |
+| | [SBI Focused Fund Direct Plan Growth](/mutual-funds/sbi-focused-fund-direct-plan-growth) | +9.53% | +15.27% | 50,423.05 |
 | | [Bandhan Focused Fund Direct Growth](/mutual-funds/bandhan-focused-fund-direct-growth) | +7.31% | +14.59% | 1,994.33 |
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -426,13 +426,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Focused Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Focused Fund Direct Growth is 0.61% as of 05 Dec 2026...
+The Expense Ratio of HDFC Focused Fund Direct Growth is 0.61% as of 07 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Focused Fund Direct Growth is ₹26,955.90Cr as of 05 Dec 2026.
+of HDFC Focused Fund Direct Growth is ₹26,955.90Cr as of 07 Dec 2026.
 
 ###
 

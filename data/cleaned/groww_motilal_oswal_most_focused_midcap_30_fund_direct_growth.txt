@@ -8,65 +8,65 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 04 Dec 2023 | ₹77.39 |
-| 21 Dec 2023 | ₹80.62 |
-| 09 Jan 2024 | ₹82.93 |
-| 30 Jan 2024 | ₹83.60 |
-| 15 Feb 2024 | ₹86.03 |
-| 05 Mar 2024 | ₹87.22 |
-| 25 Mar 2024 | ₹88.20 |
-| 14 Apr 2024 | ₹90.62 |
-| 02 May 2024 | ₹93.53 |
-| 22 May 2024 | ₹96.51 |
-| 09 Jun 2024 | ₹99.86 |
-| 27 Jun 2024 | ₹108.31 |
-| 15 Jul 2024 | ₹111.37 |
-| 04 Aug 2024 | ₹109.66 |
-| 21 Aug 2024 | ₹115.23 |
-| 09 Sep 2024 | ₹118.43 |
-| 25 Sep 2024 | ₹121.31 |
-| 15 Oct 2024 | ₹124.13 |
-| 03 Nov 2024 | ₹117.07 |
-| 24 Nov 2024 | ₹120.95 |
-| 11 Dec 2024 | ₹129.21 |
-| 30 Dec 2024 | ₹128.27 |
-| 16 Jan 2025 | ₹114.94 |
-| 03 Feb 2025 | ₹111.47 |
-| 20 Feb 2025 | ₹105.09 |
-| 11 Mar 2025 | ₹101.44 |
-| 31 Mar 2025 | ₹104.34 |
-| 21 Apr 2025 | ₹106.39 |
-| 11 May 2025 | ₹112.61 |
-| 27 May 2025 | ₹113.88 |
-| 15 Jun 2025 | ₹115.52 |
-| 01 Jul 2025 | ₹120.40 |
-| 20 Jul 2025 | ₹119.06 |
-| 05 Aug 2025 | ₹116.09 |
-| 25 Aug 2025 | ₹118.25 |
-| 11 Sep 2025 | ₹120.22 |
-| 30 Sep 2025 | ₹114.70 |
-| 19 Oct 2025 | ₹120.28 |
-| 10 Nov 2025 | ₹118.38 |
-| 26 Nov 2025 | ₹118.72 |
-| 15 Dec 2025 | ₹114.91 |
+| 06 Dec 2023 | ₹78.08 |
+| 25 Dec 2023 | ₹80.59 |
+| 11 Jan 2024 | ₹84.62 |
+| 31 Jan 2024 | ₹82.71 |
+| 19 Feb 2024 | ₹85.93 |
+| 06 Mar 2024 | ₹87.22 |
+| 27 Mar 2024 | ₹89.54 |
+| 15 Apr 2024 | ₹90.48 |
+| 06 May 2024 | ₹91.92 |
+| 23 May 2024 | ₹96.83 |
+| 11 Jun 2024 | ₹101.43 |
+| 30 Jun 2024 | ₹108.94 |
+| 18 Jul 2024 | ₹109.35 |
+| 05 Aug 2024 | ₹109.08 |
+| 25 Aug 2024 | ₹115.51 |
+| 10 Sep 2024 | ₹118.70 |
+| 29 Sep 2024 | ₹122.24 |
+| 16 Oct 2024 | ₹122.66 |
+| 05 Nov 2024 | ₹121.63 |
+| 25 Nov 2024 | ₹120.94 |
+| 12 Dec 2024 | ₹129.71 |
+| 31 Dec 2024 | ₹128.58 |
+| 19 Jan 2025 | ₹115.59 |
+| 04 Feb 2025 | ₹111.80 |
+| 23 Feb 2025 | ₹104.54 |
+| 12 Mar 2025 | ₹101.17 |
+| 01 Apr 2025 | ₹106.10 |
+| 22 Apr 2025 | ₹108.04 |
+| 12 May 2025 | ₹112.59 |
+| 28 May 2025 | ₹114.55 |
+| 16 Jun 2025 | ₹115.35 |
+| 02 Jul 2025 | ₹120.15 |
+| 21 Jul 2025 | ₹118.66 |
+| 06 Aug 2025 | ₹117.14 |
+| 27 Aug 2025 | ₹117.51 |
+| 14 Sep 2025 | ₹120.26 |
+| 02 Oct 2025 | ₹115.84 |
+| 22 Oct 2025 | ₹119.19 |
+| 11 Nov 2025 | ₹118.96 |
+| 27 Nov 2025 | ₹118.86 |
+| 16 Dec 2025 | ₹114.07 |
 | 04 Jan 2026 | ₹114.48 |
-| 21 Jan 2026 | ₹107.83 |
+| 22 Jan 2026 | ₹105.27 |
 | 10 Feb 2026 | ₹109.46 |
-| 26 Feb 2026 | ₹102.50 |
+| 01 Mar 2026 | ₹101.37 |
 | 18 Mar 2026 | ₹96.07 |
-| 07 Apr 2026 | ₹103.29 |
+| 08 Apr 2026 | ₹103.32 |
 | 27 Apr 2026 | ₹105.59 |
-| 14 May 2026 | ₹104.73 |
+| 17 May 2026 | ₹104.81 |
 | 03 Jun 2026 | ₹104.95 |
-| 21 Jun 2026 | ₹109.46 |
+| 22 Jun 2026 | ₹108.06 |
 | 09 Jul 2026 | ₹113.64 |
-| 27 Jul 2026 | ₹114.84 |
+| 28 Jul 2026 | ₹115.88 |
 | 13 Aug 2026 | ₹120.28 |
-| 31 Aug 2026 | ₹120.45 |
+| 01 Sep 2026 | ₹120.19 |
 | 20 Sep 2026 | ₹119.72 |
-| 07 Oct 2026 | ₹113.67 |
+| 08 Oct 2026 | ₹114.95 |
 | 27 Oct 2026 | ₹111.14 |
-| 15 Nov 2026 | ₹122.64 |
+| 16 Nov 2026 | ₹122.39 |
 | 03 Dec 2026 | ₹122.29 |
 
 NAV: 04 Dec '26
@@ -171,7 +171,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +16.5% | +20.0% | +18.4% | +21.6% |
-| Category average (Equity Mid Cap) | +14.6% | +15.7% | +17.3% | +18.4% |
+| Category average (Equity Mid Cap) | +13.3% | +15.5% | +17.3% | +18.4% |
 | Rank (Equity Mid Cap) | 7 | 2 | 5 | -- |
 
 ## Understand terms
@@ -688,13 +688,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Motilal Oswal Midcap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.65% as of 05 Dec 2026...
+The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.65% as of 07 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Motilal Oswal Midcap Fund Direct Growth is ₹39,628.56Cr as of 05 Dec 2026.
+of Motilal Oswal Midcap Fund Direct Growth is ₹39,628.56Cr as of 07 Dec 2026.
 
 ###
 

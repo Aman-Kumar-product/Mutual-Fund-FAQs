@@ -8,8 +8,6 @@ NAV by date, 1M range
 
 | Date | NAV |
 | --- | --- |
-| 04 Nov 2026 | ₹12.05 |
-| 05 Nov 2026 | ₹12.05 |
 | 08 Nov 2026 | ₹12.26 |
 | 10 Nov 2026 | ₹12.38 |
 | 11 Nov 2026 | ₹12.39 |
@@ -444,13 +442,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Manufacturing Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Manufacturing Fund Direct Growth is 0.72% as of 05 Dec 2026...
+The Expense Ratio of HDFC Manufacturing Fund Direct Growth is 0.72% as of 07 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Manufacturing Fund Direct Growth is ₹9,726.26Cr as of 05 Dec 2026.
+of HDFC Manufacturing Fund Direct Growth is ₹9,726.26Cr as of 07 Dec 2026.
 
 ###
 

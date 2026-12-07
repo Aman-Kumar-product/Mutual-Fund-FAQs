@@ -8,65 +8,65 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 04 Dec 2023 | ₹441.53 |
-| 21 Dec 2023 | ₹450.99 |
-| 09 Jan 2024 | ₹460.19 |
-| 30 Jan 2024 | ₹475.66 |
-| 15 Feb 2024 | ₹485.07 |
-| 05 Mar 2024 | ₹488.80 |
-| 25 Mar 2024 | ₹480.77 |
-| 14 Apr 2024 | ₹488.71 |
-| 02 May 2024 | ₹504.80 |
-| 22 May 2024 | ₹515.62 |
-| 09 Jun 2024 | ₹517.04 |
-| 27 Jun 2024 | ₹530.00 |
-| 15 Jul 2024 | ₹543.43 |
-| 04 Aug 2024 | ₹537.76 |
-| 21 Aug 2024 | ₹546.65 |
-| 09 Sep 2024 | ₹547.12 |
-| 25 Sep 2024 | ₹555.34 |
-| 15 Oct 2024 | ₹549.68 |
-| 03 Nov 2024 | ₹538.11 |
-| 24 Nov 2024 | ₹538.43 |
-| 11 Dec 2024 | ₹548.32 |
-| 30 Dec 2024 | ₹537.43 |
-| 16 Jan 2025 | ₹528.41 |
-| 03 Feb 2025 | ₹526.92 |
-| 20 Feb 2025 | ₹514.76 |
-| 11 Mar 2025 | ₹510.33 |
-| 31 Mar 2025 | ₹525.48 |
-| 21 Apr 2025 | ₹541.54 |
-| 11 May 2025 | ₹547.84 |
-| 27 May 2025 | ₹555.57 |
-| 15 Jun 2025 | ₹558.22 |
-| 01 Jul 2025 | ₹565.58 |
-| 20 Jul 2025 | ₹562.87 |
-| 05 Aug 2025 | ₹553.36 |
-| 25 Aug 2025 | ₹554.11 |
-| 11 Sep 2025 | ₹561.07 |
-| 30 Sep 2025 | ₹560.74 |
-| 19 Oct 2025 | ₹573.44 |
-| 10 Nov 2025 | ₹575.55 |
-| 26 Nov 2025 | ₹580.46 |
-| 15 Dec 2025 | ₹574.07 |
+| 06 Dec 2023 | ₹443.30 |
+| 25 Dec 2023 | ₹454.26 |
+| 11 Jan 2024 | ₹463.44 |
+| 31 Jan 2024 | ₹476.49 |
+| 19 Feb 2024 | ₹485.49 |
+| 06 Mar 2024 | ₹489.43 |
+| 27 Mar 2024 | ₹484.08 |
+| 15 Apr 2024 | ₹489.26 |
+| 06 May 2024 | ₹496.35 |
+| 23 May 2024 | ₹517.45 |
+| 11 Jun 2024 | ₹520.10 |
+| 30 Jun 2024 | ₹531.75 |
+| 18 Jul 2024 | ₹538.18 |
+| 05 Aug 2024 | ₹535.13 |
+| 25 Aug 2024 | ₹548.57 |
+| 10 Sep 2024 | ₹544.95 |
+| 29 Sep 2024 | ₹553.79 |
+| 16 Oct 2024 | ₹546.88 |
+| 05 Nov 2024 | ₹544.23 |
+| 25 Nov 2024 | ₹538.04 |
+| 12 Dec 2024 | ₹549.90 |
+| 31 Dec 2024 | ₹539.18 |
+| 19 Jan 2025 | ₹530.52 |
+| 04 Feb 2025 | ₹528.02 |
+| 23 Feb 2025 | ₹511.48 |
+| 12 Mar 2025 | ₹509.45 |
+| 01 Apr 2025 | ₹528.78 |
+| 22 Apr 2025 | ₹543.78 |
+| 12 May 2025 | ₹545.92 |
+| 28 May 2025 | ₹556.91 |
+| 16 Jun 2025 | ₹557.20 |
+| 02 Jul 2025 | ₹564.90 |
+| 21 Jul 2025 | ₹561.83 |
+| 06 Aug 2025 | ₹553.72 |
+| 27 Aug 2025 | ₹550.91 |
+| 14 Sep 2025 | ₹561.70 |
+| 02 Oct 2025 | ₹562.70 |
+| 22 Oct 2025 | ₹574.05 |
+| 11 Nov 2025 | ₹578.10 |
+| 27 Nov 2025 | ₹580.13 |
+| 16 Dec 2025 | ₹573.36 |
 | 04 Jan 2026 | ₹582.91 |
-| 21 Jan 2026 | ₹568.36 |
+| 22 Jan 2026 | ₹563.34 |
 | 10 Feb 2026 | ₹581.34 |
-| 26 Feb 2026 | ₹572.92 |
+| 01 Mar 2026 | ₹566.86 |
 | 18 Mar 2026 | ₹537.91 |
-| 07 Apr 2026 | ₹553.09 |
+| 08 Apr 2026 | ₹550.35 |
 | 27 Apr 2026 | ₹560.36 |
-| 14 May 2026 | ₹550.56 |
+| 17 May 2026 | ₹548.42 |
 | 03 Jun 2026 | ₹550.20 |
-| 21 Jun 2026 | ₹566.80 |
+| 22 Jun 2026 | ₹563.16 |
 | 09 Jul 2026 | ₹570.13 |
-| 27 Jul 2026 | ₹566.23 |
+| 28 Jul 2026 | ₹570.95 |
 | 13 Aug 2026 | ₹575.27 |
-| 31 Aug 2026 | ₹570.20 |
+| 01 Sep 2026 | ₹568.29 |
 | 20 Sep 2026 | ₹562.16 |
-| 07 Oct 2026 | ₹541.86 |
+| 08 Oct 2026 | ₹546.09 |
 | 27 Oct 2026 | ₹542.73 |
-| 15 Nov 2026 | ₹582.10 |
+| 16 Nov 2026 | ₹583.37 |
 | 03 Dec 2026 | ₹589.77 |
 
 NAV: 04 Dec '26
@@ -464,7 +464,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +10.3% | +15.2% | +14.2% | +14.5% |
-| Category average (Hybrid Dynamic Asset Allocation) | +10.2% | +10.0% | +10.9% | +11.1% |
+| Category average (Hybrid Dynamic Asset Allocation) | +9.4% | +10.0% | +11.0% | +11.2% |
 | Rank (Hybrid Dynamic Asset Allocation) | 13 | 1 | -- | -- |
 
 ## Understand terms
@@ -963,13 +963,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Balanced Advantage Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Balanced Advantage Fund Direct Growth is 0.63% as of 05 Dec 2026...
+The Expense Ratio of HDFC Balanced Advantage Fund Direct Growth is 0.63% as of 07 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Balanced Advantage Fund Direct Growth is ₹1,01,431.73Cr as of 05 Dec 2026.
+of HDFC Balanced Advantage Fund Direct Growth is ₹1,01,431.73Cr as of 07 Dec 2026.
 
 ###
 

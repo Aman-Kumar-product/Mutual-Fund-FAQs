@@ -8,58 +8,58 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 04 Dec 2023 | ₹33.24 |
-| 21 Dec 2023 | ₹34.52 |
-| 09 Jan 2024 | ₹35.87 |
-| 30 Jan 2024 | ₹37.88 |
-| 18 Feb 2024 | ₹38.29 |
-| 05 Mar 2024 | ₹37.25 |
-| 26 Mar 2024 | ₹36.62 |
-| 15 Apr 2024 | ₹38.77 |
-| 06 May 2024 | ₹39.60 |
-| 23 May 2024 | ₹40.94 |
-| 11 Jun 2024 | ₹42.68 |
-| 30 Jun 2024 | ₹45.11 |
-| 17 Jul 2024 | ₹46.22 |
-| 05 Aug 2024 | ₹45.98 |
-| 25 Aug 2024 | ₹50.25 |
-| 09 Sep 2024 | ₹51.28 |
-| 26 Sep 2024 | ₹52.30 |
-| 16 Oct 2024 | ₹51.85 |
-| 05 Nov 2024 | ₹51.55 |
-| 25 Nov 2024 | ₹49.46 |
-| 11 Dec 2024 | ₹52.59 |
-| 31 Dec 2024 | ₹51.18 |
-| 16 Jan 2025 | ₹47.99 |
-| 04 Feb 2025 | ₹47.25 |
-| 23 Feb 2025 | ₹42.86 |
-| 12 Mar 2025 | ₹41.92 |
-| 01 Apr 2025 | ₹44.61 |
-| 23 Apr 2025 | ₹46.83 |
-| 12 May 2025 | ₹46.50 |
-| 29 May 2025 | ₹49.62 |
-| 16 Jun 2025 | ₹50.58 |
+| 06 Dec 2023 | ₹33.31 |
+| 26 Dec 2023 | ₹34.69 |
+| 11 Jan 2024 | ₹36.39 |
+| 01 Feb 2024 | ₹38.09 |
+| 20 Feb 2024 | ₹37.84 |
+| 10 Mar 2024 | ₹36.88 |
+| 30 Mar 2024 | ₹36.78 |
+| 18 Apr 2024 | ₹38.73 |
+| 07 May 2024 | ₹39.81 |
+| 27 May 2024 | ₹40.66 |
+| 13 Jun 2024 | ₹43.32 |
+| 01 Jul 2024 | ₹45.08 |
+| 21 Jul 2024 | ₹45.72 |
+| 07 Aug 2024 | ₹46.95 |
+| 26 Aug 2024 | ₹50.54 |
+| 11 Sep 2024 | ₹51.63 |
+| 30 Sep 2024 | ₹52.53 |
+| 17 Oct 2024 | ₹51.76 |
+| 06 Nov 2024 | ₹51.09 |
+| 27 Nov 2024 | ₹50.52 |
+| 12 Dec 2024 | ₹52.36 |
+| 01 Jan 2025 | ₹51.60 |
+| 20 Jan 2025 | ₹47.46 |
+| 05 Feb 2025 | ₹47.14 |
+| 24 Feb 2025 | ₹42.71 |
+| 17 Mar 2025 | ₹42.98 |
+| 02 Apr 2025 | ₹45.03 |
+| 24 Apr 2025 | ₹45.81 |
+| 14 May 2025 | ₹47.59 |
+| 30 May 2025 | ₹49.62 |
+| 17 Jun 2025 | ₹50.39 |
 | 03 Jul 2025 | ₹51.53 |
-| 21 Jul 2025 | ₹52.48 |
-| 07 Aug 2025 | ₹49.52 |
+| 22 Jul 2025 | ₹52.39 |
+| 10 Aug 2025 | ₹49.76 |
 | 28 Aug 2025 | ₹49.23 |
-| 14 Sep 2025 | ₹51.73 |
-| 02 Oct 2025 | ₹50.98 |
+| 15 Sep 2025 | ₹52.02 |
+| 05 Oct 2025 | ₹50.97 |
 | 23 Oct 2025 | ₹52.27 |
-| 11 Nov 2025 | ₹52.35 |
-| 29 Nov 2025 | ₹51.57 |
+| 12 Nov 2025 | ₹52.24 |
+| 30 Nov 2025 | ₹51.73 |
 | 16 Dec 2025 | ₹50.27 |
-| 04 Jan 2026 | ₹51.84 |
-| 22 Jan 2026 | ₹47.71 |
+| 05 Jan 2026 | ₹51.76 |
+| 26 Jan 2026 | ₹47.83 |
 | 10 Feb 2026 | ₹51.33 |
 | 27 Feb 2026 | ₹49.19 |
-| 17 Mar 2026 | ₹47.39 |
+| 18 Mar 2026 | ₹46.34 |
 | 07 Apr 2026 | ₹48.78 |
 | 27 Apr 2026 | ₹52.51 |
-| 14 May 2026 | ₹52.30 |
+| 17 May 2026 | ₹51.79 |
 | 02 Jun 2026 | ₹52.62 |
 | 21 Jun 2026 | ₹54.86 |
-| 08 Jul 2026 | ₹55.18 |
+| 09 Jul 2026 | ₹55.87 |
 | 27 Jul 2026 | ₹55.35 |
 | 13 Aug 2026 | ₹56.68 |
 | 01 Sep 2026 | ₹56.99 |
@@ -413,7 +413,7 @@ The total return of a mutual fund over a given period.
 | Name | 1Y | 3Y | 5Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +11.1% | +19.6% | +20.1% | +29.2% |
-| Category average (Equity Small Cap) | +10.4% | +13.5% | +15.8% | +20.0% |
+| Category average (Equity Small Cap) | +12.7% | +12.6% | +15.7% | +20.0% |
 | Rank (Equity Small Cap) | 24 | 3 | 2 | -- |
 
 ## Understand terms
@@ -710,13 +710,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Bandhan Small Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Bandhan Small Cap Fund Direct Growth is 0.43% as of 05 Dec 2026...
+The Expense Ratio of Bandhan Small Cap Fund Direct Growth is 0.43% as of 07 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Bandhan Small Cap Fund Direct Growth is ₹35,203.84Cr as of 05 Dec 2026.
+of Bandhan Small Cap Fund Direct Growth is ₹35,203.84Cr as of 07 Dec 2026.
 
 ###
 

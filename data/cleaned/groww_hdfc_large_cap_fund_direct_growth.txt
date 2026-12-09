@@ -1,77 +1,77 @@
-+80123456789.8012345678930123456789%
++80123456789.5012345678950123456789%
 
 3Y annualised
 
-+0.02% 1D
++0.25% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 06 Dec 2023 | ₹1,006.64 |
-| 25 Dec 2023 | ₹1,035.30 |
-| 11 Jan 2024 | ₹1,064.74 |
-| 31 Jan 2024 | ₹1,065.52 |
-| 19 Feb 2024 | ₹1,088.98 |
-| 06 Mar 2024 | ₹1,116.65 |
-| 27 Mar 2024 | ₹1,101.90 |
-| 15 Apr 2024 | ₹1,098.09 |
-| 06 May 2024 | ₹1,106.06 |
-| 23 May 2024 | ₹1,147.00 |
-| 11 Jun 2024 | ₹1,159.64 |
-| 30 Jun 2024 | ₹1,194.03 |
-| 18 Jul 2024 | ₹1,213.82 |
-| 05 Aug 2024 | ₹1,200.20 |
-| 25 Aug 2024 | ₹1,253.35 |
-| 10 Sep 2024 | ₹1,245.71 |
-| 29 Sep 2024 | ₹1,290.65 |
-| 16 Oct 2024 | ₹1,239.44 |
-| 05 Nov 2024 | ₹1,218.30 |
-| 25 Nov 2024 | ₹1,202.95 |
-| 12 Dec 2024 | ₹1,228.29 |
-| 31 Dec 2024 | ₹1,183.01 |
-| 19 Jan 2025 | ₹1,161.68 |
-| 04 Feb 2025 | ₹1,172.24 |
-| 23 Feb 2025 | ₹1,118.68 |
-| 12 Mar 2025 | ₹1,105.77 |
-| 01 Apr 2025 | ₹1,155.56 |
-| 22 Apr 2025 | ₹1,202.08 |
-| 12 May 2025 | ₹1,203.28 |
-| 28 May 2025 | ₹1,214.32 |
-| 16 Jun 2025 | ₹1,212.19 |
-| 02 Jul 2025 | ₹1,238.50 |
-| 21 Jul 2025 | ₹1,237.38 |
-| 06 Aug 2025 | ₹1,213.05 |
-| 27 Aug 2025 | ₹1,208.20 |
-| 14 Sep 2025 | ₹1,235.22 |
-| 02 Oct 2025 | ₹1,229.61 |
-| 22 Oct 2025 | ₹1,263.37 |
-| 11 Nov 2025 | ₹1,268.07 |
-| 27 Nov 2025 | ₹1,282.04 |
-| 16 Dec 2025 | ₹1,264.02 |
-| 04 Jan 2026 | ₹1,290.29 |
-| 22 Jan 2026 | ₹1,234.62 |
-| 10 Feb 2026 | ₹1,285.86 |
-| 01 Mar 2026 | ₹1,242.13 |
-| 18 Mar 2026 | ₹1,143.26 |
-| 08 Apr 2026 | ₹1,173.93 |
-| 27 Apr 2026 | ₹1,190.23 |
-| 17 May 2026 | ₹1,174.37 |
-| 03 Jun 2026 | ₹1,166.33 |
-| 22 Jun 2026 | ₹1,204.13 |
-| 09 Jul 2026 | ₹1,236.78 |
-| 28 Jul 2026 | ₹1,239.95 |
-| 13 Aug 2026 | ₹1,246.77 |
-| 01 Sep 2026 | ₹1,231.05 |
-| 20 Sep 2026 | ₹1,206.39 |
-| 08 Oct 2026 | ₹1,152.95 |
-| 27 Oct 2026 | ₹1,147.90 |
-| 16 Nov 2026 | ₹1,278.83 |
-| 03 Dec 2026 | ₹1,286.99 |
+| 10 Dec 2023 | ₹1,013.77 |
+| 27 Dec 2023 | ₹1,051.72 |
+| 15 Jan 2024 | ₹1,071.41 |
+| 04 Feb 2024 | ₹1,072.53 |
+| 21 Feb 2024 | ₹1,089.80 |
+| 11 Mar 2024 | ₹1,105.48 |
+| 31 Mar 2024 | ₹1,109.49 |
+| 18 Apr 2024 | ₹1,094.59 |
+| 08 May 2024 | ₹1,090.05 |
+| 27 May 2024 | ₹1,142.08 |
+| 13 Jun 2024 | ₹1,166.71 |
+| 02 Jul 2024 | ₹1,201.30 |
+| 22 Jul 2024 | ₹1,215.10 |
+| 07 Aug 2024 | ₹1,211.91 |
+| 27 Aug 2024 | ₹1,255.73 |
+| 12 Sep 2024 | ₹1,266.23 |
+| 02 Oct 2024 | ₹1,261.67 |
+| 20 Oct 2024 | ₹1,241.02 |
+| 07 Nov 2024 | ₹1,200.42 |
+| 27 Nov 2024 | ₹1,191.50 |
+| 16 Dec 2024 | ₹1,209.50 |
+| 02 Jan 2025 | ₹1,195.40 |
+| 21 Jan 2025 | ₹1,147.10 |
+| 06 Feb 2025 | ₹1,167.58 |
+| 26 Feb 2025 | ₹1,117.66 |
+| 17 Mar 2025 | ₹1,129.40 |
+| 03 Apr 2025 | ₹1,133.64 |
+| 24 Apr 2025 | ₹1,187.03 |
+| 14 May 2025 | ₹1,222.89 |
+| 01 Jun 2025 | ₹1,208.59 |
+| 18 Jun 2025 | ₹1,209.04 |
+| 06 Jul 2025 | ₹1,243.37 |
+| 23 Jul 2025 | ₹1,239.09 |
+| 10 Aug 2025 | ₹1,211.12 |
+| 31 Aug 2025 | ₹1,215.47 |
+| 16 Sep 2025 | ₹1,247.95 |
+| 06 Oct 2025 | ₹1,236.65 |
+| 26 Oct 2025 | ₹1,267.40 |
+| 13 Nov 2025 | ₹1,268.60 |
+| 01 Dec 2025 | ₹1,273.73 |
+| 18 Dec 2025 | ₹1,270.36 |
+| 06 Jan 2026 | ₹1,296.12 |
+| 27 Jan 2026 | ₹1,242.81 |
+| 12 Feb 2026 | ₹1,266.99 |
+| 04 Mar 2026 | ₹1,235.91 |
+| 22 Mar 2026 | ₹1,116.22 |
+| 12 Apr 2026 | ₹1,183.02 |
+| 29 Apr 2026 | ₹1,186.28 |
+| 19 May 2026 | ₹1,175.54 |
+| 07 Jun 2026 | ₹1,153.83 |
+| 24 Jun 2026 | ₹1,217.44 |
+| 13 Jul 2026 | ₹1,228.90 |
+| 30 Jul 2026 | ₹1,248.06 |
+| 17 Aug 2026 | ₹1,239.61 |
+| 03 Sep 2026 | ₹1,228.55 |
+| 22 Sep 2026 | ₹1,207.50 |
+| 12 Oct 2026 | ₹1,158.97 |
+| 29 Oct 2026 | ₹1,164.95 |
+| 18 Nov 2026 | ₹1,282.96 |
+| 07 Dec 2026 | ₹1,293.01 |
 
-NAV: 04 Dec '26
+NAV: 09 Dec '26
 
-₹1,286.99
+₹1,294.67
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,272 | | +6.00% |
-| 3 years | ₹3,600 | ₹3,885 | | +7.92% |
-| 5 years | ₹6,000 | ₹7,755 | | +29.25% |
-| 10 years | ₹12,000 | ₹23,540 | | +96.17% |
+| 1 year | ₹1,200 | ₹1,276 | | +6.33% |
+| 3 years | ₹3,600 | ₹3,902 | | +8.39% |
+| 5 years | ₹6,000 | ₹7,783 | | +29.72% |
+| 10 years | ₹12,000 | ₹23,615 | | +96.79% |
 
 ## Holdings (48)
 
@@ -185,9 +185,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +8.8% | +12.4% | +13.6% | +13.2% |
+| Fund returns | +8.6% | +12.2% | +13.4% | +13.2% |
 | Category average (Equity Large Cap) | +10.8% | +11.2% | +13.9% | +13.2% |
-| Rank (Equity Large Cap) | 54 | 9 | 13 | -- |
+| Rank (Equity Large Cap) | 55 | 10 | 14 | -- |
 
 ## Understand terms
 
@@ -239,11 +239,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +8.59% | +14.65% | 1,994.91 |
-| | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +6.09% | +13.84% | 2,134.77 |
-| | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +2.36% | +12.23% | 52,108.86 |
-| | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +1.31% | +11.53% | 6,792.75 |
-| | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +1.24% | +8.83% | 37,466.30 |
+| | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +11.01% | +14.75% | 2,358.89 |
+| | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +7.72% | +13.58% | 2,134.77 |
+| | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +3.80% | +11.92% | 59,236.23 |
+| | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +2.32% | +11.52% | 7,740.28 |
+| | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +2.23% | +8.55% | 37,466.30 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-large-cap-fund-direct-growth) | | | | |
@@ -272,11 +272,75 @@ Also manages these schemes
 
 Education
 
-Mr. Dhruv has done B.Com, CA and CFA
+Mr. Kagalkar is a B.E. (Production) and MMS (Finance)
 
 Experience
 
-Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells
+Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.
+
+Also manages these schemes
+
+[HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth)
+
+[HDFC Focused Fund Direct Growth](/mutual-funds/hdfc-focused-fund-direct-growth)
+
+[HDFC Infrastructure Fund Direct Growth](/mutual-funds/hdfc-infrastructure-fund-direct-growth)
+
+[HDFC Conservative Hybrid Fund Direct Growth](/mutual-funds/hdfc-conservative-hybrid-fund-direct-growth)
+
+[HDFC Mid Cap Fund Direct Growth](/mutual-funds/hdfc-mid-cap-fund-direct-growth)
+
+[HDFC Equity Savings Direct Plan Growth](/mutual-funds/hdfc-equity-savings-fund-direct-growth)
+
+[HDFC Multi Asset Allocation Fund Direct Growth](/mutual-funds/hdfc-multi-asset-allocation-fund-direct-growth)
+
+[HDFC Aggressive Hybrid Fund Direct Plan Growth](/mutual-funds/hdfc-aggressive-hybrid-fund-direct-plan-growth)
+
+[HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth)
+
+[HDFC Large & Mid Cap Fund Direct Growth](/mutual-funds/hdfc-large-mid-cap-fund-direct-growth)
+
+[HDFC Small Cap Fund Direct Growth](/mutual-funds/hdfc-small-cap-fund-direct-growth)
+
+[HDFC Dividend Yield Fund Direct Growth](/mutual-funds/hdfc-dividend-yield-fund-direct-growth)
+
+[HDFC Housing Opportunities Fund Direct Growth](/mutual-funds/hdfc-housing-opportunities-fund-direct-growth)
+
+[HDFC Multi Asset Active FoF Direct Growth](/mutual-funds/hdfc-multi-asset-active-fof-direct-growth)
+
+[HDFC Banking & Financial Services Fund Direct Growth](/mutual-funds/hdfc-banking-financial-services-fund-direct-growth)
+
+[HDFC Multi Cap Fund Direct Growth](/mutual-funds/hdfc-multi-cap-fund-direct-growth)
+
+[HDFC Business Cycle Fund Direct Growth](/mutual-funds/hdfc-business-cycle-fund-direct-growth)
+
+[HDFC MNC Fund Direct Growth](/mutual-funds/hdfc-mnc-fund-direct-growth)
+
+[HDFC Defence Fund Direct Growth](/mutual-funds/hdfc-defence-fund-direct-growth)
+
+[HDFC Consumption Fund Direct Growth](/mutual-funds/hdfc-consumption-fund-direct-growth)
+
+[HDFC Transportation and Logistics Fund Direct Growth](/mutual-funds/hdfc-transportation-and-logistics-fund-direct-growth)
+
+[HDFC Technology Fund Direct Growth](/mutual-funds/hdfc-technology-fund-direct-growth)
+
+[HDFC Pharma And Healthcare Fund Direct Growth](/mutual-funds/hdfc-pharma-and-healthcare-fund-direct-growth)
+
+[HDFC Manufacturing Fund Direct Growth](/mutual-funds/hdfc-manufacturing-fund-direct-growth)
+
+[HDFC Innovation Fund Direct Growth](/mutual-funds/hdfc-innovation-fund-direct-growth)
+
+[HDFC Gold Silver Passive FoF Direct Growth](/mutual-funds/hdfc-gold-silver-passive-fof-direct-growth)
+
+###
+
+Education
+
+Mr.Agrawal is a B.E and MBM.
+
+Experience
+
+Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.
 
 Also manages these schemes
 
@@ -318,6 +382,10 @@ Also manages these schemes
 
 [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth)
 
+[H SIF Hybrid Long Short Fund Direct Growth](/mutual-funds/h-sif-hybrid-long-short-fund-direct-growth)
+
+[H SIF Equity Ex Top 100 Long Short Fund Direct Growth](/mutual-funds/h-sif-equity-ex-top-100-long-short-fund-direct-growth)
+
 [HDFC Credit Risk Fund Direct Growth](/mutual-funds/hdfc-credit-risk-fund-direct-growth)
 
 [HDFC Banking and PSU Debt Fund Direct Growth](/mutual-funds/hdfc-banking-and-psu-debt-fund-direct-growth)
@@ -326,13 +394,21 @@ Also manages these schemes
 
 [HDFC Large & Mid Cap Fund Direct Growth](/mutual-funds/hdfc-large-mid-cap-fund-direct-growth)
 
+[HDFC Small Cap Fund Direct Growth](/mutual-funds/hdfc-small-cap-fund-direct-growth)
+
 [HDFC Ultra Short Term Fund Direct Growth](/mutual-funds/hdfc-ultra-short-term-fund-direct-growth)
 
 [HDFC Liquid Direct Plan Growth](/mutual-funds/hdfc-liquid-fund-direct-growth)
 
-[HDFC Overnight Fund Direct Growth](/mutual-funds/hdfc-overnight-fund-direct-growth)
-
 [HDFC Money Market Fund Direct Growth](/mutual-funds/hdfc-money-market-fund-direct-growth)
+
+[HDFC Retirement Fund Equity Plan Direct Growth](/mutual-funds/hdfc-retirement-fund-equity-plan-direct-growth)
+
+[HDFC Retirement Fund Hybrid Equity Plan Direct Growth](/mutual-funds/hdfc-retirement-fund-hybrid-equity-plan-direct-growth)
+
+[HDFC Retirement Fund Hybrid Debt Plan Direct Growth](/mutual-funds/hdfc-retirement-fund-hybrid-debt-plan-direct-growth)
+
+[HDFC Dividend Yield Fund Direct Growth](/mutual-funds/hdfc-dividend-yield-fund-direct-growth)
 
 [HDFC Housing Opportunities Fund Direct Growth](/mutual-funds/hdfc-housing-opportunities-fund-direct-growth)
 
@@ -366,7 +442,7 @@ Also manages these schemes
 
 HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,3
 
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹1,286.99.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹1,294.67.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 
 ...Read more
@@ -431,7 +507,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.19% since its inception.
+The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.22% since its inception.
 
 ###
 
@@ -439,13 +515,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 07 Dec 2026...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 09 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 07 Dec 2026.
+of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 09 Dec 2026.
 
 ###
 
@@ -462,7 +538,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,286.99 as of 04 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,294.67 as of 09 Dec 2026.
 
 ###
 

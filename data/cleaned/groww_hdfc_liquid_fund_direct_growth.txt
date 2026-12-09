@@ -8,70 +8,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 06 Dec 2023 | ₹46.35 |
-| 25 Dec 2023 | ₹46.52 |
-| 12 Jan 2024 | ₹46.70 |
-| 31 Jan 2024 | ₹46.86 |
-| 18 Feb 2024 | ₹47.03 |
-| 08 Mar 2024 | ₹47.22 |
-| 26 Mar 2024 | ₹47.37 |
-| 14 Apr 2024 | ₹47.61 |
-| 02 May 2024 | ₹47.76 |
-| 21 May 2024 | ₹47.94 |
-| 09 Jun 2024 | ₹48.11 |
-| 27 Jun 2024 | ₹48.27 |
-| 16 Jul 2024 | ₹48.46 |
-| 03 Aug 2024 | ₹48.62 |
-| 22 Aug 2024 | ₹48.80 |
-| 09 Sep 2024 | ₹48.96 |
-| 28 Sep 2024 | ₹49.14 |
-| 17 Oct 2024 | ₹49.33 |
-| 04 Nov 2024 | ₹49.50 |
-| 23 Nov 2024 | ₹49.67 |
-| 11 Dec 2024 | ₹49.84 |
-| 30 Dec 2024 | ₹50.02 |
-| 17 Jan 2025 | ₹50.19 |
-| 05 Feb 2025 | ₹50.38 |
-| 23 Feb 2025 | ₹50.55 |
-| 14 Mar 2025 | ₹50.72 |
-| 02 Apr 2025 | ₹51.01 |
-| 20 Apr 2025 | ₹51.17 |
-| 09 May 2025 | ₹51.32 |
-| 27 May 2025 | ₹51.50 |
-| 15 Jun 2025 | ₹51.67 |
-| 03 Jul 2025 | ₹51.84 |
-| 22 Jul 2025 | ₹51.98 |
-| 09 Aug 2025 | ₹52.12 |
-| 28 Aug 2025 | ₹52.27 |
-| 16 Sep 2025 | ₹52.43 |
-| 04 Oct 2025 | ₹52.58 |
-| 23 Oct 2025 | ₹52.73 |
-| 10 Nov 2025 | ₹52.89 |
-| 29 Nov 2025 | ₹53.05 |
-| 17 Dec 2025 | ₹53.19 |
-| 05 Jan 2026 | ₹53.37 |
-| 23 Jan 2026 | ₹53.49 |
-| 11 Feb 2026 | ₹53.69 |
-| 02 Mar 2026 | ₹53.85 |
-| 20 Mar 2026 | ₹53.99 |
-| 08 Apr 2026 | ₹54.29 |
-| 26 Apr 2026 | ₹54.45 |
-| 15 May 2026 | ₹54.59 |
-| 02 Jun 2026 | ₹54.76 |
-| 21 Jun 2026 | ₹54.99 |
-| 10 Jul 2026 | ₹55.18 |
-| 28 Jul 2026 | ₹55.34 |
-| 16 Aug 2026 | ₹55.53 |
-| 03 Sep 2026 | ₹55.73 |
-| 22 Sep 2026 | ₹55.89 |
-| 10 Oct 2026 | ₹56.06 |
-| 29 Oct 2026 | ₹56.18 |
-| 16 Nov 2026 | ₹56.39 |
-| 05 Dec 2026 | ₹56.57 |
+| 08 Dec 2023 | ₹46.37 |
+| 27 Dec 2023 | ₹46.53 |
+| 14 Jan 2024 | ₹46.72 |
+| 02 Feb 2024 | ₹46.88 |
+| 20 Feb 2024 | ₹47.05 |
+| 10 Mar 2024 | ₹47.23 |
+| 28 Mar 2024 | ₹47.42 |
+| 16 Apr 2024 | ₹47.63 |
+| 04 May 2024 | ₹47.78 |
+| 23 May 2024 | ₹47.96 |
+| 11 Jun 2024 | ₹48.13 |
+| 29 Jun 2024 | ₹48.29 |
+| 18 Jul 2024 | ₹48.48 |
+| 05 Aug 2024 | ₹48.64 |
+| 24 Aug 2024 | ₹48.82 |
+| 11 Sep 2024 | ₹48.98 |
+| 30 Sep 2024 | ₹49.17 |
+| 19 Oct 2024 | ₹49.35 |
+| 06 Nov 2024 | ₹49.51 |
+| 25 Nov 2024 | ₹49.69 |
+| 13 Dec 2024 | ₹49.85 |
+| 01 Jan 2025 | ₹50.04 |
+| 19 Jan 2025 | ₹50.21 |
+| 07 Feb 2025 | ₹50.40 |
+| 25 Feb 2025 | ₹50.57 |
+| 16 Mar 2025 | ₹50.74 |
+| 04 Apr 2025 | ₹51.02 |
+| 22 Apr 2025 | ₹51.19 |
+| 11 May 2025 | ₹51.34 |
+| 29 May 2025 | ₹51.52 |
+| 17 Jun 2025 | ₹51.69 |
+| 05 Jul 2025 | ₹51.85 |
+| 24 Jul 2025 | ₹52.00 |
+| 11 Aug 2025 | ₹52.14 |
+| 30 Aug 2025 | ₹52.29 |
+| 18 Sep 2025 | ₹52.44 |
+| 06 Oct 2025 | ₹52.60 |
+| 25 Oct 2025 | ₹52.75 |
+| 12 Nov 2025 | ₹52.90 |
+| 01 Dec 2025 | ₹53.06 |
+| 19 Dec 2025 | ₹53.21 |
+| 07 Jan 2026 | ₹53.37 |
+| 25 Jan 2026 | ₹53.51 |
+| 13 Feb 2026 | ₹53.71 |
+| 04 Mar 2026 | ₹53.87 |
+| 22 Mar 2026 | ₹54.01 |
+| 10 Apr 2026 | ₹54.32 |
+| 28 Apr 2026 | ₹54.46 |
+| 17 May 2026 | ₹54.61 |
+| 04 Jun 2026 | ₹54.79 |
+| 23 Jun 2026 | ₹55.00 |
+| 12 Jul 2026 | ₹55.20 |
+| 30 Jul 2026 | ₹55.36 |
+| 18 Aug 2026 | ₹55.55 |
+| 05 Sep 2026 | ₹55.75 |
+| 24 Sep 2026 | ₹55.89 |
+| 12 Oct 2026 | ₹56.07 |
+| 31 Oct 2026 | ₹56.20 |
+| 18 Nov 2026 | ₹56.41 |
+| 07 Dec 2026 | ₹56.59 |
 
-NAV: 06 Dec '26
+NAV: 09 Dec '26
 
-₹5,656.82
+₹5,660.02
 
 Min. for SIP
 
@@ -79,7 +79,7 @@ Min. for SIP
 
 Fund size (AUM)
 
-₹71,083.13 Cr
+₹75,878.05 Cr
 
 Expense ratio
 
@@ -101,164 +101,160 @@ Monthly investment
 | --- | --- | --- | --- | --- |
 | 1 year | ₹1,200 | ₹1,236 | | +3.00% |
 | 3 years | ₹3,600 | ₹3,959 | | +9.97% |
-| 5 years | ₹6,000 | ₹7,075 | | +17.92% |
-| 10 years | ₹12,000 | ₹16,314 | | +35.95% |
+| 5 years | ₹6,000 | ₹7,076 | | +17.93% |
+| 10 years | ₹12,000 | ₹16,323 | | +36.02% |
 
-## Holdings (151)
+## Holdings (147)
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
-| 91 DTB (17-DEC-2026) | Financial | Treasury Bills | 3.99% |
-| Repo | Unspecified | Repo | 3.55% |
-| 91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 3.49% |
-| Union Bank of India^ | Financial | Certificate of Deposit | 2.81% |
-| Reliance Retail Ventures Ltd - 08/12/2026\*\* | Diversified | Commercial Paper | 2.79% |
-| SIDBI CP RED 02-12-2026\*\* | Financial | Commercial Paper | 2.52% |
-| Export-Import Bank Of India (10-Dec-2026) \*\* | Financial | Commercial Paper | 2.09% |
-| BANK OF INDIA CD 11-12-26#\*\* | Financial | Certificate of Deposit | 2.09% |
-| 91 DAY T-BILL 07.01.27 | Financial | Treasury Bills | 2.09% |
-| NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT 90D CP 23NOV26 | Financial | Commercial Paper | 1.75% |
-| Reliance Industries Ltd.^ | Energy & Utilities | Commercial Paper | 1.75% |
-| Reliance Industries Limited (05/01/2027) \*\* | Energy & Utilities | Commercial Paper | 1.74% |
-| 91 DTB (24-DEC-2026) | Financial | Treasury Bills | 1.65% |
-| Small Industries Dev Bank of India (17/12/2026) \*\* | Financial | Commercial Paper | 1.53% |
-| YES BANK LIMITED CD 16NOV26 | Financial | Certificate of Deposit | 1.40% |
-| Reliance Industries Ltd. (MD 09/12/2026)\*\* | Energy & Utilities | Commercial Paper | 1.40% |
-| Bank of India (04/12/2026) \*\* | Financial | Certificate of Deposit | 1.40% |
-| NTPC Limited 2026 \*\* | Energy & Utilities | Commercial Paper | 1.40% |
-| NTPC Limited (23/11/2026) \*\* | Energy & Utilities | Commercial Paper | 1.40% |
-| National Bank For Agriculture & Rural Development CP 30/11/2026 | Financial | Commercial Paper | 1.40% |
-| BANK OF BARODA CD 11NOV26 | Financial | Certificate of Deposit | 1.26% |
-| ADITYA BIRLA CAPITAL LIMITED 90D CP 23NOV26 | Financial | Commercial Paper | 1.26% |
-| [CENTRAL GOVERNMENT LOAN 30950 GOI 15NV26 5.74 FV RS 100](/stocks/gs) | Entities | GOI Securities | 1.21% |
-| The Federal Bank Ltd.^ | Financial | Certificate of Deposit | 1.19% |
-| TITAN COMPANY LIMITED 90D CP 26NOV26 | Consumer Discretionary | Commercial Paper | 1.15% |
-| GODREJ CONSUMER PRODUCTS LIMITED 90D CP 05NOV26 | Consumer Staples | Commercial Paper | 1.12% |
-| ICICI Securities Ltd. (07/12/2026) \*\* | Financial | Commercial Paper | 1.12% |
-| TITAN COMPANY LTD CP 07-12-26\*\* | Consumer Discretionary | Commercial Paper | 1.12% |
-| Union Bank of India (07-Dec-2026) \*\* | Financial | Certificate of Deposit | 1.12% |
-| ICICI SECURITIES LIMITED 91D CP 05NOV26 | Financial | Commercial Paper | 1.09% |
-| ICICI SECURITIES LIMITED 91D CP 11NOV26 | Financial | Commercial Paper | 1.05% |
-| Yes Bank Ltd.^ | Financial | Certificate of Deposit | 1.05% |
-| GOVERNMENT OF INDIA 37449 182 DAYS TBILL 19NV26 FV RS 100 | Financial | Treasury Bills | 1.01% |
-| 182 Days Tbill (MD 17/12/2026) | Financial | Treasury Bills | 0.91% |
-| KOTAK SECURITIES LTD 91D CP 11NOV26 | Financial | Commercial Paper | 0.84% |
-| Kotak Securities Limited (03/12/2026) \*\* | Financial | Commercial Paper | 0.84% |
-| TATA CAPITAL LIMITED SR B STRPP-I 7.905 NCD 03DC26 FVRS1LAC | Financial | Debenture | 0.82% |
-| TITAN COMPANY LIMITED 90D CP 12NOV26 | Consumer Discretionary | Commercial Paper | 0.77% |
-| INDUSIND BANK LTD. CD 22JAN27 | Financial | Certificate of Deposit | 0.70% |
-| NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT CD 10NOV26 | Financial | Certificate of Deposit | 0.70% |
-| KOTAK SECURITIES LTD 91D CP 12NOV26 | Financial | Commercial Paper | 0.70% |
-| POONAWALLA FINCORP LIMITED 88D CP 06NOV26 | Financial | Commercial Paper | 0.70% |
-| TITAN COMPANY LTD. CP 03-12-26\*\* | Consumer Discretionary | Commercial Paper | 0.70% |
-| RELIANCE RETAIL VENTURES CP RED 11-12-26\*\* | Diversified | Commercial Paper | 0.70% |
-| KOTAK SECURITIES LTD CP RED 15-12-2026 \*\* | Financial | Commercial Paper | 0.70% |
-| Canara Bank\*\* | Financial | Certificate of Deposit | 0.70% |
-| Bajaj Auto Credit Limited^ | Financial | Commercial Paper | 0.70% |
-| NTPC Limited (27/11/2026) \*\* | Energy & Utilities | Commercial Paper | 0.70% |
-| \*\* - NABARD - CP - 05/01/2027 | Financial | Commercial Paper | 0.69% |
-| Small Industries Dev Bank of India 2027 \*\* | Financial | Commercial Paper | 0.69% |
-| Union Bank of India (20/01/2027) \*\* | Financial | Certificate of Deposit | 0.69% |
-| SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA CD 16DEC26 | Financial | Certificate of Deposit | 0.63% |
-| Power Finance Corporation Ltd (09-Dec-2026) \*\* | Financial | Commercial Paper | 0.63% |
-| Small Industries Development Bank of India (07/01/2027) | Financial | Commercial Paper | 0.62% |
-| KOTAK MAHINDRA BANK LIMITED CD 21DEC26 | Financial | Certificate of Deposit | 0.59% |
-| Reliance Retail Ventures Limited (27/11/2026) \*\* | Diversified | Commercial Paper | 0.59% |
-| ICICI HOME FINANCE COMPANY LIMITED 91D CP 12NOV26 | Financial | Commercial Paper | 0.56% |
-| SHAREKHAN LIMITED 91D CP 23NOV26 | Financial | Commercial Paper | 0.56% |
-| ADITYA BIRLA CAPITAL LIMITED 88D CP 13NOV26 | Financial | Commercial Paper | 0.56% |
-| Bajaj Financial Securities Limited^ | Financial | Commercial Paper | 0.56% |
-| Bank of India 15-DEC-2026\*\*# | Financial | Certificate of Deposit | 0.56% |
-| BAJAJ FINANCIAL SECURITIES LIMITED\*\* | Financial | Commercial Paper | 0.56% |
-| AXIS BANK LIMITED CD 13JAN27 | Financial | Certificate of Deposit | 0.55% |
-| Net Current Assets | Unspecified | Net Current Assets | 0.52% |
-| Birla Group Holdings Private Ltd\*\* | Financial | Commercial Paper | 0.52% |
-| INDUSIND BANK LTD. CD 07DEC26 | Financial | Certificate of Deposit | 0.49% |
-| IndusInd Bank Limited (11/12/2026) \*\* # | Financial | Certificate of Deposit | 0.49% |
-| Godrej Consumer Products Limited\*\* | Consumer Staples | Commercial Paper | 0.49% |
-| Kotak Securities Ltd.^ | Financial | Commercial Paper | 0.49% |
-| Tata Communications Limited^ | Technology | Commercial Paper | 0.49% |
-| GOVERNMENT OF INDIA 36848 364 DAYS TBILL 25DC26 FV RS 100 | Financial | Treasury Bills | 0.47% |
-| Tata Capital Housing Finance Limited\*\* | Financial | Commercial Paper | 0.47% |
-| National Bank For Agriculture and Rural Development (02/12/2026) \*\* | Financial | Commercial Paper | 0.45% |
-| GOVERNMENT OF INDIA 36839 364 DAYS TBILL 17DC26 FV RS 100 | Financial | Treasury Bills | 0.44% |
-| SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA CD 14JAN27 | Financial | Certificate of Deposit | 0.42% |
-| Export Import Bank of India (04/12/2026) \*\* | Financial | Commercial Paper | 0.42% |
-| Indian Oil Corporation Limited (08/12/2026) \*\* | Energy & Utilities | Commercial Paper | 0.42% |
-| SBICAP SECURITIES LIMITED\*\* | Financial | Commercial Paper | 0.42% |
-| Julius Baer Capital (India) Pvt. Ltd.^ | Financial | Commercial Paper | 0.42% |
-| LIC HOUSING FINANCE LTD 91D CP 26NOV26 | Financial | Commercial Paper | 0.38% |
-| Punjab National Bank\*\* | Financial | Certificate of Deposit | 0.38% |
-| 91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.37% |
-| CANARA BANK CD 18DEC26 | Financial | Certificate of Deposit | 0.36% |
-| BANK OF BARODA CD 05NOV26 | Financial | Certificate of Deposit | 0.35% |
-| HINDUSTAN PETROLEUM CORPORATION LIMITED 91D CP 13NOV26 | Energy & Utilities | Commercial Paper | 0.35% |
-| BAJAJ FINANCE LIMITED 91D CP 18NOV26 | Financial | Commercial Paper | 0.35% |
-| JULIUS BAER CAPITAL (INDIA) PRIVATE LIMITED 91D CP 16NOV26 | Financial | Commercial Paper | 0.35% |
-| National Bank For Agriculture & Rural Development (11-Dec-2026) \*\* | Financial | Commercial Paper | 0.35% |
-| Bharat Petroleum Corporation Limited\*\* | Energy & Utilities | Commercial Paper | 0.35% |
-| Punjab & Sind Bank (17-Dec-2026) \*\* | Financial | Certificate of Deposit | 0.35% |
-| IDBI Bank Ltd. (15/12/2026) \*\*# | Financial | Certificate of Deposit | 0.35% |
-| Union Bank of India (25/01/2027) # | Financial | Certificate of Deposit | 0.35% |
-| Aarti Industries Ltd.^ | Materials | Commercial Paper | 0.31% |
-| Others Class A2 AIF | Unspecified | Alternative Investment Fund | 0.28% |
-| SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA CD 10NOV26 | Financial | Certificate of Deposit | 0.28% |
-| EXPORT IMPORT BANK OF INDIA CD 11NOV26 | Financial | Certificate of Deposit | 0.28% |
-| PUNJAB NATIONAL BANK CD 15DEC26 | Financial | Certificate of Deposit | 0.28% |
-| MUTHOOT FINANCE LIMITED 358D CP 20JAN27 | Financial | Commercial Paper | 0.28% |
-| Kotak Securities Ltd.^ | Financial | Commercial Paper | 0.28% |
-| Sharekhan Limited (04/12/2026) \*\* | Financial | Commercial Paper | 0.28% |
-| Sikka Ports and Terminals Limited (04/12/2026) \*\* | Energy & Utilities | Commercial Paper | 0.28% |
-| DSP FINANCE PRIVATE LIMITED\*\* | Financial | Commercial Paper | 0.28% |
-| Nirma Ltd.^ | Consumer Staples | Commercial Paper | 0.28% |
-| ICICI Securities Ltd^ | Financial | Commercial Paper | 0.28% |
-| SBICAP SECURITIES LIMITED\*\* | Financial | Commercial Paper | 0.28% |
-| Julius Baer Capital (India) Pvt. Ltd.^ | Financial | Commercial Paper | 0.28% |
-| Sikka Ports and Terminals Limited (15/01/2027) | Energy & Utilities | Commercial Paper | 0.28% |
-| Tata Projects Ltd.^ | Industrials | Commercial Paper | 0.28% |
-| BAJAJ FINANCE LIMITED 91D CP 11NOV26 | Financial | Commercial Paper | 0.26% |
-| DSP FINANCE PRIVATE LIMITED 91D CP 13NOV26 | Financial | Commercial Paper | 0.25% |
-| SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA 209D CP 03DEC26 | Financial | Commercial Paper | 0.24% |
-| AXIS BANK LIMITED CD 07DEC26 | Financial | Certificate of Deposit | 0.24% |
-| [MINDSPACE BUSINESS PARKS REIT SR NCD7 8.03 NCD 10DC26 FVRS1LAC](/stocks/mindspace-business-parks-reit-975068) | Real Estate | Debenture | 0.23% |
-| STATE DEVELOPMENT LOAN 33797 GUJ 03JN27 7.43 FV RS 100 | Industrials | State Development Loan | 0.22% |
-| L&T FINANCE LIMITED 91D CP 05NOV26 | Financial | Commercial Paper | 0.22% |
-| GOVERNMENT OF INDIA 36814 364 DAYS TBILL 10DC26 FV RS 100 | Financial | Treasury Bills | 0.21% |
-| ADITYA BIRLA MONEY LIMITED 91D CP 13NOV26 | Financial | Commercial Paper | 0.21% |
-| BAJAJ FINANCIAL SECURITIES LIMITED 113D CP 10DEC26 | Financial | Commercial Paper | 0.21% |
-| GODREJ PROPERTIES LIMITED 91D CP 16NOV26 | Real Estate | Commercial Paper | 0.21% |
-| GODREJ PROPERTIES LIMITED 91D CP 17NOV26 | Real Estate | Commercial Paper | 0.21% |
-| GODREJ PROPERTIES LIMITED 91D CP 18NOV26 | Real Estate | Commercial Paper | 0.21% |
-| GODREJ PROPERTIES LIMITED 90D CP 23NOV26 | Real Estate | Commercial Paper | 0.21% |
-| Aditya Birla Money Limited^ | Financial | Commercial Paper | 0.21% |
-| GOVERNMENT OF INDIA 37816 091 DAYS TBILL 05NV26 FV RS 100 | Financial | Treasury Bills | 0.19% |
-| BANK OF BARODA CD 06NOV26 | Financial | Certificate of Deposit | 0.18% |
-| GOVERNMENT OF INDIA 36790 364 DAYS TBILL 03DC26 FV RS 100 | Financial | Treasury Bills | 0.17% |
-| GODREJ PROPERTIES LIMITED 91D CP 26NOV26 | Real Estate | Commercial Paper | 0.17% |
-| Uttar Pradesh State SDL 6.85 23/11/2026 | Unspecified | State Development Loan | 0.14% |
-| CANARA BANK CD 11NOV26 | Financial | Certificate of Deposit | 0.14% |
-| AXIS BANK LIMITED CD 14JAN27 | Financial | Certificate of Deposit | 0.14% |
-| JIO CREDIT LIMITED 90D CP 09NOV26 | Financial | Commercial Paper | 0.14% |
-| SBICAP SECURITIES LIMITED 91D CP 05NOV26 | Financial | Commercial Paper | 0.14% |
-| TATA REALTY AND INFRASTRUCTURE LIMITED 90D CP 23NOV26 | Industrials | Commercial Paper | 0.14% |
-| Network 18 Media & Investments Ltd\*\* | Consumer Discretionary | Commercial Paper | 0.14% |
-| Aditya Birla Money Limited^ | Financial | Commercial Paper | 0.14% |
-| Tamilnadu SGL 7.39 09/11/2026 | Unspecified | State Development Loan | 0.11% |
-| LIC HOUSING FINANCE LIMITED TR 417 OPT I 6.40 LOA 30NV26 FVRS10LAC | Financial | Debenture | 0.11% |
-| CANARA BANK CD 18NOV26 | Financial | Certificate of Deposit | 0.11% |
-| ICICI SECURITIES LIMITED 88D CP 06NOV26 | Financial | Commercial Paper | 0.10% |
+| Repo | Unspecified | Repo | 7.07% |
+| "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA 91D CP 08FEB27" | Financial | Commercial Paper | 6.49% |
+| 91 DTB (17-DEC-2026) | Financial | Treasury Bills | 3.75% |
+| 91 Days Treasury Bill 03-Dec-2026 | Financial | Treasury Bills | 3.29% |
+| Reliance Retail Ventures Ltd - 08/12/2026\*\* | Diversified | Commercial Paper | 2.63% |
+| UNION BANK OF INDIA CD 22FEB27 | Financial | Certificate of Deposit | 2.59% |
+| "EXPORT IMPORT BANK OF INDIA 91D CP 04FEB27" | Financial | Commercial Paper | 1.95% |
+| "BANK OF INDIA CD 10FEB27" | Financial | Certificate of Deposit | 1.95% |
+| "GODREJ CONSUMER PRODUCTS LIMITED 50D CP 24DEC26" | Consumer Staples | Commercial Paper | 1.84% |
+| "BANK OF INDIA CD 10FEB27" | Financial | Certificate of Deposit | 1.83% |
+| Reliance Industries Ltd.^ | Energy & Utilities | Commercial Paper | 1.65% |
+| Reliance Industries Limited (05/01/2027) \*\* | Energy & Utilities | Commercial Paper | 1.64% |
+| 91 DTB (24-DEC-2026) | Financial | Treasury Bills | 1.56% |
+| 91 DAY T-BILL 07.01.27 | Financial | Treasury Bills | 1.48% |
+| Small Industries Dev Bank of India (17/12/2026) \*\* | Financial | Commercial Paper | 1.45% |
+| "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT 91D CP 12FEB27" | Financial | Commercial Paper | 1.43% |
+| "RELIANCE RETAIL VENTURES LIMITED 91D CP 26FEB27" | Diversified | Commercial Paper | 1.42% |
+| Reliance Industries Ltd. (MD 09/12/2026)\*\* | Energy & Utilities | Commercial Paper | 1.32% |
+| NTPC Limited 2026 \*\* | Energy & Utilities | Commercial Paper | 1.32% |
+| "TATA STEEL LIMITED 45D CP 28DEC26" | Materials | Commercial Paper | 1.31% |
+| "ADITYA BIRLA CAPITAL LIMITED 56D CP 28DEC26" | Financial | Commercial Paper | 1.31% |
+| "ICICI SECURITIES LIMITED 74D CP 25JAN27" | Financial | Commercial Paper | 1.27% |
+| EXPORT IMPORT BANK OF INDIA CD 29JAN27 | Financial | Certificate of Deposit | 1.14% |
+| TITAN COMPANY LTD CP 07-12-26\*\* | Consumer Discretionary | Commercial Paper | 1.05% |
+| INDUSIND BANK LTD. CD 29JAN27 | Financial | Certificate of Deposit | 1.01% |
+| Reverse Repo | Unspecified | Reverse Repo | 0.99% |
+| Yes Bank Ltd.^ | Financial | Certificate of Deposit | 0.99% |
+| "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED 82D CP 01FEB27" | Financial | Commercial Paper | 0.97% |
+| National Bank For Agriculture and Rural Development (02/12/2026) \*\* | Financial | Commercial Paper | 0.96% |
+| ICICI Securities Ltd. (07/12/2026) \*\* | Financial | Commercial Paper | 0.92% |
+| Export-Import Bank Of India (10-Dec-2026) \*\* | Financial | Commercial Paper | 0.92% |
+| "ADITYA BIRLA HOUSING FINANCE LIMITED 91D CP 08FEB27" | Financial | Commercial Paper | 0.78% |
+| "JIO CREDIT LIMITED 91D CP 11FEB27" | Financial | Commercial Paper | 0.78% |
+| RELIANCE RETAIL VENTURES CP RED 11-12-26\*\* | Diversified | Commercial Paper | 0.66% |
+| Kotak Securities Limited (03/12/2026) \*\* | Financial | Commercial Paper | 0.66% |
+| Bank of India (04/12/2026) \*\* | Financial | Certificate of Deposit | 0.66% |
+| KOTAK SECURITIES LTD CP RED 15-12-2026 \*\* | Financial | Commercial Paper | 0.66% |
+| Bajaj Auto Credit Limited^ | Financial | Commercial Paper | 0.66% |
+| "KNOWLEDGE REALTY TRUST 49D CP 24DEC26" | Real Estate | Commercial Paper | 0.66% |
+| BANK OF BARODA CD 12FEB27 | Financial | Certificate of Deposit | 0.65% |
+| \*\* - NABARD - CP - 05/01/2027 | Financial | Commercial Paper | 0.65% |
+| Small Industries Dev Bank of India 2027 \*\* | Financial | Commercial Paper | 0.65% |
+| Union Bank of India (20/01/2027) \*\* | Financial | Certificate of Deposit | 0.65% |
+| "PUNJAB NATIONAL BANK CD 01JAN27" | Financial | Certificate of Deposit | 0.65% |
+| "BANK OF BARODA CD 01FEB27" | Financial | Certificate of Deposit | 0.65% |
+| "BAJAJ FINANCE LIMITED 91D CP 27JAN27" | Financial | Commercial Paper | 0.65% |
+| "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT 91D CP 11FEB27" | Financial | Commercial Paper | 0.65% |
+| "UNION BANK OF INDIA CD 24FEB27" | Financial | Certificate of Deposit | 0.65% |
+| "UCO BANK CD 26FEB27" | Financial | Certificate of Deposit | 0.65% |
+| "BANK OF INDIA CD 26FEB27" | Financial | Certificate of Deposit | 0.65% |
+| "BANK OF INDIA CD 01MAR27" | Financial | Certificate of Deposit | 0.65% |
+| "TATA STEEL LIMITED 70D CP 29JAN27" | Materials | Commercial Paper | 0.65% |
+| "GOVERNMENT OF INDIA 11/02/2027 MATURING 91 DTB" | Financial | Treasury Bills | 0.63% |
+| Power Finance Corporation Ltd (09-Dec-2026) \*\* | Financial | Commercial Paper | 0.59% |
+| Small Industries Development Bank of India (07/01/2027) | Financial | Commercial Paper | 0.59% |
+| KOTAK MAHINDRA BANK LIMITED CD 21DEC26 | Financial | Certificate of Deposit | 0.56% |
+| Bajaj Financial Securities Limited^ | Financial | Commercial Paper | 0.53% |
+| Bank of India 15-DEC-2026\*\*# | Financial | Certificate of Deposit | 0.53% |
+| BAJAJ FINANCIAL SECURITIES LIMITED\*\* | Financial | Commercial Paper | 0.53% |
+| AXIS BANK LIMITED CD 13JAN27 | Financial | Certificate of Deposit | 0.52% |
+| 91 DAY T-BILL 28.01.27 | Financial | Treasury Bills | 0.52% |
+| "SHAREKHAN LIMITED 90D CP 18FEB27" | Financial | Commercial Paper | 0.52% |
+| 182 Days Tbill (MD 17/12/2026) | Financial | Treasury Bills | 0.49% |
+| Birla Group Holdings Private Ltd\*\* | Financial | Commercial Paper | 0.49% |
+| NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT CD 28JAN27 | Financial | Certificate of Deposit | 0.46% |
+| INDUSIND BANK LTD. CD 22JAN27 | Financial | Certificate of Deposit | 0.46% |
+| IndusInd Bank Limited (11/12/2026) \*\* # | Financial | Certificate of Deposit | 0.46% |
+| Godrej Consumer Products Limited\*\* | Consumer Staples | Commercial Paper | 0.46% |
+| Kotak Securities Ltd.^ | Financial | Commercial Paper | 0.46% |
+| ICICI Securities Limited (22/12/2026) | Financial | Commercial Paper | 0.46% |
+| Tata Communications Limited^ | Technology | Commercial Paper | 0.46% |
+| GOVERNMENT OF INDIA 36848 364 DAYS TBILL 25DC26 FV RS 100 | Financial | Treasury Bills | 0.45% |
+| "EXPORT IMPORT BANK OF INDIA 91D CP 10FEB27" | Financial | Certificate of Deposit | 0.45% |
+| Tata Capital Housing Finance Limited\*\* | Financial | Commercial Paper | 0.44% |
+| Export Import Bank of India (04/12/2026) \*\* | Financial | Commercial Paper | 0.40% |
+| TATA CAPITAL LIMITED SR B STRPP-I 7.905 NCD 03DC26 FVRS1LAC | Financial | Debenture | 0.39% |
+| SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA CD 14JAN27 | Financial | Certificate of Deposit | 0.39% |
+| Indian Oil Corporation Limited (08/12/2026) \*\* | Energy & Utilities | Commercial Paper | 0.39% |
+| SBICAP SECURITIES LIMITED\*\* | Financial | Commercial Paper | 0.39% |
+| Julius Baer Capital (India) Pvt. Ltd.^ | Financial | Commercial Paper | 0.39% |
+| "JULIUS BAER CAPITAL (INDIA) PRIVATE LIMITED 91D CP 03FEB27" | Financial | Commercial Paper | 0.39% |
+| "JULIUS BAER CAPITAL (INDIA) PRIVATE LIMITED 91D CP 04FEB27" | Financial | Commercial Paper | 0.39% |
+| Punjab National Bank\*\* | Financial | Certificate of Deposit | 0.36% |
+| "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED 91D CP 02FEB27" | Financial | Commercial Paper | 0.36% |
+| 91 DAYS TBILL RED 10-12-2026 | Financial | Treasury Bills | 0.35% |
+| CANARA BANK CD 18DEC26 | Financial | Certificate of Deposit | 0.34% |
+| National Bank For Agriculture & Rural Development (11-Dec-2026) \*\* | Financial | Commercial Paper | 0.33% |
+| Bharat Petroleum Corporation Limited\*\* | Energy & Utilities | Commercial Paper | 0.33% |
+| IDBI Bank Ltd. (15/12/2026) \*\*# | Financial | Certificate of Deposit | 0.33% |
+| Union Bank of India (25/01/2027) # | Financial | Certificate of Deposit | 0.33% |
+| "PUNJAB NATIONAL BANK CD 24FEB27" | Financial | Certificate of Deposit | 0.32% |
+| "IDFC FIRST BANK LIMITED CD 23FEB27" | Financial | Certificate of Deposit | 0.32% |
+| Aarti Industries Ltd.^ | Materials | Commercial Paper | 0.30% |
+| CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED 364D CP 22JAN27 | Financial | Commercial Paper | 0.29% |
+| "DSP FINANCE PRIVATE LIMITED 91D CP 08FEB27" | Financial | Commercial Paper | 0.29% |
+| GOVERNMENT OF INDIA 36839 364 DAYS TBILL 17DC26 FV RS 100 | Financial | Treasury Bills | 0.28% |
+| Others Class A2 AIF | Unspecified | Alternative Investment Fund | 0.26% |
+| PUNJAB NATIONAL BANK CD 15DEC26 | Financial | Certificate of Deposit | 0.26% |
+| MUTHOOT FINANCE LIMITED 358D CP 20JAN27 | Financial | Commercial Paper | 0.26% |
+| Sharekhan Limited (04/12/2026) \*\* | Financial | Commercial Paper | 0.26% |
+| Sikka Ports and Terminals Limited (04/12/2026) \*\* | Energy & Utilities | Commercial Paper | 0.26% |
+| DSP FINANCE PRIVATE LIMITED\*\* | Financial | Commercial Paper | 0.26% |
+| Nirma Ltd.^ | Consumer Staples | Commercial Paper | 0.26% |
+| ICICI Securities Ltd^ | Financial | Commercial Paper | 0.26% |
+| Union Bank of India (28/12/2026) # | Financial | Certificate of Deposit | 0.26% |
+| SBICAP SECURITIES LIMITED\*\* | Financial | Commercial Paper | 0.26% |
+| Julius Baer Capital (India) Pvt. Ltd.^ | Financial | Commercial Paper | 0.26% |
+| Sikka Ports and Terminals Limited (15/01/2027) | Energy & Utilities | Commercial Paper | 0.26% |
+| Tata Projects Ltd.^ | Industrials | Commercial Paper | 0.26% |
+| "BAJAJ FINANCIAL SECURITIES LIMITED 53D CP 04JAN27" | Financial | Commercial Paper | 0.26% |
+| "BAJAJ FINANCIAL SECURITIES LIMITED 53D CP 05JAN27" | Financial | Commercial Paper | 0.26% |
+| "NETWORK18 MEDIA & INVESTMENTS LIMITED 91D CP 12FEB27" | Consumer Discretionary | Commercial Paper | 0.26% |
+| "REC LIMITED 91D CP 22FEB27" | Financial | Commercial Paper | 0.26% |
+| "DSP FINANCE PRIVATE LIMITED 91D CP 12FEB27" | Financial | Commercial Paper | 0.23% |
+| [MINDSPACE BUSINESS PARKS REIT SR NCD7 8.03 NCD 10DC26 FVRS1LAC](/stocks/mindspace-business-parks-reit-975068) | Real Estate | Debenture | 0.21% |
+| STATE DEVELOPMENT LOAN 33797 GUJ 03JN27 7.43 FV RS 100 | Industrials | State Development Loan | 0.20% |
+| GOVERNMENT OF INDIA 36814 364 DAYS TBILL 10DC26 FV RS 100 | Financial | Treasury Bills | 0.20% |
+| BAJAJ FINANCIAL SECURITIES LIMITED 113D CP 10DEC26 | Financial | Commercial Paper | 0.20% |
+| "ICICI SECURITIES LIMITED 53D CP 28DEC26" | Financial | Commercial Paper | 0.20% |
+| "HINDUSTAN PETROLEUM CORPORATION LIMITED 31D CP 28DEC26" | Energy & Utilities | Commercial Paper | 0.20% |
+| GOVERNMENT OF INDIA 36790 364 DAYS TBILL 03DC26 FV RS 100 | Financial | Treasury Bills | 0.16% |
+| "ADITYA BIRLA MONEY LIMITED 91D CP 01FEB27" | Financial | Commercial Paper | 0.16% |
+| AXIS BANK LIMITED CD 14JAN27 | Financial | Certificate of Deposit | 0.13% |
+| PANATONE FINVEST LIMITED 364D CP 11JAN27 | Financial | Commercial Paper | 0.13% |
+| MUTHOOT FINANCE LIMITED 352D CP 15JAN27 | Financial | Commercial Paper | 0.13% |
+| Bajaj Finance Limited (03/12/2026) | Financial | Commercial Paper | 0.13% |
+| Aditya Birla Money Limited^ | Financial | Commercial Paper | 0.13% |
+| "BAJAJ FINANCIAL SECURITIES LIMITED 91D CP 12FEB27" | Financial | Commercial Paper | 0.13% |
+| Tata Capital Limited (04/12/2026) | Financial | Commercial Paper | 0.11% |
+| [SMFG INDIA HOME FINANCE COMPANY LIMITED SR 25 8.35 NCD 15JN27 FVRS1LAC](/stocks/smfg-india-home-finance-company-limited-211034) | Financial | Non Convertible Debenture | 0.10% |
 | Aarti Industries Ltd.^ | Materials | Commercial Paper | 0.10% |
-| AXIS BANK LIMITED CD 27NOV26 | Financial | Certificate of Deposit | 0.07% |
-| SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA CD 04DEC26 | Financial | Certificate of Deposit | 0.07% |
 | INFINA FINANCE PRIVATE LIMITED 364D CP 14DEC26 | Financial | Commercial Paper | 0.07% |
+| NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT CD 27JAN27 | Financial | Certificate of Deposit | 0.07% |
 | Aditya Birla Money Limited^ | Financial | Commercial Paper | 0.07% |
-| Aditya Birla Money Limited^ | Financial | Commercial Paper | 0.07% |
-| [REC Ltd SR-140 Bonds 7.52 07/11/2026](/stocks/rural-electrification-corporation-limited-955229) | Financial | Bonds | 0.04% |
-| NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT 91D CP 13NOV26 | Financial | Commercial Paper | 0.04% |
+| Union Bank of India (07-Dec-2026) \*\* | Financial | Certificate of Deposit | 0.07% |
+| "BARCLAYS INVESTMENTS & LOANS (INDIA) PRIVATE LIMITED 91D CP 01MAR27" | Financial | Commercial Paper | 0.06% |
+| [BAJAJ HOUSING FINANCE LIMITED 8.04 NCD 18JN27 FVRS1LAC](/stocks/bajaj-housing-finance-limited-975334) | Financial | Debenture | 0.03% |
+| [TATA CAPITAL HOUSING FINANCE LIMITED SR D 8.10 NCD 19FB27 FVRS1LAC](/stocks/tata-capital-housing-finance-limited-211170) | Financial | Debenture | 0.03% |
 | CANARA BANK CD 08JAN27 | Financial | Certificate of Deposit | 0.03% |
+| BIRLA GROUP HOLDINGS PRIVATE LIMITED 364D CP 04FEB27 | Financial | Commercial Paper | 0.03% |
 | INDIAN BANK CD 04DEC26 | Financial | Certificate of Deposit | 0.03% |
-| Reverse Repo | Unspecified | Reverse Repo | 0.02% |
-| [BAJAJ HOUSING FINANCE LIMITED 8.04 NCD 18JN27 FVRS1LAC](/stocks/bajaj-housing-finance-limited-975334) | Financial | Debenture | 0.01% |
+| GOVERNMENT OF INDIA 37706 182 DAYS TBILL 28JN27 FV RS 100 | Financial | Treasury Bills | 0.03% |
+| Central Bank of India (09-Dec-2026) \*\* | Financial | Certificate of Deposit | 0.03% |
+| AXIS SECURITIES LIMITED 364D CP 12FEB27 | Unspecified | Commercial Paper | 0.01% |
+| MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED 220D CP 25FEB27 | Financial | Commercial Paper | 0.01% |
+| NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 24C 7.83 BD 30DC26 FVRS1LAC | Financial | Bonds/NCDs | 0.00% |
+| Net Payables | Unspecified | Net Payables | -0.03% |
 
 ### Minimum investments
 
@@ -338,11 +334,11 @@ Returns are taxed as per your Income Tax slab.
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Aditya Birla Sun Life Liquid Fund Direct Growth](/mutual-funds/birla-sun-life-cash-plus-direct-growth) | +6.63% | +6.95% | 62,316.99 |
-| | [Axis Liquid Direct Fund Growth](/mutual-funds/axis-liquid-direct-fund-growth) | +6.65% | +6.95% | 53,784.03 |
-| | [Edelweiss Liquid Direct Growth](/mutual-funds/edelweiss-liquid-fund-direct-growth) | +6.61% | +6.95% | 17,830.71 |
-| | [Nippon India Liquid Fund Direct Growth](/mutual-funds/nippon-india-liquid-fund-direct-growth) | +6.61% | +6.93% | 44,504.55 |
-| | [PGIM India Liquid Fund Direct Plan Growth](/mutual-funds/pgim-india-liquid-fund-direct-plan-growth) | +6.61% | +6.92% | 1,772.98 |
+| | [Aditya Birla Sun Life Liquid Fund Direct Growth](/mutual-funds/birla-sun-life-cash-plus-direct-growth) | +6.64% | +6.95% | 74,102.50 |
+| | [Axis Liquid Direct Fund Growth](/mutual-funds/axis-liquid-direct-fund-growth) | +6.66% | +6.95% | 54,037.34 |
+| | [Edelweiss Liquid Direct Growth](/mutual-funds/edelweiss-liquid-fund-direct-growth) | +6.62% | +6.95% | 17,405.19 |
+| | [PGIM India Liquid Fund Direct Plan Growth](/mutual-funds/pgim-india-liquid-fund-direct-plan-growth) | +6.62% | +6.93% | 1,653.92 |
+| | [Nippon India Liquid Fund Direct Growth](/mutual-funds/nippon-india-liquid-fund-direct-growth) | +6.62% | +6.93% | 44,504.55 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-liquid-fund-direct-growth) | | | | |
@@ -353,11 +349,43 @@ Returns are taxed as per your Income Tax slab.
 
 Education
 
-Mr. Dhruv has done B.Com, CA and CFA
+Mr. Jangam has done B.Com, CA and CFA Level III.
 
 Experience
 
-Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells
+Prior to Joining HDFC Mutual Fund, he has worked with M.P. Chitale and Co. and EY.
+
+Also manages these schemes
+
+[HDFC Liquid Direct Plan Growth](/mutual-funds/hdfc-liquid-fund-direct-growth)
+
+[HDFC Overnight Fund Direct Growth](/mutual-funds/hdfc-overnight-fund-direct-growth)
+
+###
+
+Education
+
+Masters in Finance, Jamnalal Bajaj Institute of Management Studies, Bachelor of Engineering, University of Mumbai
+
+Experience
+
+Prior to joining the HDFC AMC, he was associated with SBI Funds Management Ltd, ICICI Bank Ltd, Jain Irrigation Systems Ltd
+
+Also manages these schemes
+
+[HDFC Liquid Direct Plan Growth](/mutual-funds/hdfc-liquid-fund-direct-growth)
+
+[HDFC Overnight Fund Direct Growth](/mutual-funds/hdfc-overnight-fund-direct-growth)
+
+###
+
+Education
+
+Mr.Agrawal is a B.E and MBM.
+
+Experience
+
+Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.
 
 Also manages these schemes
 
@@ -399,6 +427,10 @@ Also manages these schemes
 
 [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth)
 
+[H SIF Hybrid Long Short Fund Direct Growth](/mutual-funds/h-sif-hybrid-long-short-fund-direct-growth)
+
+[H SIF Equity Ex Top 100 Long Short Fund Direct Growth](/mutual-funds/h-sif-equity-ex-top-100-long-short-fund-direct-growth)
+
 [HDFC Credit Risk Fund Direct Growth](/mutual-funds/hdfc-credit-risk-fund-direct-growth)
 
 [HDFC Banking and PSU Debt Fund Direct Growth](/mutual-funds/hdfc-banking-and-psu-debt-fund-direct-growth)
@@ -407,13 +439,21 @@ Also manages these schemes
 
 [HDFC Large & Mid Cap Fund Direct Growth](/mutual-funds/hdfc-large-mid-cap-fund-direct-growth)
 
+[HDFC Small Cap Fund Direct Growth](/mutual-funds/hdfc-small-cap-fund-direct-growth)
+
 [HDFC Ultra Short Term Fund Direct Growth](/mutual-funds/hdfc-ultra-short-term-fund-direct-growth)
 
 [HDFC Liquid Direct Plan Growth](/mutual-funds/hdfc-liquid-fund-direct-growth)
 
-[HDFC Overnight Fund Direct Growth](/mutual-funds/hdfc-overnight-fund-direct-growth)
-
 [HDFC Money Market Fund Direct Growth](/mutual-funds/hdfc-money-market-fund-direct-growth)
+
+[HDFC Retirement Fund Equity Plan Direct Growth](/mutual-funds/hdfc-retirement-fund-equity-plan-direct-growth)
+
+[HDFC Retirement Fund Hybrid Equity Plan Direct Growth](/mutual-funds/hdfc-retirement-fund-hybrid-equity-plan-direct-growth)
+
+[HDFC Retirement Fund Hybrid Debt Plan Direct Growth](/mutual-funds/hdfc-retirement-fund-hybrid-debt-plan-direct-growth)
+
+[HDFC Dividend Yield Fund Direct Growth](/mutual-funds/hdfc-dividend-yield-fund-direct-growth)
 
 [HDFC Housing Opportunities Fund Direct Growth](/mutual-funds/hdfc-housing-opportunities-fund-direct-growth)
 
@@ -443,43 +483,11 @@ Also manages these schemes
 
 [HDFC Innovation Fund Direct Growth](/mutual-funds/hdfc-innovation-fund-direct-growth)
 
-###
-
-Education
-
-Mr. Jangam has done B.Com, CA and CFA Level III.
-
-Experience
-
-Prior to Joining HDFC Mutual Fund, he has worked with M.P. Chitale and Co. and EY.
-
-Also manages these schemes
-
-[HDFC Liquid Direct Plan Growth](/mutual-funds/hdfc-liquid-fund-direct-growth)
-
-[HDFC Overnight Fund Direct Growth](/mutual-funds/hdfc-overnight-fund-direct-growth)
-
-###
-
-Education
-
-Masters in Finance, Jamnalal Bajaj Institute of Management Studies, Bachelor of Engineering, University of Mumbai
-
-Experience
-
-Prior to joining the HDFC AMC, he was associated with SBI Funds Management Ltd, ICICI Bank Ltd, Jain Irrigation Systems Ltd
-
-Also manages these schemes
-
-[HDFC Liquid Direct Plan Growth](/mutual-funds/hdfc-liquid-fund-direct-growth)
-
-[HDFC Overnight Fund Direct Growth](/mutual-funds/hdfc-overnight-fund-direct-growth)
-
 ### About HDFC Liquid Direct Plan Growth
 
-HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 C
+HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671
 
-HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 06 Dec 2026 is ₹5,656.82.
+HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹5,660.02.
 The HDFC Liquid Direct Plan Growth is rated Moderate risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
 
 ...Read more
@@ -546,13 +554,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Liquid Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Liquid Direct Plan Growth is 0.17% as of 07 Dec 2026...
+The Expense Ratio of HDFC Liquid Direct Plan Growth is 0.17% as of 09 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Liquid Direct Plan Growth is ₹71,083.13Cr as of 07 Dec 2026.
+of HDFC Liquid Direct Plan Growth is ₹75,878.05Cr as of 09 Dec 2026.
 
 ###
 
@@ -569,7 +577,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Liquid Direct Plan Growth is ₹5,656.82 as of 06 Dec 2026.
+The NAV of HDFC Liquid Direct Plan Growth is ₹5,660.02 as of 09 Dec 2026.
 
 ###
 

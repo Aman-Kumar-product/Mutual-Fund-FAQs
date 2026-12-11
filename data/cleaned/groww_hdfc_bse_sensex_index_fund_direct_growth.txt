@@ -1,77 +1,77 @@
-+70123456789.4012345678940123456789%
++70123456789.1012345678990123456789%
 
 3Y annualised
 
--0.08% 1D
+-0.80% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 10 Dec 2023 | ₹652.60 |
-| 27 Dec 2023 | ₹675.70 |
-| 15 Jan 2024 | ₹682.32 |
-| 04 Feb 2024 | ₹669.39 |
-| 21 Feb 2024 | ₹683.42 |
-| 11 Mar 2024 | ₹688.10 |
-| 31 Mar 2024 | ₹691.26 |
-| 18 Apr 2024 | ₹682.52 |
-| 08 May 2024 | ₹676.21 |
-| 27 May 2024 | ₹703.83 |
-| 13 Jun 2024 | ₹722.21 |
-| 02 Jul 2024 | ₹750.82 |
-| 22 Jul 2024 | ₹755.54 |
-| 07 Aug 2024 | ₹741.50 |
-| 27 Aug 2024 | ₹769.59 |
-| 12 Sep 2024 | ₹779.88 |
-| 02 Oct 2024 | ₹776.08 |
-| 20 Oct 2024 | ₹763.42 |
-| 07 Nov 2024 | ₹748.68 |
-| 27 Nov 2024 | ₹744.61 |
-| 16 Dec 2024 | ₹759.99 |
-| 02 Jan 2025 | ₹746.07 |
-| 21 Jan 2025 | ₹719.64 |
-| 06 Feb 2025 | ₹733.62 |
-| 26 Feb 2025 | ₹703.43 |
-| 17 Mar 2025 | ₹709.83 |
-| 03 Apr 2025 | ₹710.35 |
-| 24 Apr 2025 | ₹746.52 |
-| 14 May 2025 | ₹777.86 |
-| 01 Jun 2025 | ₹768.67 |
-| 18 Jun 2025 | ₹769.52 |
-| 06 Jul 2025 | ₹790.93 |
-| 23 Jul 2025 | ₹779.55 |
-| 10 Aug 2025 | ₹764.75 |
-| 31 Aug 2025 | ₹763.39 |
-| 16 Sep 2025 | ₹785.57 |
-| 06 Oct 2025 | ₹778.18 |
-| 26 Oct 2025 | ₹806.11 |
-| 13 Nov 2025 | ₹804.30 |
-| 01 Dec 2025 | ₹809.71 |
-| 18 Dec 2025 | ₹807.61 |
-| 06 Jan 2026 | ₹807.83 |
-| 27 Jan 2026 | ₹783.05 |
-| 12 Feb 2026 | ₹785.96 |
-| 04 Mar 2026 | ₹761.05 |
-| 22 Mar 2026 | ₹691.24 |
-| 12 Apr 2026 | ₹730.59 |
-| 29 Apr 2026 | ₹731.34 |
-| 19 May 2026 | ₹716.68 |
-| 07 Jun 2026 | ₹700.48 |
-| 24 Jun 2026 | ₹736.27 |
-| 13 Jul 2026 | ₹736.23 |
-| 30 Jul 2026 | ₹746.89 |
-| 17 Aug 2026 | ₹739.48 |
-| 03 Sep 2026 | ₹732.64 |
-| 22 Sep 2026 | ₹716.37 |
-| 12 Oct 2026 | ₹699.10 |
-| 29 Oct 2026 | ₹712.96 |
-| 18 Nov 2026 | ₹795.20 |
-| 07 Dec 2026 | ₹808.38 |
+| 11 Dec 2023 | ₹649.08 |
+| 31 Dec 2023 | ₹674.40 |
+| 16 Jan 2024 | ₹667.13 |
+| 06 Feb 2024 | ₹673.40 |
+| 22 Feb 2024 | ₹683.27 |
+| 13 Mar 2024 | ₹682.77 |
+| 01 Apr 2024 | ₹690.22 |
+| 22 Apr 2024 | ₹688.58 |
+| 09 May 2024 | ₹679.84 |
+| 29 May 2024 | ₹691.82 |
+| 17 Jun 2024 | ₹725.08 |
+| 04 Jul 2024 | ₹751.05 |
+| 23 Jul 2024 | ₹752.91 |
+| 11 Aug 2024 | ₹749.21 |
+| 28 Aug 2024 | ₹772.84 |
+| 16 Sep 2024 | ₹781.64 |
+| 03 Oct 2024 | ₹768.47 |
+| 22 Oct 2024 | ₹753.45 |
+| 10 Nov 2024 | ₹748.76 |
+| 01 Dec 2024 | ₹755.94 |
+| 18 Dec 2024 | ₹746.17 |
+| 06 Jan 2025 | ₹736.41 |
+| 23 Jan 2025 | ₹717.61 |
+| 10 Feb 2025 | ₹718.85 |
+| 02 Mar 2025 | ₹689.01 |
+| 19 Mar 2025 | ₹719.69 |
+| 07 Apr 2025 | ₹699.61 |
+| 28 Apr 2025 | ₹756.80 |
+| 18 May 2025 | ₹773.90 |
+| 03 Jun 2025 | ₹765.80 |
+| 22 Jun 2025 | ₹774.66 |
+| 08 Jul 2025 | ₹791.84 |
+| 27 Jul 2025 | ₹767.39 |
+| 12 Aug 2025 | ₹764.77 |
+| 02 Sep 2025 | ₹765.31 |
+| 18 Sep 2025 | ₹784.91 |
+| 08 Oct 2025 | ₹780.50 |
+| 28 Oct 2025 | ₹808.17 |
+| 17 Nov 2025 | ₹805.35 |
+| 03 Dec 2025 | ₹810.90 |
+| 22 Dec 2025 | ₹813.26 |
+| 11 Jan 2026 | ₹797.51 |
+| 29 Jan 2026 | ₹782.33 |
+| 17 Feb 2026 | ₹796.47 |
+| 08 Mar 2026 | ₹737.78 |
+| 26 Mar 2026 | ₹699.65 |
+| 15 Apr 2026 | ₹741.42 |
+| 05 May 2026 | ₹741.26 |
+| 21 May 2026 | ₹717.95 |
+| 10 Jun 2026 | ₹703.40 |
+| 29 Jun 2026 | ₹730.46 |
+| 16 Jul 2026 | ₹746.90 |
+| 03 Aug 2026 | ₹750.76 |
+| 20 Aug 2026 | ₹742.39 |
+| 07 Sep 2026 | ₹723.65 |
+| 27 Sep 2026 | ₹696.66 |
+| 14 Oct 2026 | ₹711.46 |
+| 03 Nov 2026 | ₹740.16 |
+| 22 Nov 2026 | ₹789.57 |
+| 10 Dec 2026 | ₹810.26 |
 
-NAV: 09 Dec '26
+NAV: 11 Dec '26
 
-₹809.39
+₹810.26
 
 Min. for SIP
 
@@ -79,7 +79,7 @@ Min. for SIP
 
 Fund size (AUM)
 
-₹8,216.90 Cr
+₹9,352.43 Cr
 
 Expense ratio
 
@@ -99,46 +99,46 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,302 | | +8.50% |
-| 3 years | ₹3,600 | ₹3,923 | | +8.97% |
-| 5 years | ₹6,000 | ₹7,401 | | +23.35% |
-| 10 years | ₹12,000 | ₹21,823 | | +81.86% |
+| 1 year | ₹1,200 | ₹1,293 | | +7.75% |
+| 3 years | ₹3,600 | ₹3,896 | | +8.22% |
+| 5 years | ₹6,000 | ₹7,349 | | +22.48% |
+| 10 years | ₹12,000 | ₹21,664 | | +80.53% |
 
 ## Holdings (32)
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
-| [HDFC Bank Ltd](/stocks/hdfc-bank-ltd) | Financial | Equity | 11.96% |
-| [ICICI Bank Ltd](/stocks/icici-bank-ltd) | Financial | Equity | 11.32% |
-| [Reliance Industries Ltd](/stocks/reliance-industries-ltd) | Energy & Utilities | Equity | 8.73% |
-| [Bharti Airtel Ltd](/stocks/bharti-airtel-ltd) | Technology | Equity | 6.96% |
-| [Larsen & Toubro Ltd](/stocks/larsen-toubro-ltd) | Industrials | Equity | 5.11% |
-| [Infosys Ltd](/stocks/infosys-ltd) | Technology | Equity | 4.72% |
-| [State Bank of India](/stocks/state-bank-of-india) | Financial | Equity | 4.52% |
-| [Axis Bank Ltd](/stocks/axis-bank-ltd) | Financial | Equity | 3.94% |
-| [Kotak Mahindra Bank Ltd](/stocks/kotak-mahindra-bank-ltd) | Financial | Equity | 3.84% |
-| [ITC Ltd](/stocks/itc-ltd) | Consumer Staples | Equity | 2.90% |
-| [Mahindra & Mahindra Ltd](/stocks/mahindra-mahindra-ltd) | Consumer Discretionary | Equity | 2.88% |
-| [Tata Consultancy Services Ltd](/stocks/tata-consultancy-services-ltd) | Technology | Equity | 2.86% |
-| [Bajaj Finance Ltd](/stocks/bajaj-finance-ltd) | Financial | Equity | 2.85% |
-| [Zomato Ltd](/stocks/zomato-ltd) | Technology | Equity | 2.81% |
-| [Sun Pharmaceutical Industries Ltd](/stocks/sun-pharmaceutical-industries-ltd) | Healthcare | Equity | 2.17% |
-| [Titan Company Ltd](/stocks/titan-company-ltd) | Consumer Discretionary | Equity | 2.06% |
-| [Hindustan Unilever Ltd](/stocks/hindustan-unilever-ltd) | Consumer Staples | Equity | 1.88% |
-| [HCL Technologies Ltd](/stocks/hcl-technologies-ltd) | Technology | Equity | 1.71% |
-| [NTPC Ltd](/stocks/ntpc-ltd) | Energy & Utilities | Equity | 1.70% |
-| [Maruti Suzuki India Ltd](/stocks/maruti-suzuki-india-ltd) | Consumer Discretionary | Equity | 1.67% |
-| [Adani Ports and Special Economic Zone Ltd](/stocks/adani-ports-and-special-economic-zone-ltd) | Industrials | Equity | 1.63% |
-| [Tata Steel Ltd](/stocks/tata-steel-ltd) | Materials | Equity | 1.56% |
-| [Bharat Electronics Ltd](/stocks/bharat-electronics-ltd) | Industrials | Equity | 1.50% |
-| [Ultratech Cement Ltd](/stocks/ultratech-cement-ltd) | Materials | Equity | 1.47% |
-| [Power Grid Corporation of India Ltd](/stocks/power-grid-corporation-of-india-ltd) | Energy & Utilities | Equity | 1.36% |
-| [Tech Mahindra Ltd](/stocks/tech-mahindra-ltd) | Technology | Equity | 1.29% |
-| [Interglobe Aviation Ltd](/stocks/interglobe-aviation-ltd) | Industrials | Equity | 1.24% |
-| [Asian Paints Ltd](/stocks/asian-paints-ltd) | Materials | Equity | 1.18% |
-| [Trent Ltd](/stocks/trent-ltd) | Consumer Discretionary | Equity | 1.13% |
-| [Bajaj Finserv Ltd](/stocks/bajaj-finserv-ltd) | Financial | Equity | 1.06% |
-| Repo | Unspecified | Repo | 0.04% |
+| [HDFC Bank Ltd](/stocks/hdfc-bank-ltd) | Financial | Equity | 13.21% |
+| [ICICI Bank Ltd](/stocks/icici-bank-ltd) | Financial | Equity | 11.85% |
+| [Reliance Industries Ltd](/stocks/reliance-industries-ltd) | Energy & Utilities | Equity | 9.11% |
+| [Bharti Airtel Ltd](/stocks/bharti-airtel-ltd) | Technology | Equity | 6.54% |
+| [Larsen & Toubro Ltd](/stocks/larsen-toubro-ltd) | Industrials | Equity | 4.85% |
+| [State Bank of India](/stocks/state-bank-of-india) | Financial | Equity | 4.78% |
+| [Infosys Ltd](/stocks/infosys-ltd) | Technology | Equity | 4.15% |
+| [Axis Bank Ltd](/stocks/axis-bank-ltd) | Financial | Equity | 3.95% |
+| [Kotak Mahindra Bank Ltd](/stocks/kotak-mahindra-bank-ltd) | Financial | Equity | 3.74% |
+| [Mahindra & Mahindra Ltd](/stocks/mahindra-mahindra-ltd) | Consumer Discretionary | Equity | 3.11% |
+| [ITC Ltd](/stocks/itc-ltd) | Consumer Staples | Equity | 2.97% |
+| [Bajaj Finance Ltd](/stocks/bajaj-finance-ltd) | Financial | Equity | 2.91% |
+| [Zomato Ltd](/stocks/zomato-ltd) | Technology | Equity | 2.71% |
+| [Tata Consultancy Services Ltd](/stocks/tata-consultancy-services-ltd) | Technology | Equity | 2.62% |
+| [Sun Pharmaceutical Industries Ltd](/stocks/sun-pharmaceutical-industries-ltd) | Healthcare | Equity | 2.09% |
+| [Hindustan Unilever Ltd](/stocks/hindustan-unilever-ltd) | Consumer Staples | Equity | 1.92% |
+| [Titan Company Ltd](/stocks/titan-company-ltd) | Consumer Discretionary | Equity | 1.91% |
+| [Maruti Suzuki India Ltd](/stocks/maruti-suzuki-india-ltd) | Consumer Discretionary | Equity | 1.76% |
+| [NTPC Ltd](/stocks/ntpc-ltd) | Energy & Utilities | Equity | 1.56% |
+| [HCL Technologies Ltd](/stocks/hcl-technologies-ltd) | Technology | Equity | 1.51% |
+| [Ultratech Cement Ltd](/stocks/ultratech-cement-ltd) | Materials | Equity | 1.50% |
+| [Bharat Electronics Ltd](/stocks/bharat-electronics-ltd) | Industrials | Equity | 1.46% |
+| [Adani Ports and Special Economic Zone Ltd](/stocks/adani-ports-and-special-economic-zone-ltd) | Industrials | Equity | 1.45% |
+| [Tata Steel Ltd](/stocks/tata-steel-ltd) | Materials | Equity | 1.35% |
+| [Power Grid Corporation of India Ltd](/stocks/power-grid-corporation-of-india-ltd) | Energy & Utilities | Equity | 1.25% |
+| [Interglobe Aviation Ltd](/stocks/interglobe-aviation-ltd) | Industrials | Equity | 1.25% |
+| [Tech Mahindra Ltd](/stocks/tech-mahindra-ltd) | Technology | Equity | 1.18% |
+| [Asian Paints Ltd](/stocks/asian-paints-ltd) | Materials | Equity | 1.14% |
+| [Trent Ltd](/stocks/trent-ltd) | Consumer Discretionary | Equity | 1.09% |
+| [Bajaj Finserv Ltd](/stocks/bajaj-finserv-ltd) | Financial | Equity | 1.05% |
+| Repo | Unspecified | Repo | 0.08% |
 | Net Payables | Unspecified | Net Payables | -0.05% |
 
 ### Minimum investments
@@ -169,7 +169,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +7.4% | +8.6% | +13.2% | +12.1% |
+| Fund returns | +7.2% | +8.4% | +13.1% | +12.1% |
 | Category average (Equity Large Cap) | +10.8% | +11.2% | +13.9% | +13.2% |
 | Rank (Equity Large Cap) | 77 | 60 | 21 | -- |
 
@@ -219,11 +219,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +11.01% | +14.75% | 2,358.89 |
-| | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +7.72% | +13.58% | 2,134.77 |
-| | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +3.80% | +11.92% | 59,236.23 |
-| | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +2.32% | +11.52% | 7,740.28 |
-| | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +2.23% | +8.55% | 37,466.30 |
+| | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +11.48% | +14.57% | 2,355.46 |
+| | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +7.54% | +13.30% | 2,473.86 |
+| | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +3.52% | +11.67% | 59,236.23 |
+| | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +1.71% | +11.15% | 7,740.28 |
+| | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +2.01% | +8.35% | 41,863.23 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-bse-sensex-index-fund-direct-growth) | | | | |
@@ -396,7 +396,7 @@ Also manages these schemes
 
 HDFC BSE Sensex Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC BSE Sensex Index Fund Direct Growth fund. The fund currently has an Asset Under Managemen
 
-HDFC BSE Sensex Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC BSE Sensex Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹809.39.
+HDFC BSE Sensex Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC BSE Sensex Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹810.26.
 The HDFC BSE Sensex Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 0.25% if redeemed within 3 days
 
 ...Read more
@@ -455,7 +455,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC BSE Sensex Index Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 12.14% since its inception.
+The HDFC BSE Sensex Index Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 12.08% since its inception.
 
 ###
 
@@ -463,13 +463,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC BSE Sensex Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.18% as of 09 Dec 2026...
+The Expense Ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.18% as of 11 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC BSE Sensex Index Fund Direct Growth is ₹8,216.90Cr as of 09 Dec 2026.
+of HDFC BSE Sensex Index Fund Direct Growth is ₹9,352.43Cr as of 11 Dec 2026.
 
 ###
 
@@ -486,7 +486,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC BSE Sensex Index Fund Direct Growth is ₹809.39 as of 09 Dec 2026.
+The NAV of HDFC BSE Sensex Index Fund Direct Growth is ₹810.26 as of 11 Dec 2026.
 
 ###
 

@@ -1,77 +1,77 @@
-+1012345678900123456789.0012345678930123456789%
++90123456789.7012345678990123456789%
 
 3Y annualised
 
-+0.27% 1D
+-0.76% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 10 Dec 2023 | ₹15.44 |
-| 27 Dec 2023 | ₹15.91 |
-| 15 Jan 2024 | ₹16.27 |
-| 04 Feb 2024 | ₹16.48 |
-| 21 Feb 2024 | ₹16.80 |
-| 11 Mar 2024 | ₹16.45 |
-| 31 Mar 2024 | ₹16.83 |
-| 18 Apr 2024 | ₹16.88 |
-| 08 May 2024 | ₹16.96 |
-| 27 May 2024 | ₹17.89 |
-| 13 Jun 2024 | ₹18.97 |
-| 02 Jul 2024 | ₹19.54 |
-| 22 Jul 2024 | ₹19.52 |
-| 07 Aug 2024 | ₹19.43 |
-| 27 Aug 2024 | ₹20.28 |
-| 12 Sep 2024 | ₹20.61 |
-| 02 Oct 2024 | ₹20.34 |
-| 20 Oct 2024 | ₹19.98 |
-| 07 Nov 2024 | ₹19.44 |
-| 27 Nov 2024 | ₹19.29 |
-| 16 Dec 2024 | ₹19.99 |
-| 02 Jan 2025 | ₹19.84 |
-| 21 Jan 2025 | ₹18.32 |
-| 06 Feb 2025 | ₹18.42 |
-| 26 Feb 2025 | ₹17.03 |
-| 17 Mar 2025 | ₹17.29 |
-| 03 Apr 2025 | ₹17.40 |
-| 24 Apr 2025 | ₹18.33 |
-| 14 May 2025 | ₹19.24 |
-| 01 Jun 2025 | ₹19.40 |
-| 18 Jun 2025 | ₹19.40 |
-| 06 Jul 2025 | ₹20.17 |
-| 23 Jul 2025 | ₹20.01 |
-| 10 Aug 2025 | ₹19.28 |
-| 31 Aug 2025 | ₹19.56 |
-| 16 Sep 2025 | ₹20.19 |
-| 06 Oct 2025 | ₹19.89 |
-| 26 Oct 2025 | ₹20.39 |
-| 13 Nov 2025 | ₹20.34 |
-| 01 Dec 2025 | ₹20.25 |
-| 18 Dec 2025 | ₹20.08 |
-| 06 Jan 2026 | ₹20.21 |
-| 27 Jan 2026 | ₹19.25 |
-| 12 Feb 2026 | ₹19.70 |
-| 04 Mar 2026 | ₹19.04 |
-| 22 Mar 2026 | ₹17.47 |
-| 12 Apr 2026 | ₹18.77 |
-| 29 Apr 2026 | ₹19.14 |
-| 19 May 2026 | ₹19.07 |
-| 07 Jun 2026 | ₹18.66 |
-| 24 Jun 2026 | ₹19.69 |
-| 13 Jul 2026 | ₹19.77 |
-| 30 Jul 2026 | ₹19.94 |
-| 17 Aug 2026 | ₹20.08 |
-| 03 Sep 2026 | ₹19.90 |
-| 22 Sep 2026 | ₹19.72 |
-| 12 Oct 2026 | ₹18.89 |
-| 29 Oct 2026 | ₹18.50 |
-| 18 Nov 2026 | ₹20.09 |
-| 07 Dec 2026 | ₹20.49 |
+| 11 Dec 2023 | ₹15.42 |
+| 31 Dec 2023 | ₹16.01 |
+| 16 Jan 2024 | ₹16.06 |
+| 06 Feb 2024 | ₹16.74 |
+| 22 Feb 2024 | ₹16.89 |
+| 13 Mar 2024 | ₹16.20 |
+| 01 Apr 2024 | ₹16.93 |
+| 22 Apr 2024 | ₹17.17 |
+| 09 May 2024 | ₹17.07 |
+| 29 May 2024 | ₹17.66 |
+| 17 Jun 2024 | ₹19.11 |
+| 04 Jul 2024 | ₹19.67 |
+| 23 Jul 2024 | ₹19.68 |
+| 11 Aug 2024 | ₹19.63 |
+| 28 Aug 2024 | ₹20.26 |
+| 16 Sep 2024 | ₹20.63 |
+| 03 Oct 2024 | ₹20.16 |
+| 22 Oct 2024 | ₹19.61 |
+| 10 Nov 2024 | ₹19.36 |
+| 01 Dec 2024 | ₹19.56 |
+| 18 Dec 2024 | ₹19.81 |
+| 06 Jan 2025 | ₹19.50 |
+| 23 Jan 2025 | ₹18.22 |
+| 10 Feb 2025 | ₹17.67 |
+| 02 Mar 2025 | ₹16.66 |
+| 19 Mar 2025 | ₹17.70 |
+| 07 Apr 2025 | ₹17.10 |
+| 28 Apr 2025 | ₹18.53 |
+| 18 May 2025 | ₹19.34 |
+| 03 Jun 2025 | ₹19.38 |
+| 22 Jun 2025 | ₹19.58 |
+| 08 Jul 2025 | ₹20.20 |
+| 27 Jul 2025 | ₹19.61 |
+| 12 Aug 2025 | ₹19.40 |
+| 02 Sep 2025 | ₹19.72 |
+| 18 Sep 2025 | ₹20.23 |
+| 08 Oct 2025 | ₹19.92 |
+| 28 Oct 2025 | ₹20.50 |
+| 17 Nov 2025 | ₹20.32 |
+| 03 Dec 2025 | ₹20.21 |
+| 22 Dec 2025 | ₹20.24 |
+| 11 Jan 2026 | ₹19.76 |
+| 29 Jan 2026 | ₹19.32 |
+| 17 Feb 2026 | ₹19.92 |
+| 08 Mar 2026 | ₹18.52 |
+| 26 Mar 2026 | ₹17.84 |
+| 15 Apr 2026 | ₹19.21 |
+| 05 May 2026 | ₹19.50 |
+| 21 May 2026 | ₹19.16 |
+| 10 Jun 2026 | ₹18.63 |
+| 29 Jun 2026 | ₹19.61 |
+| 16 Jul 2026 | ₹19.86 |
+| 03 Aug 2026 | ₹20.17 |
+| 20 Aug 2026 | ₹20.13 |
+| 07 Sep 2026 | ₹19.82 |
+| 27 Sep 2026 | ₹19.08 |
+| 14 Oct 2026 | ₹18.96 |
+| 03 Nov 2026 | ₹19.15 |
+| 22 Nov 2026 | ₹20.05 |
+| 10 Dec 2026 | ₹20.48 |
 
-NAV: 09 Dec '26
+NAV: 11 Dec '26
 
-₹20.52
+₹20.48
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 6 months | ₹600 | ₹624 | | +4.00% |
-| 1 year | ₹1,200 | ₹1,269 | | +5.75% |
-| 3 years | ₹3,600 | ₹3,901 | | +8.36% |
-| 5 years | ₹6,000 | ₹8,259 | | +37.65% |
+| 6 months | ₹600 | ₹620 | | +3.33% |
+| 1 year | ₹1,200 | ₹1,261 | | +5.08% |
+| 3 years | ₹3,600 | ₹3,876 | | +7.67% |
+| 5 years | ₹6,000 | ₹8,202 | | +36.70% |
 
 ## Holdings (121)
 
@@ -256,11 +256,11 @@ The total return of a mutual fund over a given period.
 
 ### Returns and rankings
 
-| Name | 6M | 1Y | 3Y | All |
+| Name | 1Y | 3Y | 5Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +9.8% | +2.7% | +10.0% | +15.4% |
-| Category average (Equity Multi Cap) | +9.4% | +8.3% | +13.6% | +19.3% |
-| Rank (Equity Multi Cap) | -- | 36 | 21 | -- |
+| Fund returns | +2.4% | +9.8% | +15.2% | +15.3% |
+| Category average (Equity Multi Cap) | +8.3% | +13.6% | +15.1% | +19.3% |
+| Rank (Equity Multi Cap) | 35 | 21 | 5 | -- |
 
 ## Understand terms
 
@@ -304,11 +304,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Axis Multicap Fund Direct Growth](/mutual-funds/axis-multicap-fund-direct-growth) | +19.96% | +19.25% | 12,234.02 |
-| | [WhiteOak Capital Multi Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-multi-cap-fund-direct-growth) | +11.23% | +17.03% | 4,377.31 |
-| | [Kotak Multi Cap Fund Direct Growth](/mutual-funds/kotak-multi-cap-fund-direct-growth) | +7.22% | +14.83% | 29,757.15 |
-| | [ICICI Prudential Multi Cap Fund Direct Growth](/mutual-funds/icici-prudential-multi-cap-fund-direct-growth) | +9.14% | +12.61% | 17,967.42 |
-| | [Nippon India Multi Cap Fund Direct Growth](/mutual-funds/nippon-india-multi-cap-fund-direct-growth) | +4.13% | +12.05% | 58,200.05 |
+| | [Axis Multicap Fund Direct Growth](/mutual-funds/axis-multicap-fund-direct-growth) | +20.19% | +19.14% | 14,021.18 |
+| | [WhiteOak Capital Multi Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-multi-cap-fund-direct-growth) | +11.44% | +16.86% | 4,930.88 |
+| | [Kotak Multi Cap Fund Direct Growth](/mutual-funds/kotak-multi-cap-fund-direct-growth) | +6.75% | +14.68% | 33,544.12 |
+| | [ICICI Prudential Multi Cap Fund Direct Growth](/mutual-funds/icici-prudential-multi-cap-fund-direct-growth) | +8.27% | +12.24% | 19,469.49 |
+| | [Nippon India Multi Cap Fund Direct Growth](/mutual-funds/nippon-india-multi-cap-fund-direct-growth) | +3.59% | +11.84% | 58,200.05 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-multi-cap-fund-direct-growth) | | | | |
@@ -505,7 +505,7 @@ Also manages these schemes
 
 HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of
 
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹20.52.
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹20.48.
 The HDFC Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 
 ...Read more
@@ -570,7 +570,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Multi Cap Fund Direct Growth has been there from 10 Dec 2021 and the average annual returns provided by this fund is 15.44% since its inception.
+The HDFC Multi Cap Fund Direct Growth has been there from 10 Dec 2021 and the average annual returns provided by this fund is 15.28% since its inception.
 
 ###
 
@@ -578,13 +578,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Multi Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.70% as of 09 Dec 2026...
+The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.70% as of 11 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Multi Cap Fund Direct Growth is ₹19,080.08Cr as of 09 Dec 2026.
+of HDFC Multi Cap Fund Direct Growth is ₹19,080.08Cr as of 11 Dec 2026.
 
 ###
 
@@ -601,7 +601,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Multi Cap Fund Direct Growth is ₹20.52 as of 09 Dec 2026.
+The NAV of HDFC Multi Cap Fund Direct Growth is ₹20.48 as of 11 Dec 2026.
 
 ###
 

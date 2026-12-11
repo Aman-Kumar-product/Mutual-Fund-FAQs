@@ -1,77 +1,77 @@
-+1012345678920123456789.1012345678900123456789%
++1012345678910123456789.8012345678980123456789%
 
 3Y annualised
 
-+0.40% 1D
+-0.53% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 10 Dec 2023 | ₹148.69 |
-| 27 Dec 2023 | ₹152.38 |
-| 15 Jan 2024 | ₹156.18 |
-| 04 Feb 2024 | ₹158.91 |
-| 21 Feb 2024 | ₹158.92 |
-| 11 Mar 2024 | ₹153.67 |
-| 31 Mar 2024 | ₹160.02 |
-| 18 Apr 2024 | ₹162.52 |
-| 08 May 2024 | ₹164.77 |
-| 27 May 2024 | ₹174.65 |
-| 13 Jun 2024 | ₹186.69 |
-| 02 Jul 2024 | ₹194.04 |
-| 22 Jul 2024 | ₹191.83 |
-| 07 Aug 2024 | ₹192.43 |
-| 27 Aug 2024 | ₹199.92 |
-| 12 Sep 2024 | ₹202.72 |
-| 02 Oct 2024 | ₹200.07 |
-| 20 Oct 2024 | ₹199.46 |
-| 07 Nov 2024 | ₹196.12 |
-| 27 Nov 2024 | ₹195.11 |
-| 16 Dec 2024 | ₹201.51 |
-| 02 Jan 2025 | ₹197.01 |
-| 21 Jan 2025 | ₹179.91 |
-| 06 Feb 2025 | ₹176.57 |
-| 26 Feb 2025 | ₹159.19 |
-| 17 Mar 2025 | ₹162.77 |
-| 03 Apr 2025 | ₹165.37 |
-| 24 Apr 2025 | ₹173.30 |
-| 14 May 2025 | ₹181.09 |
-| 01 Jun 2025 | ₹186.51 |
-| 18 Jun 2025 | ₹185.21 |
-| 06 Jul 2025 | ₹193.75 |
-| 23 Jul 2025 | ₹194.44 |
-| 10 Aug 2025 | ₹185.63 |
-| 31 Aug 2025 | ₹187.18 |
-| 16 Sep 2025 | ₹193.48 |
-| 06 Oct 2025 | ₹189.07 |
-| 26 Oct 2025 | ₹192.19 |
-| 13 Nov 2025 | ₹191.01 |
-| 01 Dec 2025 | ₹188.66 |
-| 18 Dec 2025 | ₹185.29 |
-| 06 Jan 2026 | ₹187.80 |
-| 27 Jan 2026 | ₹177.34 |
-| 12 Feb 2026 | ₹183.11 |
-| 04 Mar 2026 | ₹178.08 |
-| 22 Mar 2026 | ₹165.30 |
-| 12 Apr 2026 | ₹181.15 |
-| 29 Apr 2026 | ₹192.08 |
-| 19 May 2026 | ₹193.65 |
-| 07 Jun 2026 | ₹192.54 |
-| 24 Jun 2026 | ₹202.82 |
-| 13 Jul 2026 | ₹203.75 |
-| 30 Jul 2026 | ₹203.16 |
-| 17 Aug 2026 | ₹210.17 |
-| 03 Sep 2026 | ₹210.48 |
-| 22 Sep 2026 | ₹210.38 |
-| 12 Oct 2026 | ₹203.95 |
-| 29 Oct 2026 | ₹192.76 |
-| 18 Nov 2026 | ₹203.37 |
-| 07 Dec 2026 | ₹207.49 |
+| 11 Dec 2023 | ₹148.23 |
+| 31 Dec 2023 | ₹154.11 |
+| 16 Jan 2024 | ₹154.73 |
+| 06 Feb 2024 | ₹160.80 |
+| 22 Feb 2024 | ₹160.04 |
+| 13 Mar 2024 | ₹150.56 |
+| 01 Apr 2024 | ₹161.17 |
+| 22 Apr 2024 | ₹166.47 |
+| 09 May 2024 | ₹165.93 |
+| 29 May 2024 | ₹172.87 |
+| 17 Jun 2024 | ₹188.52 |
+| 04 Jul 2024 | ₹195.91 |
+| 23 Jul 2024 | ₹194.56 |
+| 11 Aug 2024 | ₹193.88 |
+| 28 Aug 2024 | ₹198.74 |
+| 16 Sep 2024 | ₹202.92 |
+| 03 Oct 2024 | ₹198.58 |
+| 22 Oct 2024 | ₹194.44 |
+| 10 Nov 2024 | ₹194.14 |
+| 01 Dec 2024 | ₹197.64 |
+| 18 Dec 2024 | ₹199.75 |
+| 06 Jan 2025 | ₹194.40 |
+| 23 Jan 2025 | ₹177.11 |
+| 10 Feb 2025 | ₹168.30 |
+| 02 Mar 2025 | ₹154.92 |
+| 19 Mar 2025 | ₹166.86 |
+| 07 Apr 2025 | ₹163.07 |
+| 28 Apr 2025 | ₹175.00 |
+| 18 May 2025 | ₹183.85 |
+| 03 Jun 2025 | ₹186.92 |
+| 22 Jun 2025 | ₹187.43 |
+| 08 Jul 2025 | ₹194.41 |
+| 27 Jul 2025 | ₹189.04 |
+| 12 Aug 2025 | ₹186.03 |
+| 02 Sep 2025 | ₹189.14 |
+| 18 Sep 2025 | ₹193.57 |
+| 08 Oct 2025 | ₹188.52 |
+| 28 Oct 2025 | ₹193.43 |
+| 17 Nov 2025 | ₹191.57 |
+| 03 Dec 2025 | ₹186.93 |
+| 22 Dec 2025 | ₹187.29 |
+| 11 Jan 2026 | ₹181.09 |
+| 29 Jan 2026 | ₹179.18 |
+| 17 Feb 2026 | ₹185.11 |
+| 08 Mar 2026 | ₹173.99 |
+| 26 Mar 2026 | ₹169.09 |
+| 15 Apr 2026 | ₹186.34 |
+| 05 May 2026 | ₹196.05 |
+| 21 May 2026 | ₹194.77 |
+| 10 Jun 2026 | ₹190.54 |
+| 29 Jun 2026 | ₹203.51 |
+| 16 Jul 2026 | ₹203.59 |
+| 03 Aug 2026 | ₹206.22 |
+| 20 Aug 2026 | ₹210.35 |
+| 07 Sep 2026 | ₹211.08 |
+| 27 Sep 2026 | ₹204.75 |
+| 14 Oct 2026 | ₹202.27 |
+| 03 Nov 2026 | ₹199.48 |
+| 22 Nov 2026 | ₹202.01 |
+| 10 Dec 2026 | ₹206.57 |
 
-NAV: 09 Dec '26
+NAV: 11 Dec '26
 
-₹207.50
+₹206.57
 
 Min. for SIP
 
@@ -99,277 +99,275 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,287 | | +7.25% |
-| 3 years | ₹3,600 | ₹4,047 | | +12.42% |
-| 5 years | ₹6,000 | ₹8,802 | | +46.70% |
-| 10 years | ₹12,000 | ₹36,601 | | +205.01% |
+| 1 year | ₹1,200 | ₹1,280 | | +6.67% |
+| 3 years | ₹3,600 | ₹4,024 | | +11.78% |
+| 5 years | ₹6,000 | ₹8,749 | | +45.82% |
+| 10 years | ₹12,000 | ₹36,367 | | +203.06% |
 
-## Holdings (263)
+## Holdings (261)
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
-| Repo | Unspecified | Repo | 2.43% |
-| [HDFC Bank Ltd](/stocks/hdfc-bank-ltd) | Financial | Equity | 2.02% |
-| [TD Power Systems Ltd](/stocks/td-power-systems-ltd) | Industrials | Equity | 1.79% |
-| [Bharat Heavy Electricals Ltd](/stocks/bharat-heavy-electricals-ltd) | Industrials | Equity | 1.74% |
-| [Apar Industries Ltd](/stocks/apar-industries-ltd) | Diversified | Equity | 1.65% |
-| [Karur Vysya Bank Ltd](/stocks/karur-vysya-bank-ltd) | Financial | Equity | 1.48% |
-| [Sai Life Sciences Ltd.](/stocks/sai-life-sciences-ltd) | Healthcare | Equity | 1.33% |
+| [HDFC Bank Ltd](/stocks/hdfc-bank-ltd) | Financial | Equity | 2.38% |
+| Repo | Unspecified | Repo | 1.99% |
+| [Bharat Heavy Electricals Ltd](/stocks/bharat-heavy-electricals-ltd) | Industrials | Equity | 1.82% |
+| [Mahanadi Coalfields Ltd.](/stocks/mahanadi-coalfields-ltd) | Materials | Equity | 1.58% |
+| [Sai Life Sciences Ltd.](/stocks/sai-life-sciences-ltd) | Healthcare | Equity | 1.45% |
+| [Multi Commodity Exchange Of India Ltd](/stocks/multi-commodity-exchange-of-india-ltd) | Financial | Equity | 1.39% |
+| [TD Power Systems Ltd](/stocks/td-power-systems-ltd) | Industrials | Equity | 1.37% |
+| [Karur Vysya Bank Ltd](/stocks/karur-vysya-bank-ltd) | Financial | Equity | 1.36% |
+| [Apar Industries Ltd](/stocks/apar-industries-ltd) | Industrials | Equity | 1.35% |
 | [ACME Solar Holdings Ltd.](/stocks/acme-solar-holdings-ltd) | Energy & Utilities | Equity | 1.29% |
-| [Multi Commodity Exchange Of India Ltd](/stocks/multi-commodity-exchange-of-india-ltd) | Financial | Equity | 1.16% |
-| [Sundram Fasteners Ltd](/stocks/sundram-fasteners-ltd) | Industrials | Equity | 1.15% |
-| [Elantas Beck India Ltd](/stocks/elantas-beck-india-ltd) | Materials | Equity | 1.13% |
-| [Hindustan Unilever Ltd](/stocks/hindustan-unilever-ltd) | Consumer Staples | Equity | 1.10% |
-| [Kotak Mahindra Bank Ltd](/stocks/kotak-mahindra-bank-ltd) | Financial | Equity | 1.08% |
-| [Zydus Wellness Ltd](/stocks/zydus-wellness-ltd) | Consumer Staples | Equity | 1.03% |
-| [Avalon Technologies Ltd.](/stocks/avalon-technologies-ltd) | Industrials | Equity | 1.03% |
-| [Union Bank of India](/stocks/union-bank-of-india) | Financial | Equity | 1.00% |
-| [Axis Bank Ltd](/stocks/axis-bank-ltd) | Financial | Equity | 0.95% |
-| [Kirloskar Brothers Ltd](/stocks/kirloskar-brothers-ltd) | Industrials | Equity | 0.94% |
-| [Voltamp Transformers Ltd](/stocks/voltamp-transformers-ltd) | Industrials | Equity | 0.86% |
-| [Balrampur Chini Mills Ltd](/stocks/balrampur-chini-mills-ltd) | Consumer Staples | Equity | 0.85% |
-| [Whirlpool Of India Ltd](/stocks/whirlpool-of-india-ltd) | Consumer Discretionary | Equity | 0.85% |
-| [MTAR Technologies Ltd](/stocks/mtar-technologies-ltd) | Industrials | Equity | 0.85% |
-| [NLC India Ltd](/stocks/nlc-india-ltd) | Energy & Utilities | Equity | 0.82% |
-| [Craftsman Automation Ltd](/stocks/craftsman-automation-ltd) | Consumer Discretionary | Equity | 0.80% |
-| [Emami Ltd](/stocks/emami-ltd) | Consumer Staples | Equity | 0.79% |
-| [Kirloskar Oil Engines Ltd](/stocks/kirloskar-oil-engines-ltd) | Industrials | Equity | 0.79% |
-| [Aster DM Healthcare Ltd](/stocks/aster-dm-healthcare-ltd) | Healthcare | Equity | 0.78% |
-| [Ajanta Pharma Ltd](/stocks/ajanta-pharma-ltd) | Healthcare | Equity | 0.76% |
-| [Syngene International Ltd](/stocks/syngene-international-ltd) | Healthcare | Equity | 0.75% |
-| [ITC Ltd](/stocks/itc-ltd) | Consumer Staples | Equity | 0.74% |
-| [Gland Pharma Ltd](/stocks/gland-pharma-ltd) | Healthcare | Equity | 0.74% |
-| [Omnitech Engineering Ltd.](/stocks/omnitech-engineering-ltd) | Industrials | Equity | 0.74% |
-| [eClerx Services Ltd](/stocks/eclerx-services-ltd) | Technology | Equity | 0.70% |
-| [Tube Investments Of India Ltd](/stocks/tube-investments-of-india-ltd) | Consumer Discretionary | Equity | 0.69% |
-| [TBO Tek Ltd.](/stocks/tbo-tek-ltd) | Consumer Discretionary | Equity | 0.68% |
-| [Lumax Auto Technologies Ltd](/stocks/lumax-auto-technologies-ltd) | Consumer Discretionary | Equity | 0.67% |
+| [Hindustan Unilever Ltd](/stocks/hindustan-unilever-ltd) | Consumer Staples | Equity | 1.18% |
+| [Kotak Mahindra Bank Ltd](/stocks/kotak-mahindra-bank-ltd) | Financial | Equity | 1.11% |
+| [Union Bank of India](/stocks/union-bank-of-india) | Financial | Equity | 1.07% |
+| [Sundram Fasteners Ltd](/stocks/sundram-fasteners-ltd) | Industrials | Equity | 1.03% |
+| [Axis Bank Ltd](/stocks/axis-bank-ltd) | Financial | Equity | 1.01% |
+| [Elantas Beck India Ltd](/stocks/elantas-beck-india-ltd) | Materials | Equity | 1.01% |
+| [Zydus Wellness Ltd](/stocks/zydus-wellness-ltd) | Consumer Staples | Equity | 0.94% |
+| [Avalon Technologies Ltd.](/stocks/avalon-technologies-ltd) | Industrials | Equity | 0.93% |
+| [Balrampur Chini Mills Ltd](/stocks/balrampur-chini-mills-ltd) | Consumer Staples | Equity | 0.90% |
+| [Emami Ltd](/stocks/emami-ltd) | Consumer Staples | Equity | 0.88% |
+| [Craftsman Automation Ltd](/stocks/craftsman-automation-ltd) | Consumer Discretionary | Equity | 0.88% |
+| [Kirloskar Brothers Ltd](/stocks/kirloskar-brothers-ltd) | Industrials | Equity | 0.85% |
+| [Aster DM Healthcare Ltd](/stocks/aster-dm-healthcare-ltd) | Healthcare | Equity | 0.81% |
+| [Syngene International Ltd](/stocks/syngene-international-ltd) | Healthcare | Equity | 0.80% |
+| [Whirlpool Of India Ltd](/stocks/whirlpool-of-india-ltd) | Consumer Discretionary | Equity | 0.79% |
+| [NLC India Ltd](/stocks/nlc-india-ltd) | Energy & Utilities | Equity | 0.78% |
+| [Gland Pharma Ltd](/stocks/gland-pharma-ltd) | Healthcare | Equity | 0.77% |
+| [Lumax Auto Technologies Ltd](/stocks/lumax-auto-technologies-ltd) | Consumer Discretionary | Equity | 0.76% |
+| [Voltamp Transformers Ltd](/stocks/voltamp-transformers-ltd) | Industrials | Equity | 0.76% |
+| [Asahi India Glass Ltd](/stocks/asahi-india-glass-ltd) | Consumer Discretionary | Equity | 0.73% |
+| [Kirloskar Oil Engines Ltd](/stocks/kirloskar-oil-engines-ltd) | Industrials | Equity | 0.71% |
+| [Tube Investments Of India Ltd](/stocks/tube-investments-of-india-ltd) | Consumer Discretionary | Equity | 0.71% |
+| [Ajanta Pharma Ltd](/stocks/ajanta-pharma-ltd) | Healthcare | Equity | 0.69% |
+| [MTAR Technologies Ltd](/stocks/mtar-technologies-ltd) | Industrials | Equity | 0.68% |
+| [PNB Housing Finance Ltd](/stocks/pnb-housing-finance-ltd) | Financial | Equity | 0.67% |
+| [Radico Khaitan Ltd](/stocks/radico-khaitan-ltd) | Consumer Staples | Equity | 0.67% |
+| [Vardhman Textiles Ltd](/stocks/vardhman-textiles-ltd) | Consumer Discretionary | Equity | 0.66% |
 | [Paradeep Phosphates Ltd](/stocks/paradeep-phosphates-ltd) | Materials | Equity | 0.66% |
-| [PNB Housing Finance Ltd](/stocks/pnb-housing-finance-ltd) | Financial | Equity | 0.65% |
-| [Navin Fluorine International Ltd](/stocks/navin-fluorine-international-ltd) | Materials | Equity | 0.64% |
-| [Kalpataru Power Transmission Ltd](/stocks/kalpataru-power-transmission-ltd) | Industrials | Equity | 0.63% |
-| [PVR Ltd](/stocks/pvr-ltd) | Consumer Discretionary | Equity | 0.63% |
-| [Radico Khaitan Ltd](/stocks/radico-khaitan-ltd) | Consumer Staples | Equity | 0.63% |
-| [Asahi India Glass Ltd](/stocks/asahi-india-glass-ltd) | Consumer Discretionary | Equity | 0.60% |
-| [Escorts Kubota Ltd](/stocks/escorts-ltd) | Industrials | Equity | 0.59% |
-| [Esab India Ltd](/stocks/esab-india-ltd) | Industrials | Equity | 0.58% |
-| [Kirloskar Pneumatic Company Ltd](/stocks/kirloskar-pneumatic-company-ltd) | Industrials | Equity | 0.58% |
-| [Pfizer Ltd](/stocks/pfizer-ltd) | Healthcare | Equity | 0.58% |
-| [HDFC Life Insurance Co Ltd](/stocks/hdfc-standard-life-insurance-co-ltd) | Financial | Equity | 0.58% |
-| [Central Mine Planning & Design Institute Ltd.](/stocks/central-mine-planning-design-institute-ltd) | Materials | Equity | 0.58% |
-| [Coal India Ltd](/stocks/coal-india-ltd) | Materials | Equity | 0.56% |
-| [Tata Consumer Products Ltd](/stocks/tata-global-beverages-ltd) | Consumer Staples | Equity | 0.56% |
-| [Krishna Institute Of Medical Sciences Ltd](/stocks/krishna-institute-of-medical-sciences-ltd) | Healthcare | Equity | 0.56% |
-| [Adani Wilmar Ltd](/stocks/adani-wilmar-ltd) | Consumer Staples | Equity | 0.56% |
-| [Delhivery Ltd](/stocks/delhivery-ltd) | Industrials | Equity | 0.56% |
-| [Astrazeneca Pharma India Ltd](/stocks/astrazeneca-pharma-india-ltd) | Healthcare | Equity | 0.55% |
-| [Carborundum Universal Ltd](/stocks/carborundum-universal-ltd) | Materials | Equity | 0.55% |
-| [Sona BLW Precision Forgings Ltd](/stocks/sona-blw-precision-forgings-ltd) | Consumer Discretionary | Equity | 0.55% |
-| [RateGain Travel Technologies Ltd](/stocks/rategain-travel-technologies-ltd) | Technology | Equity | 0.55% |
-| [Orkla India Ltd.](/stocks/orkla-india-ltd) | Consumer Staples | Equity | 0.55% |
+| [PVR Ltd](/stocks/pvr-ltd) | Consumer Discretionary | Equity | 0.65% |
+| [Kirloskar Pneumatic Company Ltd](/stocks/kirloskar-pneumatic-company-ltd) | Industrials | Equity | 0.64% |
+| [TBO Tek Ltd.](/stocks/tbo-tek-ltd) | Consumer Discretionary | Equity | 0.64% |
+| [Billionbrains Garage Ventures Ltd.](/stocks/billionbrains-garage-ventures-ltd) | Financial | Equity | 0.64% |
+| [eClerx Services Ltd](/stocks/eclerx-services-ltd) | Technology | Equity | 0.63% |
+| [Pfizer Ltd](/stocks/pfizer-ltd) | Healthcare | Equity | 0.63% |
+| [Delhivery Ltd](/stocks/delhivery-ltd) | Industrials | Equity | 0.63% |
+| [Navin Fluorine International Ltd](/stocks/navin-fluorine-international-ltd) | Materials | Equity | 0.62% |
+| [HDFC Life Insurance Co Ltd](/stocks/hdfc-standard-life-insurance-co-ltd) | Financial | Equity | 0.62% |
+| [Tata Consumer Products Ltd](/stocks/tata-global-beverages-ltd) | Consumer Staples | Equity | 0.60% |
+| [Omnitech Engineering Ltd.](/stocks/omnitech-engineering-ltd) | Industrials | Equity | 0.60% |
+| [Dixon Technologies (India) Ltd](/stocks/dixon-technologies-india-ltd) | Technology | Equity | 0.59% |
+| [Kalpataru Power Transmission Ltd](/stocks/kalpataru-power-transmission-ltd) | Industrials | Equity | 0.58% |
+| [Krishna Institute Of Medical Sciences Ltd](/stocks/krishna-institute-of-medical-sciences-ltd) | Healthcare | Equity | 0.58% |
+| [ISGEC Heavy Engineering Ltd](/stocks/isgec-heavy-engineering-ltd) | Industrials | Equity | 0.57% |
+| [Central Mine Planning & Design Institute Ltd.](/stocks/central-mine-planning-design-institute-ltd) | Industrials | Equity | 0.57% |
+| [Escorts Kubota Ltd](/stocks/escorts-ltd) | Industrials | Equity | 0.56% |
+| [ITC Ltd](/stocks/itc-ltd) | Consumer Staples | Equity | 0.56% |
+| [State Bank of India](/stocks/state-bank-of-india) | Financial | Equity | 0.56% |
+| [Hindustan Aeronautics Ltd](/stocks/hindustan-aeronautics-ltd) | Industrials | Equity | 0.55% |
+| [Fine Organic Industries Ltd](/stocks/fine-organic-industries-ltd) | Materials | Equity | 0.55% |
 | [Physicswallah Ltd.](/stocks/physicswallah-ltd) | Consumer Staples | Equity | 0.55% |
-| [Hindustan Aeronautics Ltd](/stocks/hindustan-aeronautics-ltd) | Industrials | Equity | 0.54% |
-| [ISGEC Heavy Engineering Ltd](/stocks/isgec-heavy-engineering-ltd) | Industrials | Equity | 0.54% |
-| [Vardhman Textiles Ltd](/stocks/vardhman-textiles-ltd) | Consumer Discretionary | Equity | 0.54% |
-| [Dixon Technologies (India) Ltd](/stocks/dixon-technologies-india-ltd) | Consumer Discretionary | Equity | 0.53% |
-| [Fine Organic Industries Ltd](/stocks/fine-organic-industries-ltd) | Materials | Equity | 0.52% |
-| [Procter & Gamble Health Ltd](/stocks/merck-ltd) | Healthcare | Equity | 0.51% |
-| [Timken India Ltd](/stocks/timken-india-ltd) | Industrials | Equity | 0.51% |
-| [BlueStone Jewellery and Lifestyle Ltd.](/stocks/bluestone-jewellery-and-lifestyle-ltd) | Consumer Discretionary | Equity | 0.51% |
-| [KPR Mills Ltd](/stocks/kpr-mill-ltd) | Consumer Discretionary | Equity | 0.50% |
-| [State Bank of India](/stocks/state-bank-of-india) | Financial | Equity | 0.50% |
+| [Esab India Ltd](/stocks/esab-india-ltd) | Industrials | Equity | 0.54% |
+| [Adani Wilmar Ltd](/stocks/adani-wilmar-ltd) | Consumer Staples | Equity | 0.54% |
+| [Sona BLW Precision Forgings Ltd](/stocks/sona-blw-precision-forgings-ltd) | Consumer Discretionary | Equity | 0.53% |
+| [Gokaldas Exports Ltd](/stocks/gokaldas-exports-ltd) | Consumer Discretionary | Equity | 0.52% |
+| [Timken India Ltd](/stocks/timken-india-ltd) | Industrials | Equity | 0.52% |
+| [Affle (India) Ltd](/stocks/affle-india-ltd) | Industrials | Equity | 0.52% |
+| [Orkla India Ltd.](/stocks/orkla-india-ltd) | Consumer Staples | Equity | 0.52% |
+| [Carborundum Universal Ltd](/stocks/carborundum-universal-ltd) | Materials | Equity | 0.51% |
+| [KPR Mills Ltd](/stocks/kpr-mill-ltd) | Consumer Discretionary | Equity | 0.51% |
+| [The Ramco Cements Ltd](/stocks/the-ramco-cements-ltd) | Materials | Equity | 0.51% |
+| [Shadowfax Technologies Ltd.](/stocks/shadowfax-technologies-ltd) | Industrials | Equity | 0.51% |
+| [Astrazeneca Pharma India Ltd](/stocks/astrazeneca-pharma-india-ltd) | Healthcare | Equity | 0.50% |
+| [Sansera Engineering Ltd](/stocks/sansera-engineering-ltd) | Consumer Discretionary | Equity | 0.50% |
+| [Aditya Birla Sun Life AMC Ltd](/stocks/aditya-birla-sun-life-amc-ltd) | Financial | Equity | 0.50% |
 | [Poonawalla Fincorp Ltd](/stocks/magma-fincorp-ltd) | Financial | Equity | 0.49% |
-| [Mas Financial Services Ltd](/stocks/mas-financial-services-ltd) | Financial | Equity | 0.49% |
-| [The Ramco Cements Ltd](/stocks/the-ramco-cements-ltd) | Materials | Equity | 0.48% |
-| [Shadowfax Technologies Ltd.](/stocks/shadowfax-technologies-ltd) | Industrials | Equity | 0.48% |
-| [Finolex Cables Ltd](/stocks/finolex-cables-ltd) | Industrials | Equity | 0.45% |
-| [Grindwell Norton Ltd](/stocks/grindwell-norton-ltd) | Materials | Equity | 0.45% |
-| [ICRA Ltd](/stocks/icra-ltd) | Industrials | Equity | 0.45% |
-| [United Spirits Ltd](/stocks/united-spirits-ltd) | Consumer Staples | Equity | 0.45% |
-| [Orient Electric Ltd](/stocks/orient-electric-ltd) | Consumer Discretionary | Equity | 0.45% |
-| [Affle (India) Ltd](/stocks/affle-india-ltd) | Industrials | Equity | 0.45% |
-| [Sansera Engineering Ltd](/stocks/sansera-engineering-ltd) | Consumer Discretionary | Equity | 0.45% |
-| [Aditya Birla Sun Life AMC Ltd](/stocks/aditya-birla-sun-life-amc-ltd) | Financial | Equity | 0.45% |
-| [Gokaldas Exports Ltd](/stocks/gokaldas-exports-ltd) | Consumer Discretionary | Equity | 0.44% |
-| [KFin Technologies Ltd](/stocks/kfin-technologies-ltd) | Financial | Equity | 0.44% |
-| [Astra Microwave Products Ltd](/stocks/astra-microwave-products-ltd) | Technology | Equity | 0.43% |
+| [BlueStone Jewellery and Lifestyle Ltd.](/stocks/bluestone-jewellery-and-lifestyle-ltd) | Consumer Discretionary | Equity | 0.49% |
+| [Procter & Gamble Health Ltd](/stocks/merck-ltd) | Healthcare | Equity | 0.48% |
+| [Mas Financial Services Ltd](/stocks/mas-financial-services-ltd) | Financial | Equity | 0.48% |
+| [KFin Technologies Ltd](/stocks/kfin-technologies-ltd) | Financial | Equity | 0.47% |
+| [Astra Microwave Products Ltd](/stocks/astra-microwave-products-ltd) | Industrials | Equity | 0.46% |
+| [Central Depository Services (India) Ltd](/stocks/central-depository-services-india-ltd) | Financial | Equity | 0.45% |
+| [Sundaram Finance Holdings Ltd](/stocks/sundaram-finance-holdings-ltd) | Financial | Equity | 0.45% |
+| [Finolex Cables Ltd](/stocks/finolex-cables-ltd) | Industrials | Equity | 0.44% |
+| [ICRA Ltd](/stocks/icra-ltd) | Industrials | Equity | 0.44% |
+| [Blue Star Ltd](/stocks/blue-star-ltd) | Industrials | Equity | 0.43% |
+| [The Indian Hotels Company Ltd](/stocks/the-indian-hotels-company-ltd) | Consumer Discretionary | Equity | 0.43% |
 | [REC Ltd](/stocks/rec-ltd) | Financial | Equity | 0.43% |
-| [Jubilant FoodWorks Ltd](/stocks/jubilant-foodworks-ltd) | Consumer Discretionary | Equity | 0.43% |
 | [Persistent Systems Ltd](/stocks/persistent-systems-ltd) | Technology | Equity | 0.43% |
+| [RBL Bank Ltd](/stocks/rbl-bank-ltd) | Financial | Equity | 0.43% |
 | [Galaxy Surfactants Ltd](/stocks/galaxy-surfactants-ltd) | Materials | Equity | 0.43% |
-| [Blue Star Ltd](/stocks/blue-star-ltd) | Industrials | Equity | 0.42% |
-| [Century Plyboards (India) Ltd](/stocks/century-plyboards-india-ltd) | Materials | Equity | 0.42% |
-| [The Indian Hotels Company Ltd](/stocks/the-indian-hotels-company-ltd) | Consumer Discretionary | Equity | 0.42% |
-| [Central Depository Services (India) Ltd](/stocks/central-depository-services-india-ltd) | Financial | Equity | 0.42% |
-| [Sundaram Finance Holdings Ltd](/stocks/sundaram-finance-holdings-ltd) | Financial | Equity | 0.42% |
+| [Orient Electric Ltd](/stocks/orient-electric-ltd) | Consumer Discretionary | Equity | 0.43% |
+| [RateGain Travel Technologies Ltd](/stocks/rategain-travel-technologies-ltd) | Technology | Equity | 0.43% |
 | [Cyient Ltd](/stocks/cyient-ltd) | Technology | Equity | 0.41% |
-| [RBL Bank Ltd](/stocks/rbl-bank-ltd) | Financial | Equity | 0.41% |
-| [Billionbrains Garage Ventures Ltd.](/stocks/billionbrains-garage-ventures-ltd) | Financial | Equity | 0.41% |
+| [Century Plyboards (India) Ltd](/stocks/century-plyboards-india-ltd) | Materials | Equity | 0.40% |
+| [Grindwell Norton Ltd](/stocks/grindwell-norton-ltd) | Materials | Equity | 0.39% |
+| [Crompton Greaves Consumer Electricals Ltd](/stocks/crompton-greaves-consumer-electricals-ltd) | Consumer Discretionary | Equity | 0.39% |
+| [Allied Blenders And Distillers Ltd.](/stocks/allied-blenders-and-distillers-ltd) | Consumer Staples | Equity | 0.39% |
 | [City Union Bank Ltd](/stocks/city-union-bank-ltd) | Financial | Equity | 0.38% |
-| [Adani Ports and Special Economic Zone Ltd](/stocks/adani-ports-and-special-economic-zone-ltd) | Industrials | Equity | 0.38% |
-| [Crompton Greaves Consumer Electricals Ltd](/stocks/crompton-greaves-consumer-electricals-ltd) | Consumer Discretionary | Equity | 0.38% |
-| [Deepak Nitrite Ltd](/stocks/deepak-nitrite-ltd) | Materials | Equity | 0.37% |
-| [West Coast Paper Mills Ltd](/stocks/west-coast-paper-mills-ltd) | Materials | Equity | 0.37% |
-| [Bajaj Consumer Care Ltd](/stocks/bajaj-corp-ltd) | Consumer Staples | Equity | 0.36% |
-| [Samvardhana Motherson International Ltd](/stocks/motherson-sumi-systems-ltd) | Consumer Discretionary | Equity | 0.35% |
-| [Tata Power Company Ltd](/stocks/tata-power-company-ltd) | Energy & Utilities | Equity | 0.35% |
+| [Samvardhana Motherson International Ltd](/stocks/motherson-sumi-systems-ltd) | Consumer Discretionary | Equity | 0.38% |
+| [Jubilant FoodWorks Ltd](/stocks/jubilant-foodworks-ltd) | Consumer Discretionary | Equity | 0.38% |
+| [Adani Ports and Special Economic Zone Ltd](/stocks/adani-ports-and-special-economic-zone-ltd) | Industrials | Equity | 0.36% |
+| [Deepak Nitrite Ltd](/stocks/deepak-nitrite-ltd) | Materials | Equity | 0.35% |
+| [Voltas Ltd](/stocks/voltas-ltd) | Industrials | Equity | 0.35% |
+| [Bajaj Consumer Care Ltd](/stocks/bajaj-corp-ltd) | Consumer Staples | Equity | 0.35% |
 | [Healthcare Global Enterprises Ltd](/stocks/healthcare-global-enterprises-ltd) | Healthcare | Equity | 0.35% |
-| [Vindhya Telelinks Ltd](/stocks/vindhya-telelinks-ltd) | Technology | Equity | 0.34% |
-| [Allied Blenders And Distillers Ltd.](/stocks/allied-blenders-and-distillers-ltd) | Consumer Staples | Equity | 0.34% |
-| [Sudarshan Chemical Industries Ltd](/stocks/sudarshan-chemical-industries-ltd) | Materials | Equity | 0.33% |
-| [Voltas Ltd](/stocks/voltas-ltd) | Industrials | Equity | 0.33% |
+| [Sudarshan Chemical Industries Ltd](/stocks/sudarshan-chemical-industries-ltd) | Materials | Equity | 0.34% |
+| [Linde India Ltd](/stocks/linde-india-ltd) | Materials | Equity | 0.33% |
+| [TTK Prestige Ltd](/stocks/ttk-prestige-ltd) | Consumer Discretionary | Equity | 0.33% |
+| [United Spirits Ltd](/stocks/united-spirits-ltd) | Consumer Staples | Equity | 0.33% |
 | [Metropolis Healthcare Ltd](/stocks/metropolis-healthcare-ltd) | Healthcare | Equity | 0.33% |
-| [NTPC Green Energy Ltd.](/stocks/ntpc-green-energy-ltd) | Energy & Utilities | Equity | 0.33% |
-| [Vedanta Aluminium Metal Ltd](/stocks/vedanta-aluminium-metal-ltd) | Materials | Equity | 0.33% |
-| [Aarti Industries Ltd](/stocks/aarti-industries-ltd) | Materials | Equity | 0.32% |
-| [CARE Ratings Ltd](/stocks/care-ratings-ltd) | Industrials | Equity | 0.32% |
-| [Ion Exchange (India) Ltd](/stocks/ion-exchange-india-ltd) | Industrials | Equity | 0.32% |
-| [Dr. Lal Pathlabs Ltd](/stocks/dr-lal-pathlabs-ltd) | Healthcare | Equity | 0.32% |
-| [Pine Labs Ltd.](/stocks/pine-labs-ltd) | Technology | Equity | 0.32% |
-| [Thyrocare Technologies Ltd](/stocks/thyrocare-technologies-ltd) | Healthcare | Equity | 0.31% |
-| [Juniper Green Energy Ltd.](/stocks/juniper-green-energy-ltd) | Energy & Utilities | Equity | 0.31% |
-| [Ambuja Cements Ltd](/stocks/ambuja-cements-ltd) | Materials | Equity | 0.30% |
-| [Bharat Electronics Ltd](/stocks/bharat-electronics-ltd) | Industrials | Equity | 0.30% |
+| [Pine Labs Ltd.](/stocks/pine-labs-ltd) | Technology | Equity | 0.33% |
+| [Ambuja Cements Ltd](/stocks/ambuja-cements-ltd) | Materials | Equity | 0.32% |
+| [Torrent Pharmaceuticals Ltd](/stocks/torrent-pharmaceuticals-ltd) | Healthcare | Equity | 0.32% |
+| [Thyrocare Technologies Ltd](/stocks/thyrocare-technologies-ltd) | Healthcare | Equity | 0.32% |
+| [Lemon Tree Hotels Ltd](/stocks/lemon-tree-hotels-ltd) | Consumer Discretionary | Equity | 0.32% |
+| [Schloss Bangalore Ltd.](/stocks/schloss-bangalore-ltd) | Consumer Discretionary | Equity | 0.32% |
+| [JSW Cement Ltd.](/stocks/jsw-cement-ltd) | Materials | Equity | 0.32% |
+| [Vedanta Aluminium Metal Ltd](/stocks/vedanta-aluminium-metal-ltd) | Materials | Equity | 0.32% |
+| [Bharat Electronics Ltd](/stocks/bharat-electronics-ltd) | Industrials | Equity | 0.31% |
+| [IIFL Finance Ltd](/stocks/iifl-holdings-ltd) | Financial | Equity | 0.31% |
+| [Dr. Lal Pathlabs Ltd](/stocks/dr-lal-pathlabs-ltd) | Healthcare | Equity | 0.31% |
+| [NTPC Green Energy Ltd.](/stocks/ntpc-green-energy-ltd) | Energy & Utilities | Equity | 0.31% |
+| [Aarti Industries Ltd](/stocks/aarti-industries-ltd) | Materials | Equity | 0.30% |
+| [Exide Industries Ltd](/stocks/exide-industries-ltd) | Consumer Discretionary | Equity | 0.30% |
 | [Power Finance Corporation Ltd](/stocks/power-finance-corporation-ltd) | Financial | Equity | 0.30% |
 | [JTEKT India Ltd](/stocks/jtekt-india-ltd) | Consumer Discretionary | Equity | 0.30% |
-| [Torrent Pharmaceuticals Ltd](/stocks/torrent-pharmaceuticals-ltd) | Healthcare | Equity | 0.30% |
-| [Lemon Tree Hotels Ltd](/stocks/lemon-tree-hotels-ltd) | Consumer Discretionary | Equity | 0.30% |
-| [Schloss Bangalore Ltd.](/stocks/schloss-bangalore-ltd) | Consumer Discretionary | Equity | 0.30% |
-| [JSW Cement Ltd.](/stocks/jsw-cement-ltd) | Materials | Equity | 0.30% |
-| [Linde India Ltd](/stocks/linde-india-ltd) | Materials | Equity | 0.29% |
+| [Tata Power Company Ltd](/stocks/tata-power-company-ltd) | Energy & Utilities | Equity | 0.30% |
 | [Godrej Agrovet Ltd](/stocks/godrej-agrovet-ltd) | Consumer Staples | Equity | 0.29% |
-| [TTK Prestige Ltd](/stocks/ttk-prestige-ltd) | Consumer Discretionary | Equity | 0.29% |
-| [Clean Science And Technology Ltd](/stocks/clean-science-and-technology-ltd) | Materials | Equity | 0.29% |
-| [Sapphire Foods India Ltd](/stocks/sapphire-foods-india-ltd) | Consumer Discretionary | Equity | 0.28% |
+| [Vindhya Telelinks Ltd](/stocks/vindhya-telelinks-ltd) | Technology | Equity | 0.29% |
+| [Belrise Industries Ltd.](/stocks/belrise-industries-ltd) | Consumer Discretionary | Equity | 0.29% |
+| [Bank Of Baroda](/stocks/bank-of-baroda) | Financial | Equity | 0.28% |
+| [DEWAN HOUSING FINANCE CORP. LTD. EQ](/stocks/dewan-housing-finance-corporation-ltd) | Financial | Equity | 0.28% |
+| [Kajaria Ceramics Ltd](/stocks/kajaria-ceramics-ltd) | Industrials | Equity | 0.28% |
+| [West Coast Paper Mills Ltd](/stocks/west-coast-paper-mills-ltd) | Materials | Equity | 0.28% |
+| [Juniper Green Energy Ltd.](/stocks/juniper-green-energy-ltd) | Energy & Utilities | Equity | 0.28% |
 | [Birla Corporation Ltd](/stocks/birla-corporation-ltd) | Materials | Equity | 0.27% |
-| [Kajaria Ceramics Ltd](/stocks/kajaria-ceramics-ltd) | Industrials | Equity | 0.27% |
-| [Tata Steel Ltd](/stocks/tata-steel-ltd) | Materials | Equity | 0.27% |
-| [Bank Of Baroda](/stocks/bank-of-baroda) | Financial | Equity | 0.26% |
-| [LIC Housing Finance Ltd](/stocks/lic-housing-finance-ltd) | Financial | Equity | 0.26% |
-| [Tejas Networks Ltd](/stocks/tejas-networks-ltd) | Technology | Equity | 0.26% |
-| [Data Patterns (India) Ltd](/stocks/data-patterns-india-ltd) | Industrials | Equity | 0.26% |
-| [Belrise Industries Ltd.](/stocks/belrise-industries-ltd) | Consumer Discretionary | Equity | 0.26% |
-| [Castrol India Ltd](/stocks/castrol-india-ltd) | Materials | Equity | 0.25% |
-| [Exide Industries Ltd](/stocks/exide-industries-ltd) | Consumer Discretionary | Equity | 0.25% |
-| [Genus Power Infrastructures Ltd](/stocks/genus-power-infrastructures-ltd) | Industrials | Equity | 0.25% |
-| [INEOS Styrolution India Ltd](/stocks/ineos-styrolution-india-ltd) | Materials | Equity | 0.25% |
-| [VST Tillers Tractors Ltd](/stocks/vst-tillers-tractors-ltd) | Industrials | Equity | 0.25% |
+| [Century Textiles & Industries Ltd](/stocks/century-textiles-industries-ltd) | Real Estate | Equity | 0.27% |
+| [CARE Ratings Ltd](/stocks/care-ratings-ltd) | Industrials | Equity | 0.27% |
+| [Sapphire Foods India Ltd](/stocks/sapphire-foods-india-ltd) | Consumer Discretionary | Equity | 0.27% |
+| [Data Patterns (India) Ltd](/stocks/data-patterns-india-ltd) | Industrials | Equity | 0.27% |
+| [Clean Science And Technology Ltd](/stocks/clean-science-and-technology-ltd) | Materials | Equity | 0.25% |
 | [NIIT Learning Systems Ltd](/stocks/niit-learning-systems-ltd-) | Consumer Staples | Equity | 0.25% |
-| [Bayer CropScience Ltd](/stocks/bayer-cropscience-ltd) | Materials | Equity | 0.24% |
-| [Jyothy Labs Ltd](/stocks/jyothy-laboratories-ltd) | Consumer Staples | Equity | 0.24% |
+| [Ion Exchange (India) Ltd](/stocks/ion-exchange-india-ltd) | Industrials | Equity | 0.24% |
+| [Mahindra CIE Automotive Ltd](/stocks/mahindra-cie-automotive-ltd) | Consumer Discretionary | Equity | 0.24% |
+| [Sun Pharmaceutical Industries Ltd](/stocks/sun-pharmaceutical-industries-ltd) | Healthcare | Equity | 0.24% |
 | [PG Electroplast Ltd](/stocks/pg-electroplast-ltd) | Industrials | Equity | 0.24% |
-| [Schaeffler India Ltd](/stocks/schaeffler-india-ltd) | Industrials | Equity | 0.23% |
-| [Mahindra CIE Automotive Ltd](/stocks/mahindra-cie-automotive-ltd) | Consumer Discretionary | Equity | 0.23% |
-| [Sun Pharmaceutical Industries Ltd](/stocks/sun-pharmaceutical-industries-ltd) | Healthcare | Equity | 0.23% |
-| [Rites Ltd](/stocks/rites-ltd) | Industrials | Equity | 0.23% |
-| [eMudhra Ltd](/stocks/emudhra-ltd) | Financial | Equity | 0.23% |
-| [Premier Energies Ltd.](/stocks/premier-energies-ltd) | Energy & Utilities | Equity | 0.23% |
-| [Century Textiles & Industries Ltd](/stocks/century-textiles-industries-ltd) | Materials | Equity | 0.22% |
+| [Tejas Networks Ltd](/stocks/tejas-networks-ltd) | Technology | Equity | 0.24% |
+| [Bayer CropScience Ltd](/stocks/bayer-cropscience-ltd) | Materials | Equity | 0.23% |
+| [Castrol India Ltd](/stocks/castrol-india-ltd) | Materials | Equity | 0.23% |
+| [INEOS Styrolution India Ltd](/stocks/ineos-styrolution-india-ltd) | Materials | Equity | 0.23% |
+| [Jyothy Labs Ltd](/stocks/jyothy-laboratories-ltd) | Consumer Staples | Equity | 0.23% |
+| [Narayana Hrudayalaya Ltd](/stocks/narayana-hrudayalaya-ltd) | Healthcare | Equity | 0.23% |
+| [Aditya Birla Lifestyle Brands Ltd](/stocks/aditya-birla-lifestyle-brands-ltd) | Consumer Discretionary | Equity | 0.23% |
+| [DLF Ltd](/stocks/dlf-ltd) | Real Estate | Equity | 0.22% |
 | [Jindal Saw Ltd](/stocks/jindal-saw-ltd) | Materials | Equity | 0.22% |
+| [eMudhra Ltd](/stocks/emudhra-ltd) | Technology | Equity | 0.22% |
 | [Harsha Engineers International Ltd](/stocks/harsha-engineers-international-ltd) | Industrials | Equity | 0.22% |
-| [Swiggy Ltd.](/stocks/swiggy-ltd) | Technology | Equity | 0.22% |
-| [Aditya Birla Lifestyle Brands Ltd](/stocks/aditya-birla-lifestyle-brands-ltd) | Consumer Discretionary | Equity | 0.22% |
-| [FDC Ltd](/stocks/fdc-ltd) | Healthcare | Equity | 0.21% |
-| [Vedanta Ltd](/stocks/vedanta-ltd) | Materials | Equity | 0.21% |
-| Net Current Assets | Unspecified | Net Current Assets | 0.21% |
-| [Narayana Hrudayalaya Ltd](/stocks/narayana-hrudayalaya-ltd) | Healthcare | Equity | 0.21% |
-| [Sanofi India Ltd](/stocks/sanofi-india-ltd) | Healthcare | Equity | 0.20% |
-| [DLF Ltd](/stocks/dlf-ltd) | Real Estate | Equity | 0.20% |
-| [Honda India Power Products Ltd](/stocks/honda-siel-power-products-ltd) | Industrials | Equity | 0.20% |
-| [RHI Magnesita India Ltd](/stocks/orient-refractories-ltd) | Materials | Equity | 0.20% |
-| [Kaynes Technology India Ltd](/stocks/kaynes-technology-india-ltd) | Industrials | Equity | 0.20% |
-| [Chambal Fertilisers & Chemicals Ltd](/stocks/chambal-fertilisers-chemicals-ltd) | Materials | Equity | 0.19% |
-| [DEWAN HOUSING FINANCE CORP. LTD. EQ](/stocks/dewan-housing-finance-corporation-ltd) | Financial | Equity | 0.19% |
-| [LG Balakrishnan & Brothers Ltd](/stocks/lg-balakrishnan-brothers-ltd) | Industrials | Equity | 0.19% |
-| [Seamec Ltd](/stocks/seamec-ltd) | Industrials | Equity | 0.19% |
-| [KPIT Technologies Ltd](/stocks/kpit-engineering-ltd) | Technology | Equity | 0.19% |
+| [Schaeffler India Ltd](/stocks/schaeffler-india-ltd) | Industrials | Equity | 0.21% |
+| [Honda India Power Products Ltd](/stocks/honda-siel-power-products-ltd) | Industrials | Equity | 0.21% |
+| [Rites Ltd](/stocks/rites-ltd) | Industrials | Equity | 0.21% |
+| [Premier Energies Ltd.](/stocks/premier-energies-ltd) | Energy & Utilities | Equity | 0.21% |
+| [Milky Mist Dairy Food Ltd.](/stocks/milky-mist-dairy-food-ltd) | Consumer Staples | Equity | 0.21% |
+| [Genus Power Infrastructures Ltd](/stocks/genus-power-infrastructures-ltd) | Industrials | Equity | 0.20% |
+| [Vedanta Ltd](/stocks/vedanta-ltd) | Materials | Equity | 0.20% |
+| [VST Tillers Tractors Ltd](/stocks/vst-tillers-tractors-ltd) | Industrials | Equity | 0.20% |
+| [Swiggy Ltd.](/stocks/swiggy-ltd) | Technology | Equity | 0.20% |
+| [Sanofi India Ltd](/stocks/sanofi-india-ltd) | Healthcare | Equity | 0.19% |
+| [Brigade Enterprises Ltd](/stocks/brigade-enterprises-ltd) | Real Estate | Equity | 0.19% |
+| [FDC Ltd](/stocks/fdc-ltd) | Healthcare | Equity | 0.19% |
+| [Raymond Ltd](/stocks/raymond-ltd) | Consumer Discretionary | Equity | 0.19% |
+| [RHI Magnesita India Ltd](/stocks/orient-refractories-ltd) | Industrials | Equity | 0.19% |
 | [Sumitomo Chemical India Ltd](/stocks/sumitomo-chemical-india-ltd) | Materials | Equity | 0.19% |
-| [Milky Mist Dairy Food Ltd.](/stocks/milky-mist-dairy-food-ltd) | Consumer Staples | Equity | 0.19% |
-| [AFCONS INFRASTRUCTURE LIMITED EQ](/stocks/afcons-infrastructure-ltd) | Industrials | Equity | 0.18% |
-| [CESC Ltd](/stocks/cesc-ltd) | Energy & Utilities | Equity | 0.18% |
-| [Raymond Ltd](/stocks/raymond-ltd) | Consumer Discretionary | Equity | 0.18% |
+| [Chambal Fertilisers & Chemicals Ltd](/stocks/chambal-fertilisers-chemicals-ltd) | Materials | Equity | 0.18% |
 | [ZF Commercial Vehicle Control Systems India Ltd](/stocks/wabco-india-ltd) | Consumer Discretionary | Equity | 0.18% |
-| [Aavas Financiers Ltd](/stocks/aavas-financiers-ltd) | Financial | Equity | 0.18% |
-| [Landmark Cars Ltd](/stocks/landmark-cars-ltd) | Consumer Discretionary | Equity | 0.18% |
-| [Brigade Enterprises Ltd](/stocks/brigade-enterprises-ltd) | Real Estate | Equity | 0.17% |
+| [Sharda Motor Industries Ltd](/stocks/sharda-motor-industries-ltd) | Consumer Discretionary | Equity | 0.18% |
+| [KPIT Technologies Ltd](/stocks/kpit-engineering-ltd) | Technology | Equity | 0.18% |
+| [Protean eGov Technologies Ltd.](/stocks/protean-egov-technologies-ltd) | Technology | Equity | 0.18% |
+| [DOMS Industries Ltd.](/stocks/doms-industries-ltd) | Industrials | Equity | 0.18% |
+| [CESC Ltd](/stocks/cesc-ltd) | Energy & Utilities | Equity | 0.17% |
+| [Can Fin Homes Ltd](/stocks/can-fin-homes-ltd) | Financial | Equity | 0.17% |
+| [LG Balakrishnan & Brothers Ltd](/stocks/lg-balakrishnan-brothers-ltd) | Consumer Discretionary | Equity | 0.17% |
 | [Lakshmi Machine Works Ltd](/stocks/lakshmi-machine-works-ltd) | Industrials | Equity | 0.17% |
-| [Zensar Technologies Ltd](/stocks/zensar-technologies-ltd) | Technology | Equity | 0.17% |
-| [Indigo Paints Ltd](/stocks/indigo-paints-ltd) | Materials | Equity | 0.17% |
-| [Max Estates Ltd](/stocks/max-estates-ltd) | Real Estate | Equity | 0.17% |
-| [Praj Industries Ltd](/stocks/praj-industries-ltd) | Industrials | Equity | 0.16% |
-| [Vinati Organics Ltd](/stocks/vinati-organics-ltd) | Materials | Equity | 0.16% |
-| [Computer Age Management Services Ltd](/stocks/computer-age-management-services-ltd) | Financial | Equity | 0.16% |
-| [Piramal Pharma Ltd](/stocks/piramal-pharma-ltd) | Healthcare | Equity | 0.16% |
-| [Fujiyama Power Systems Ltd.](/stocks/fujiyama-power-systems-ltd) | Energy & Utilities | Equity | 0.16% |
-| [Automotive Axles Ltd](/stocks/automotive-axles-ltd) | Consumer Discretionary | Equity | 0.15% |
-| [Can Fin Homes Ltd](/stocks/can-fin-homes-ltd) | Financial | Equity | 0.15% |
+| [Seamec Ltd](/stocks/seamec-ltd) | Industrials | Equity | 0.17% |
+| [Vinati Organics Ltd](/stocks/vinati-organics-ltd) | Materials | Equity | 0.17% |
+| [CreditAccess Grameen Ltd](/stocks/creditaccess-grameen-ltd) | Financial | Equity | 0.17% |
+| [Texmaco Rail & Engineering Ltd](/stocks/texmaco-rail-engineering-ltd) | Industrials | Equity | 0.17% |
+| [Aavas Financiers Ltd](/stocks/aavas-financiers-ltd) | Financial | Equity | 0.17% |
+| [Computer Age Management Services Ltd](/stocks/computer-age-management-services-ltd) | Financial | Equity | 0.17% |
+| [Automotive Axles Ltd](/stocks/automotive-axles-ltd) | Consumer Discretionary | Equity | 0.16% |
+| [Zensar Technologies Ltd](/stocks/zensar-technologies-ltd) | Technology | Equity | 0.16% |
+| [Bharat Dynamics Ltd](/stocks/bharat-dynamics-ltd) | Industrials | Equity | 0.16% |
+| [Indigo Paints Ltd](/stocks/indigo-paints-ltd) | Materials | Equity | 0.16% |
+| [Kaynes Technology India Ltd](/stocks/kaynes-technology-india-ltd) | Technology | Equity | 0.16% |
+| [Landmark Cars Ltd](/stocks/landmark-cars-ltd) | Consumer Discretionary | Equity | 0.16% |
 | [Elgi Equipments Ltd](/stocks/elgi-equipments-ltd) | Industrials | Equity | 0.15% |
-| [Texmaco Rail & Engineering Ltd](/stocks/texmaco-rail-engineering-ltd) | Industrials | Equity | 0.15% |
-| [Sharda Motor Industries Ltd](/stocks/sharda-motor-industries-ltd) | Consumer Discretionary | Equity | 0.15% |
-| [Bharat Dynamics Ltd](/stocks/bharat-dynamics-ltd) | Industrials | Equity | 0.15% |
-| [DOMS Industries Ltd.](/stocks/doms-industries-ltd) | Industrials | Equity | 0.15% |
-| [CreditAccess Grameen Ltd](/stocks/creditaccess-grameen-ltd) | Financial | Equity | 0.14% |
+| [Praj Industries Ltd](/stocks/praj-industries-ltd) | Industrials | Equity | 0.15% |
+| [Sandhar Technologies Ltd](/stocks/sandhar-technologies-ltd) | Consumer Discretionary | Equity | 0.15% |
+| [Piramal Pharma Ltd](/stocks/piramal-pharma-ltd) | Healthcare | Equity | 0.15% |
+| [Max Estates Ltd](/stocks/max-estates-ltd) | Real Estate | Equity | 0.15% |
+| [Sanofi Consumer Healthcare India Ltd](/stocks/sanofi-consumer-healthcare-india-ltd) | Healthcare | Equity | 0.15% |
+| [Aequs Ltd.](/stocks/aequs-ltd) | Technology | Equity | 0.15% |
 | [Just Dial Ltd](/stocks/just-dial-ltd) | Technology | Equity | 0.14% |
-| [Sandhar Technologies Ltd](/stocks/sandhar-technologies-ltd) | Consumer Discretionary | Equity | 0.14% |
-| [Venus Pipes & Tubes Ltd](/stocks/venus-pipes-tubes-ltd) | Industrials | Equity | 0.14% |
-| [Divgi TorqTransfer Systems Ltd.](/stocks/divgi-torqtransfer-systems-ltd) | Consumer Discretionary | Equity | 0.14% |
 | [Canara Robeco Asset Management Company Ltd.](/stocks/canara-robeco-asset-management-co-ltd) | Financial | Equity | 0.14% |
 | [Vesuvius India Ltd](/stocks/vesuvius-india-ltd) | Industrials | Equity | 0.13% |
-| [Bajel Projects Ltd](/stocks/bajel-projects-ltd) | Industrials | Equity | 0.13% |
-| [Birlasoft Ltd](/stocks/kpit-technologies-ltd) | Technology | Equity | 0.12% |
+| [Venus Pipes & Tubes Ltd](/stocks/venus-pipes-tubes-ltd) | Industrials | Equity | 0.13% |
+| [AFCONS INFRASTRUCTURE LIMITED EQ](/stocks/afcons-infrastructure-ltd) | Industrials | Equity | 0.12% |
+| Net Current Assets | Unspecified | Net Current Assets | 0.12% |
 | [Greenlam Industries Ltd](/stocks/greenlam-industries-ltd) | Materials | Equity | 0.12% |
-| [G R Infraprojects Ltd](/stocks/gr-infraprojects-ltd) | Industrials | Equity | 0.12% |
 | [Mishra Dhatu Nigam Ltd](/stocks/mishra-dhatu-nigam-ltd) | Materials | Equity | 0.12% |
 | [UTI Asset Management Company Ltd](/stocks/uti-asset-management-company-ltd) | Financial | Equity | 0.12% |
 | [Rainbow Childrens Medicare Ltd](/stocks/rainbow-childrens-medicare-ltd) | Healthcare | Equity | 0.12% |
 | [Cyient DLM Ltd.](/stocks/cyient-dlm-ltd) | Industrials | Equity | 0.12% |
-| [Protean eGov Technologies Ltd.](/stocks/protean-egov-technologies-ltd) | Technology | Equity | 0.12% |
-| [Sanofi Consumer Healthcare India Ltd](/stocks/sanofi-consumer-healthcare-india-ltd) | Healthcare | Equity | 0.12% |
-| [Bajaj Electricals Ltd](/stocks/bajaj-electricals-ltd) | Consumer Discretionary | Equity | 0.11% |
-| [Triveni Turbine Ltd](/stocks/triveni-turbine-ltd) | Industrials | Equity | 0.11% |
+| [Fujiyama Power Systems Ltd.](/stocks/fujiyama-power-systems-ltd) | Energy & Utilities | Equity | 0.12% |
+| [Balkrishna Industries Ltd](/stocks/balkrishna-industries-ltd) | Consumer Discretionary | Equity | 0.11% |
+| [ICICI Prudential Life Insurance Company Ltd](/stocks/icici-prudential-life-insurance-company-ltd) | Financial | Equity | 0.11% |
 | [HG Infra Engineering Ltd](/stocks/hg-infra-engineering-ltd) | Industrials | Equity | 0.11% |
-| [India Shelter Finance Corporation Ltd.](/stocks/india-shelter-finance-corporation-ltd) | Financial | Equity | 0.11% |
-| [Rishabh Instruments Ltd.](/stocks/rishabh-instruments-ltd) | Industrials | Equity | 0.11% |
-| [NIIT Ltd](/stocks/niit-ltd) | Technology | Equity | 0.10% |
-| [ICICI Prudential Life Insurance Company Ltd](/stocks/icici-prudential-life-insurance-company-ltd) | Financial | Equity | 0.10% |
-| [Equitas Small Finance Bank Ltd](/stocks/equitas-small-finance-bank-ltd) | Financial | Equity | 0.10% |
-| [Campus Activewear Ltd](/stocks/campus-activewear-ltd) | Consumer Discretionary | Equity | 0.10% |
-| [Aequs Ltd.](/stocks/aequs-ltd) | Technology | Equity | 0.10% |
-| [Shiprocket Ltd.](/stocks/shiprocket-ltd) | Technology | Equity | 0.10% |
-| [EAAA India Alternatives Ltd.](/stocks/eaaa-india-alternatives-ltd) | Financial | Equity | 0.10% |
+| [Divgi TorqTransfer Systems Ltd.](/stocks/divgi-torqtransfer-systems-ltd) | Consumer Discretionary | Equity | 0.11% |
+| [Bajel Projects Ltd](/stocks/bajel-projects-ltd) | Industrials | Equity | 0.11% |
+| [Saatvik Green Energy Ltd.](/stocks/saatvik-green-energy-ltd) | Energy & Utilities | Equity | 0.11% |
+| [EAAA India Alternatives Ltd.](/stocks/eaaa-india-alternatives-ltd) | Financial | Equity | 0.11% |
+| [Bajaj Electricals Ltd](/stocks/bajaj-electricals-ltd) | Consumer Discretionary | Equity | 0.10% |
+| [Birlasoft Ltd](/stocks/kpit-technologies-ltd) | Technology | Equity | 0.10% |
+| [Triveni Turbine Ltd](/stocks/triveni-turbine-ltd) | Industrials | Equity | 0.10% |
+| [G R Infraprojects Ltd](/stocks/gr-infraprojects-ltd) | Industrials | Equity | 0.10% |
+| [India Shelter Finance Corporation Ltd.](/stocks/india-shelter-finance-corporation-ltd) | Financial | Equity | 0.10% |
+| [Rishabh Instruments Ltd.](/stocks/rishabh-instruments-ltd) | Industrials | Equity | 0.10% |
+| [Urban Company Ltd.](/stocks/urban-company-ltd) | Consumer Staples | Equity | 0.10% |
 | [Arvind Ltd](/stocks/arvind-ltd) | Consumer Discretionary | Equity | 0.09% |
 | [Kirloskar Ferrous Industries Ltd](/stocks/kirloskar-ferrous-industries-ltd) | Materials | Equity | 0.09% |
+| [NIIT Ltd](/stocks/niit-ltd) | Technology | Equity | 0.09% |
+| [Polyplex Corporation Ltd](/stocks/polyplex-corporation-ltd) | Materials | Equity | 0.09% |
 | [Sonata Software Ltd](/stocks/sonata-software-ltd) | Technology | Equity | 0.09% |
-| [Inox Wind Ltd](/stocks/inox-wind-ltd) | Industrials | Equity | 0.09% |
 | [Sahajanand Medical Technologies Ltd.](/stocks/sahajanand-medical-technologies-ltd) | Healthcare | Equity | 0.09% |
-| [Urban Company Ltd.](/stocks/urban-company-ltd) | Consumer Staples | Equity | 0.09% |
-| [Saatvik Green Energy Ltd.](/stocks/saatvik-green-energy-ltd) | Energy & Utilities | Equity | 0.09% |
-| [Polyplex Corporation Ltd](/stocks/polyplex-corporation-ltd) | Materials | Equity | 0.08% |
-| [Archean Chemical Industries Ltd](/stocks/archean-chemical-industries-ltd) | Materials | Equity | 0.08% |
-| [Sanathan Textiles Ltd.](/stocks/sanathan-textiles-ltd) | Consumer Discretionary | Equity | 0.08% |
+| [Campus Activewear Ltd](/stocks/campus-activewear-ltd) | Consumer Discretionary | Equity | 0.09% |
+| [Sanathan Textiles Ltd.](/stocks/sanathan-textiles-ltd) | Consumer Discretionary | Equity | 0.09% |
+| [Subros Ltd](/stocks/subros-ltd) | Consumer Discretionary | Equity | 0.08% |
+| [Inox Wind Ltd](/stocks/inox-wind-ltd) | Industrials | Equity | 0.08% |
+| [Shiprocket Ltd.](/stocks/shiprocket-ltd) | Technology | Equity | 0.08% |
 | [Hatsun Agro Products Ltd](/stocks/hatsun-agro-products-ltd) | Consumer Staples | Equity | 0.07% |
 | [Indoco Remedies Ltd](/stocks/indoco-remedies-ltd) | Healthcare | Equity | 0.07% |
-| [Subros Ltd](/stocks/subros-ltd) | Consumer Discretionary | Equity | 0.07% |
-| [JK Lakshmi Cement Ltd](/stocks/jk-lakshmi-cement-ltd) | Materials | Equity | 0.06% |
-| [KEC International Ltd](/stocks/kec-international-ltd) | Diversified | Equity | 0.06% |
-| [Pokarna Ltd](/stocks/pokarna-ltd) | Materials | Equity | 0.06% |
+| [JK Lakshmi Cement Ltd](/stocks/jk-lakshmi-cement-ltd) | Materials | Equity | 0.07% |
+| [Archean Chemical Industries Ltd](/stocks/archean-chemical-industries-ltd) | Materials | Equity | 0.07% |
+| [Bonfiglioli Transmissions Ltd.](/stocks/bonfiglioli-transmissions-ltd) | Industrials | Equity | 0.07% |
+| [SFC Environmental Technologies Ltd.](/stocks/sfc-environmental-technologies-ltd) | Industrials | Equity | 0.07% |
 | [Karamtara Engineering Ltd.](/stocks/karamtara-engineering-ltd) | Energy & Utilities | Equity | 0.06% |
-| [Bonfiglioli Transmissions Ltd.](/stocks/bonfiglioli-transmissions-ltd) | Industrials | Equity | 0.06% |
+| [KEC International Ltd](/stocks/kec-international-ltd) | Industrials | Equity | 0.05% |
+| [Pokarna Ltd](/stocks/pokarna-ltd) | Materials | Equity | 0.05% |
 | [PNC Infratech Ltd](/stocks/pnc-infratech-ltd) | Industrials | Equity | 0.05% |
+| [Equitas Small Finance Bank Ltd](/stocks/equitas-small-finance-bank-ltd) | Financial | Equity | 0.05% |
 | [Go Fashion (India) Ltd](/stocks/go-fashion-india-ltd) | Consumer Discretionary | Equity | 0.05% |
-| [Laser Power & Infra Ltd.](/stocks/laser-power-infra-ltd) | Industrials | Equity | 0.05% |
-| [SFC Environmental Technologies Ltd.](/stocks/sfc-environmental-technologies-ltd) | Industrials | Equity | 0.05% |
-| [Astec Lifesciences Ltd](/stocks/astec-lifesciences-ltd) | Materials | Equity | 0.04% |
 | [Stanley Lifestyles Ltd.](/stocks/stanley-lifestyles-ltd) | Consumer Discretionary | Equity | 0.04% |
+| [Laser Power & Infra Ltd.](/stocks/laser-power-infra-ltd) | Industrials | Equity | 0.04% |
 | [Tempsens Instruments (India) Ltd.](/stocks/tempsens-instruments-india-ltd) | Industrials | Equity | 0.04% |
+| [Astec Lifesciences Ltd](/stocks/astec-lifesciences-ltd) | Materials | Equity | 0.03% |
 | [Studds Accessories Ltd.](/stocks/studds-accessories-ltd) | Consumer Discretionary | Equity | 0.03% |
 | [CMR Green Technologies Ltd.](/stocks/cmr-green-technologies-ltd) | Materials | Equity | 0.03% |
-| [Augmont Enterprises Ltd.](/stocks/augmont-enterprises-ltd) | Technology | Equity | 0.03% |
 | [Kusumgar Ltd.](/stocks/kusumgar-ltd) | Consumer Discretionary | Equity | 0.02% |
+| [Augmont Enterprises Ltd.](/stocks/augmont-enterprises-ltd) | Technology | Equity | 0.02% |
+| Others Mrgn Money | Unspecified | Margin Money | 0.01% |
 | [Star Health & Allied Insurance Co. Ltd](/stocks/star-health-and-allied-insurance-company-ltd) | Financial | Equity | 0.01% |
-| [Raymond Lifestyle Ltd](/stocks/raymond-lifestyle-ltd) | Consumer Discretionary | Equity | 0.01% |
-| [Lohia Corp Ltd.](/stocks/lohia-corp-ltd) | Materials | Equity | 0.01% |
-| Others Mrgn Money | Unspecified | Margin Money | 0.00% |
 | [Genus Prime Infrastructures Ltd](/stocks/genus-prime-infrastructures-ltd) | Real Estate | Equity | 0.00% |
 
 ### Minimum investments
@@ -400,9 +398,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +12.1% | +17.8% | +21.1% | +23.4% |
+| Fund returns | +11.9% | +17.4% | +21.0% | +23.4% |
 | Category average (Equity Small Cap) | +12.6% | +15.7% | +18.5% | +20.0% |
-| Rank (Equity Small Cap) | 19 | 6 | 1 | -- |
+| Rank (Equity Small Cap) | 19 | 5 | 1 | -- |
 
 ## Understand terms
 
@@ -462,11 +460,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +28.26% | +21.38% | 19,339.55 |
-| | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +28.67% | +20.33% | 3,597.03 |
-| | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +14.55% | +19.83% | 35,203.84 |
-| | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +15.10% | +12.90% | 33,809.27 |
-| | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +13.49% | +12.10% | 82,507.19 |
+| | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +27.90% | +21.24% | 19,297.84 |
+| | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +28.01% | +20.02% | 3,936.31 |
+| | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +13.44% | +19.60% | 38,707.51 |
+| | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +14.26% | +12.79% | 35,265.52 |
+| | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +12.36% | +11.88% | 82,507.19 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/nippon-india-small-cap-fund-direct-growth) | | | | |
@@ -697,7 +695,7 @@ Also manages these schemes
 
 Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under
 
-Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹7,54,005 Cr and the Latest NAV as of 09 Dec 2026 is ₹207.50.
+Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,06,805 Cr and the Latest NAV as of 11 Dec 2026 is ₹206.57.
 The Nippon India Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Exit load of 1% if redeemed within 1 year.
 
 ...Read more
@@ -714,9 +712,9 @@ Fund benchmarkNIFTY Smallcap 250 Total Return Index
 
 [Nippon India Mutual Fund](/mutual-funds/amc/reliance-mutual-funds)
 
-Rank (total assets)#4 in India
+Rank (total assets)#51 in India
 
-Total AUM₹7,54,005.30 Cr
+Total AUM₹8,06,804.86 Cr
 
 Date of Incorporation29 Jun 1995
 
@@ -762,7 +760,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The Nippon India Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 23.44% since its inception.
+The Nippon India Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 23.39% since its inception.
 
 ###
 
@@ -770,13 +768,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Nippon India Small Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.52% as of 09 Dec 2026...
+The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.52% as of 11 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 09 Dec 2026.
+of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 11 Dec 2026.
 
 ###
 
@@ -793,7 +791,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of Nippon India Small Cap Fund Direct Growth is ₹207.50 as of 09 Dec 2026.
+The NAV of Nippon India Small Cap Fund Direct Growth is ₹206.57 as of 11 Dec 2026.
 
 ###
 

@@ -1,77 +1,77 @@
-+3012345678910123456789.5012345678980123456789%
++3012345678910123456789.4012345678960123456789%
 
 3Y annualised
 
--0.37% 1D
+-0.35% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 10 Dec 2023 | ₹10.83 |
-| 27 Dec 2023 | ₹11.34 |
-| 15 Jan 2024 | ₹11.63 |
-| 04 Feb 2024 | ₹12.21 |
-| 21 Feb 2024 | ₹12.59 |
-| 11 Mar 2024 | ₹12.16 |
-| 31 Mar 2024 | ₹12.48 |
-| 18 Apr 2024 | ₹12.32 |
-| 08 May 2024 | ₹12.42 |
-| 27 May 2024 | ₹12.83 |
-| 13 Jun 2024 | ₹13.34 |
-| 02 Jul 2024 | ₹13.44 |
-| 22 Jul 2024 | ₹13.96 |
-| 07 Aug 2024 | ₹15.08 |
-| 27 Aug 2024 | ₹15.75 |
-| 12 Sep 2024 | ₹16.43 |
-| 02 Oct 2024 | ₹16.25 |
-| 20 Oct 2024 | ₹16.37 |
-| 07 Nov 2024 | ₹16.61 |
-| 27 Nov 2024 | ₹16.31 |
-| 16 Dec 2024 | ₹16.58 |
-| 02 Jan 2025 | ₹17.37 |
-| 21 Jan 2025 | ₹16.32 |
-| 06 Feb 2025 | ₹16.76 |
-| 26 Feb 2025 | ₹15.14 |
-| 17 Mar 2025 | ₹15.85 |
-| 03 Apr 2025 | ₹15.72 |
-| 24 Apr 2025 | ₹16.28 |
-| 14 May 2025 | ₹16.41 |
-| 01 Jun 2025 | ₹16.50 |
-| 18 Jun 2025 | ₹16.59 |
-| 06 Jul 2025 | ₹17.51 |
-| 23 Jul 2025 | ₹18.07 |
-| 10 Aug 2025 | ₹17.42 |
-| 31 Aug 2025 | ₹17.42 |
-| 16 Sep 2025 | ₹17.79 |
-| 06 Oct 2025 | ₹17.50 |
-| 26 Oct 2025 | ₹17.73 |
-| 13 Nov 2025 | ₹18.00 |
-| 01 Dec 2025 | ₹17.92 |
-| 18 Dec 2025 | ₹17.70 |
-| 06 Jan 2026 | ₹18.21 |
-| 27 Jan 2026 | ₹16.94 |
-| 12 Feb 2026 | ₹17.68 |
-| 04 Mar 2026 | ₹18.06 |
-| 22 Mar 2026 | ₹17.19 |
-| 12 Apr 2026 | ₹17.95 |
-| 29 Apr 2026 | ₹18.81 |
-| 19 May 2026 | ₹20.09 |
-| 07 Jun 2026 | ₹20.15 |
-| 24 Jun 2026 | ₹20.75 |
-| 13 Jul 2026 | ₹21.49 |
-| 30 Jul 2026 | ₹21.79 |
-| 17 Aug 2026 | ₹22.30 |
-| 03 Sep 2026 | ₹22.41 |
-| 22 Sep 2026 | ₹22.87 |
-| 12 Oct 2026 | ₹21.50 |
-| 29 Oct 2026 | ₹21.95 |
-| 18 Nov 2026 | ₹23.52 |
-| 07 Dec 2026 | ₹24.76 |
+| 11 Dec 2023 | ₹10.79 |
+| 31 Dec 2023 | ₹11.39 |
+| 16 Jan 2024 | ₹11.60 |
+| 06 Feb 2024 | ₹12.42 |
+| 22 Feb 2024 | ₹12.61 |
+| 13 Mar 2024 | ₹12.04 |
+| 01 Apr 2024 | ₹12.47 |
+| 22 Apr 2024 | ₹12.40 |
+| 09 May 2024 | ₹12.54 |
+| 29 May 2024 | ₹12.67 |
+| 17 Jun 2024 | ₹13.30 |
+| 04 Jul 2024 | ₹13.68 |
+| 23 Jul 2024 | ₹14.15 |
+| 11 Aug 2024 | ₹15.21 |
+| 28 Aug 2024 | ₹15.66 |
+| 16 Sep 2024 | ₹16.39 |
+| 03 Oct 2024 | ₹16.24 |
+| 22 Oct 2024 | ₹15.92 |
+| 10 Nov 2024 | ₹16.42 |
+| 01 Dec 2024 | ₹16.83 |
+| 18 Dec 2024 | ₹16.91 |
+| 06 Jan 2025 | ₹17.38 |
+| 23 Jan 2025 | ₹16.15 |
+| 10 Feb 2025 | ₹15.86 |
+| 02 Mar 2025 | ₹14.84 |
+| 19 Mar 2025 | ₹16.22 |
+| 07 Apr 2025 | ₹15.53 |
+| 28 Apr 2025 | ₹16.36 |
+| 18 May 2025 | ₹16.54 |
+| 03 Jun 2025 | ₹16.57 |
+| 22 Jun 2025 | ₹16.68 |
+| 08 Jul 2025 | ₹17.48 |
+| 27 Jul 2025 | ₹18.10 |
+| 12 Aug 2025 | ₹17.74 |
+| 02 Sep 2025 | ₹17.64 |
+| 18 Sep 2025 | ₹18.08 |
+| 08 Oct 2025 | ₹17.50 |
+| 28 Oct 2025 | ₹17.83 |
+| 17 Nov 2025 | ₹17.88 |
+| 03 Dec 2025 | ₹17.89 |
+| 22 Dec 2025 | ₹17.81 |
+| 11 Jan 2026 | ₹17.65 |
+| 29 Jan 2026 | ₹16.96 |
+| 17 Feb 2026 | ₹17.97 |
+| 08 Mar 2026 | ₹17.89 |
+| 26 Mar 2026 | ₹17.71 |
+| 15 Apr 2026 | ₹18.29 |
+| 05 May 2026 | ₹19.57 |
+| 21 May 2026 | ₹19.91 |
+| 10 Jun 2026 | ₹20.18 |
+| 29 Jun 2026 | ₹21.08 |
+| 16 Jul 2026 | ₹21.51 |
+| 03 Aug 2026 | ₹21.93 |
+| 20 Aug 2026 | ₹22.06 |
+| 07 Sep 2026 | ₹22.69 |
+| 27 Sep 2026 | ₹22.32 |
+| 14 Oct 2026 | ₹21.22 |
+| 03 Nov 2026 | ₹22.48 |
+| 22 Nov 2026 | ₹23.56 |
+| 10 Dec 2026 | ₹24.78 |
 
-NAV: 09 Dec '26
+NAV: 11 Dec '26
 
-₹24.82
+₹24.78
 
 Min. for SIP
 
@@ -79,11 +79,11 @@ Min. for SIP
 
 Fund size (AUM)
 
-₹3,665.74 Cr
+₹4,311.15 Cr
 
 Expense ratio
 
-0.74%
+0.73%
 
 Exclusive of GST & statutory charges
 
@@ -99,55 +99,55 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 3 months | ₹300 | ₹322 | | +7.33% |
-| 6 months | ₹600 | ₹662 | | +10.33% |
-| 1 year | ₹1,200 | ₹1,476 | | +23.00% |
-| 3 years | ₹3,600 | ₹5,397 | | +49.92% |
+| 3 months | ₹300 | ₹321 | | +7.00% |
+| 6 months | ₹600 | ₹660 | | +10.00% |
+| 1 year | ₹1,200 | ₹1,471 | | +22.58% |
+| 3 years | ₹3,600 | ₹5,383 | | +49.53% |
 
 ## Holdings (40)
 
 | Name | Sector | Instruments | Assets |
 | --- | --- | --- | --- |
-| [Divi's Laboratories Ltd](/stocks/divis-laboratories-ltd) | Healthcare | Equity | 9.44% |
-| [Sun Pharmaceutical Industries Ltd](/stocks/sun-pharmaceutical-industries-ltd) | Healthcare | Equity | 7.74% |
-| [Dr. Reddy's Laboratories Ltd](/stocks/dr-reddys-laboratories-ltd) | Healthcare | Equity | 6.66% |
-| [Apollo Hospitals Enterprise Ltd](/stocks/apollo-hospitals-enterprise-ltd) | Healthcare | Equity | 5.19% |
-| [Alkem Laboratories Ltd](/stocks/alkem-laboratories-ltd) | Healthcare | Equity | 4.75% |
-| [Cipla Ltd](/stocks/cipla-ltd) | Healthcare | Equity | 4.06% |
-| [Ami Organics Ltd](/stocks/ami-organics-ltd) | Healthcare | Equity | 3.70% |
-| [Max Healthcare Institute Ltd](/stocks/max-healthcare-institute-ltd) | Healthcare | Equity | 3.44% |
-| [Aster DM Healthcare Ltd](/stocks/aster-dm-healthcare-ltd) | Healthcare | Equity | 3.37% |
-| [Lupin Ltd](/stocks/lupin-ltd) | Healthcare | Equity | 3.35% |
-| [Torrent Pharmaceuticals Ltd](/stocks/torrent-pharmaceuticals-ltd) | Healthcare | Equity | 3.35% |
-| [Neuland Laboratories Ltd](/stocks/neuland-laboratories-ltd) | Healthcare | Equity | 2.96% |
-| [Anthem Biosciences Ltd.](/stocks/anthem-biosciences-ltd) | Healthcare | Equity | 2.92% |
-| [Shilpa Medicare Ltd](/stocks/shilpa-medicare-ltd) | Healthcare | Equity | 2.92% |
-| [Rubicon Research Ltd.](/stocks/rubicon-research-ltd) | Healthcare | Equity | 2.69% |
-| [Global Health Ltd](/stocks/global-health-ltd) | Healthcare | Equity | 2.52% |
+| [Divi's Laboratories Ltd](/stocks/divis-laboratories-ltd) | Healthcare | Equity | 9.97% |
+| [Sun Pharmaceutical Industries Ltd](/stocks/sun-pharmaceutical-industries-ltd) | Healthcare | Equity | 7.48% |
+| [Dr. Reddy's Laboratories Ltd](/stocks/dr-reddys-laboratories-ltd) | Healthcare | Equity | 5.72% |
+| [Alkem Laboratories Ltd](/stocks/alkem-laboratories-ltd) | Healthcare | Equity | 5.29% |
+| [Apollo Hospitals Enterprise Ltd](/stocks/apollo-hospitals-enterprise-ltd) | Healthcare | Equity | 4.75% |
+| [Cipla Ltd](/stocks/cipla-ltd) | Healthcare | Equity | 3.65% |
+| Repo | Unspecified | Repo | 3.62% |
+| [Max Healthcare Institute Ltd](/stocks/max-healthcare-institute-ltd) | Healthcare | Equity | 3.61% |
+| [Global Health Ltd](/stocks/global-health-ltd) | Healthcare | Equity | 3.50% |
+| [Ami Organics Ltd](/stocks/ami-organics-ltd) | Healthcare | Equity | 3.21% |
+| [Aster DM Healthcare Ltd](/stocks/aster-dm-healthcare-ltd) | Healthcare | Equity | 3.21% |
+| [Torrent Pharmaceuticals Ltd](/stocks/torrent-pharmaceuticals-ltd) | Healthcare | Equity | 3.20% |
+| [Anthem Biosciences Ltd.](/stocks/anthem-biosciences-ltd) | Healthcare | Equity | 3.06% |
+| [Lupin Ltd](/stocks/lupin-ltd) | Healthcare | Equity | 3.04% |
+| [Neuland Laboratories Ltd](/stocks/neuland-laboratories-ltd) | Healthcare | Equity | 3.02% |
+| [Rubicon Research Ltd.](/stocks/rubicon-research-ltd) | Healthcare | Equity | 2.71% |
+| [Shilpa Medicare Ltd](/stocks/shilpa-medicare-ltd) | Healthcare | Equity | 2.58% |
 | [Paras Healthcare Ltd.](/stocks/paras-healthcare-ltd) | Healthcare | Equity | 2.34% |
-| [Glenmark Pharmaceuticals Ltd](/stocks/glenmark-pharmaceuticals-ltd) | Healthcare | Equity | 1.96% |
-| [Ipca Laboratories Ltd](/stocks/ipca-laboratories-ltd) | Healthcare | Equity | 1.93% |
-| [Vijaya Diagnostic Centre Ltd](/stocks/vijaya-diagnostic-centre-ltd) | Healthcare | Equity | 1.92% |
-| [Krishna Institute Of Medical Sciences Ltd](/stocks/krishna-institute-of-medical-sciences-ltd) | Healthcare | Equity | 1.89% |
-| [Molbio Diagnostics Ltd.](/stocks/molbio-diagnostics-ltd) | Healthcare | Equity | 1.87% |
-| [Zydus Lifesciences Ltd](/stocks/cadila-healthcare-ltd) | Healthcare | Equity | 1.86% |
-| Repo | Unspecified | Repo | 1.77% |
-| [Sai Life Sciences Ltd.](/stocks/sai-life-sciences-ltd) | Healthcare | Equity | 1.74% |
-| [Jupiter Life Line Hospitals Ltd.](/stocks/jupiter-life-line-hospitals-ltd) | Healthcare | Equity | 1.66% |
-| [Metropolis Healthcare Ltd](/stocks/metropolis-healthcare-ltd) | Healthcare | Equity | 1.61% |
-| [Wockhardt Ltd](/stocks/wockhardt-ltd) | Healthcare | Equity | 1.47% |
-| [Symbiotec Pharmalab Ltd.](/stocks/symbiotec-pharmalab-ltd) | Healthcare | Equity | 1.38% |
-| [Biocon Ltd](/stocks/biocon-ltd) | Healthcare | Equity | 1.33% |
-| [Gland Pharma Ltd](/stocks/gland-pharma-ltd) | Healthcare | Equity | 1.05% |
-| [CORONA Remedies Ltd.](/stocks/corona-remedies-ltd) | Healthcare | Equity | 1.02% |
-| [Thyrocare Technologies Ltd](/stocks/thyrocare-technologies-ltd) | Healthcare | Equity | 0.90% |
-| [Entero Healthcare Solutions Ltd.](/stocks/entero-healthcare-solutions-ltd) | Healthcare | Equity | 0.89% |
-| [Eris Lifesciences Ltd](/stocks/eris-lifesciences-ltd) | Healthcare | Equity | 0.86% |
-| [Jubilant Pharmova Ltd](/stocks/jubilant-life-sciences-ltd) | Healthcare | Equity | 0.80% |
-| [Bajaj Healthcare Ltd](/stocks/bajaj-healthcare-ltd) | Healthcare | Equity | 0.48% |
-| [Novartis India Ltd](/stocks/novartis-india-ltd) | Healthcare | Equity | 0.46% |
-| [Laxmi Dental Ltd.](/stocks/laxmi-dental-ltd) | Healthcare | Equity | 0.31% |
-| Net Payables | Unspecified | Net Payables | -0.56% |
+| [Glenmark Pharmaceuticals Ltd](/stocks/glenmark-pharmaceuticals-ltd) | Healthcare | Equity | 2.25% |
+| [Sai Life Sciences Ltd.](/stocks/sai-life-sciences-ltd) | Healthcare | Equity | 1.90% |
+| [Jupiter Life Line Hospitals Ltd.](/stocks/jupiter-life-line-hospitals-ltd) | Healthcare | Equity | 1.82% |
+| [Molbio Diagnostics Ltd.](/stocks/molbio-diagnostics-ltd) | Healthcare | Equity | 1.81% |
+| [Krishna Institute Of Medical Sciences Ltd](/stocks/krishna-institute-of-medical-sciences-ltd) | Healthcare | Equity | 1.78% |
+| [Vijaya Diagnostic Centre Ltd](/stocks/vijaya-diagnostic-centre-ltd) | Healthcare | Equity | 1.78% |
+| [Wockhardt Ltd](/stocks/wockhardt-ltd) | Healthcare | Equity | 1.51% |
+| [Zydus Lifesciences Ltd](/stocks/cadila-healthcare-ltd) | Healthcare | Equity | 1.50% |
+| [Ipca Laboratories Ltd](/stocks/ipca-laboratories-ltd) | Healthcare | Equity | 1.49% |
+| [Metropolis Healthcare Ltd](/stocks/metropolis-healthcare-ltd) | Healthcare | Equity | 1.48% |
+| [Symbiotec Pharmalab Ltd.](/stocks/symbiotec-pharmalab-ltd) | Healthcare | Equity | 1.44% |
+| [Biocon Ltd](/stocks/biocon-ltd) | Healthcare | Equity | 1.18% |
+| [Gland Pharma Ltd](/stocks/gland-pharma-ltd) | Healthcare | Equity | 1.00% |
+| [CORONA Remedies Ltd.](/stocks/corona-remedies-ltd) | Healthcare | Equity | 0.92% |
+| [Entero Healthcare Solutions Ltd.](/stocks/entero-healthcare-solutions-ltd) | Healthcare | Equity | 0.88% |
+| [Thyrocare Technologies Ltd](/stocks/thyrocare-technologies-ltd) | Healthcare | Equity | 0.86% |
+| [Eris Lifesciences Ltd](/stocks/eris-lifesciences-ltd) | Healthcare | Equity | 0.82% |
+| [Jubilant Pharmova Ltd](/stocks/jubilant-life-sciences-ltd) | Healthcare | Equity | 0.69% |
+| [Bajaj Healthcare Ltd](/stocks/bajaj-healthcare-ltd) | Healthcare | Equity | 0.46% |
+| [Novartis India Ltd](/stocks/novartis-india-ltd) | Healthcare | Equity | 0.41% |
+| [Laxmi Dental Ltd.](/stocks/laxmi-dental-ltd) | Healthcare | Equity | 0.28% |
+| Net Payables | Unspecified | Net Payables | -0.22% |
 
 ### Minimum investments
 
@@ -177,7 +177,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 6M | 1Y | 3Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +22.9% | +41.1% | +31.6% | +33.0% |
+| Fund returns | +22.8% | +40.4% | +31.5% | +32.9% |
 | Category average (Equity Sectoral) | +19.4% | +26.3% | +22.7% | +17.9% |
 | Rank (Equity Sectoral) | -- | 2 | 1 | -- |
 
@@ -415,7 +415,7 @@ Also manages these schemes
 
 HDFC Pharma And Healthcare Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Nikhil Mathur is the Current Fund Manager of HDFC Pharma And Healthcare Fund Direct Growth fund. The fund currently has an Asset Unde
 
-HDFC Pharma And Healthcare Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Nikhil Mathur is the Current Fund Manager of HDFC Pharma And Healthcare Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹24.82.
+HDFC Pharma And Healthcare Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Nikhil Mathur is the Current Fund Manager of HDFC Pharma And Healthcare Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹24.78.
 The HDFC Pharma And Healthcare Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 30 days.
 
 ...Read more
@@ -480,7 +480,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Pharma And Healthcare Fund Direct Growth has been there from 04 Oct 2023 and the average annual returns provided by this fund is 32.98% since its inception.
+The HDFC Pharma And Healthcare Fund Direct Growth has been there from 04 Oct 2023 and the average annual returns provided by this fund is 32.86% since its inception.
 
 ###
 
@@ -488,13 +488,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Pharma And Healthcare Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Pharma And Healthcare Fund Direct Growth is 0.74% as of 09 Dec 2026...
+The Expense Ratio of HDFC Pharma And Healthcare Fund Direct Growth is 0.73% as of 11 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Pharma And Healthcare Fund Direct Growth is ₹3,665.74Cr as of 09 Dec 2026.
+of HDFC Pharma And Healthcare Fund Direct Growth is ₹4,311.15Cr as of 11 Dec 2026.
 
 ###
 
@@ -511,7 +511,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Pharma And Healthcare Fund Direct Growth is ₹24.82 as of 09 Dec 2026.
+The NAV of HDFC Pharma And Healthcare Fund Direct Growth is ₹24.78 as of 11 Dec 2026.
 
 ###
 

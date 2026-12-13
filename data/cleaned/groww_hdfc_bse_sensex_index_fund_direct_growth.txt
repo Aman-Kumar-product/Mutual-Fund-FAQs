@@ -1,72 +1,72 @@
-+70123456789.1012345678990123456789%
++70123456789.4012345678970123456789%
 
 3Y annualised
 
--0.80% 1D
++0.91% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 11 Dec 2023 | ₹649.08 |
-| 31 Dec 2023 | ₹674.40 |
-| 16 Jan 2024 | ₹667.13 |
-| 06 Feb 2024 | ₹673.40 |
-| 22 Feb 2024 | ₹683.27 |
-| 13 Mar 2024 | ₹682.77 |
-| 01 Apr 2024 | ₹690.22 |
-| 22 Apr 2024 | ₹688.58 |
-| 09 May 2024 | ₹679.84 |
-| 29 May 2024 | ₹691.82 |
-| 17 Jun 2024 | ₹725.08 |
-| 04 Jul 2024 | ₹751.05 |
-| 23 Jul 2024 | ₹752.91 |
-| 11 Aug 2024 | ₹749.21 |
-| 28 Aug 2024 | ₹772.84 |
-| 16 Sep 2024 | ₹781.64 |
-| 03 Oct 2024 | ₹768.47 |
-| 22 Oct 2024 | ₹753.45 |
-| 10 Nov 2024 | ₹748.76 |
-| 01 Dec 2024 | ₹755.94 |
-| 18 Dec 2024 | ₹746.17 |
-| 06 Jan 2025 | ₹736.41 |
-| 23 Jan 2025 | ₹717.61 |
-| 10 Feb 2025 | ₹718.85 |
-| 02 Mar 2025 | ₹689.01 |
-| 19 Mar 2025 | ₹719.69 |
-| 07 Apr 2025 | ₹699.61 |
-| 28 Apr 2025 | ₹756.80 |
-| 18 May 2025 | ₹773.90 |
-| 03 Jun 2025 | ₹765.80 |
-| 22 Jun 2025 | ₹774.66 |
-| 08 Jul 2025 | ₹791.84 |
-| 27 Jul 2025 | ₹767.39 |
-| 12 Aug 2025 | ₹764.77 |
-| 02 Sep 2025 | ₹765.31 |
-| 18 Sep 2025 | ₹784.91 |
-| 08 Oct 2025 | ₹780.50 |
-| 28 Oct 2025 | ₹808.17 |
-| 17 Nov 2025 | ₹805.35 |
-| 03 Dec 2025 | ₹810.90 |
-| 22 Dec 2025 | ₹813.26 |
+| 13 Dec 2023 | ₹658.06 |
+| 01 Jan 2024 | ₹670.85 |
+| 18 Jan 2024 | ₹669.00 |
+| 07 Feb 2024 | ₹667.08 |
+| 26 Feb 2024 | ₹682.81 |
+| 14 Mar 2024 | ₹678.53 |
+| 03 Apr 2024 | ₹693.23 |
+| 23 Apr 2024 | ₹689.64 |
+| 13 May 2024 | ₹683.93 |
+| 30 May 2024 | ₹693.11 |
+| 19 Jun 2024 | ₹727.00 |
+| 07 Jul 2024 | ₹750.70 |
+| 25 Jul 2024 | ₹763.99 |
+| 12 Aug 2024 | ₹742.70 |
+| 01 Sep 2024 | ₹776.82 |
+| 17 Sep 2024 | ₹780.40 |
+| 07 Oct 2024 | ₹767.94 |
+| 23 Oct 2024 | ₹753.29 |
+| 12 Nov 2024 | ₹731.76 |
+| 02 Dec 2024 | ₹761.56 |
+| 19 Dec 2024 | ₹735.02 |
+| 07 Jan 2025 | ₹735.92 |
+| 26 Jan 2025 | ₹709.84 |
+| 11 Feb 2025 | ₹718.18 |
+| 03 Mar 2025 | ₹688.11 |
+| 20 Mar 2025 | ₹724.94 |
+| 08 Apr 2025 | ₹696.02 |
+| 29 Apr 2025 | ₹756.36 |
+| 19 May 2025 | ₹765.67 |
+| 04 Jun 2025 | ₹769.98 |
+| 23 Jun 2025 | ₹776.15 |
+| 09 Jul 2025 | ₹788.56 |
+| 28 Jul 2025 | ₹771.61 |
+| 13 Aug 2025 | ₹765.63 |
+| 03 Sep 2025 | ₹766.86 |
+| 21 Sep 2025 | ₹780.47 |
+| 09 Oct 2025 | ₹783.62 |
+| 29 Oct 2025 | ₹802.54 |
+| 18 Nov 2025 | ₹810.22 |
+| 04 Dec 2025 | ₹815.15 |
+| 23 Dec 2025 | ₹812.15 |
 | 11 Jan 2026 | ₹797.51 |
-| 29 Jan 2026 | ₹782.33 |
+| 01 Feb 2026 | ₹776.58 |
 | 17 Feb 2026 | ₹796.47 |
-| 08 Mar 2026 | ₹737.78 |
+| 09 Mar 2026 | ₹743.86 |
 | 26 Mar 2026 | ₹699.65 |
-| 15 Apr 2026 | ₹741.42 |
+| 16 Apr 2026 | ₹746.22 |
 | 05 May 2026 | ₹741.26 |
-| 21 May 2026 | ₹717.95 |
+| 24 May 2026 | ₹728.40 |
 | 10 Jun 2026 | ₹703.40 |
-| 29 Jun 2026 | ₹730.46 |
+| 30 Jun 2026 | ₹734.68 |
 | 16 Jul 2026 | ₹746.90 |
-| 03 Aug 2026 | ₹750.76 |
+| 04 Aug 2026 | ₹752.20 |
 | 20 Aug 2026 | ₹742.39 |
-| 07 Sep 2026 | ₹723.65 |
+| 08 Sep 2026 | ₹715.86 |
 | 27 Sep 2026 | ₹696.66 |
-| 14 Oct 2026 | ₹711.46 |
+| 15 Oct 2026 | ₹715.52 |
 | 03 Nov 2026 | ₹740.16 |
-| 22 Nov 2026 | ₹789.57 |
+| 24 Nov 2026 | ₹803.95 |
 | 10 Dec 2026 | ₹810.26 |
 
 NAV: 11 Dec '26
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,293 | | +7.75% |
-| 3 years | ₹3,600 | ₹3,896 | | +8.22% |
-| 5 years | ₹6,000 | ₹7,349 | | +22.48% |
-| 10 years | ₹12,000 | ₹21,664 | | +80.53% |
+| 1 year | ₹1,200 | ₹1,303 | | +8.58% |
+| 3 years | ₹3,600 | ₹3,930 | | +9.17% |
+| 5 years | ₹6,000 | ₹7,414 | | +23.57% |
+| 10 years | ₹12,000 | ₹21,858 | | +82.15% |
 
 ## Holdings (32)
 
@@ -169,9 +169,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +7.2% | +8.4% | +13.1% | +12.1% |
-| Category average (Equity Large Cap) | +10.8% | +11.2% | +13.9% | +13.2% |
-| Rank (Equity Large Cap) | 77 | 60 | 21 | -- |
+| Fund returns | +7.5% | +8.6% | +13.2% | +12.2% |
+| Category average (Equity Large Cap) | +10.4% | +10.9% | +13.7% | +13.2% |
+| Rank (Equity Large Cap) | 78 | 60 | 21 | -- |
 
 ## Understand terms
 
@@ -219,11 +219,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +11.48% | +14.57% | 2,355.46 |
-| | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +7.54% | +13.30% | 2,473.86 |
-| | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +3.52% | +11.67% | 59,236.23 |
-| | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +1.71% | +11.15% | 7,740.28 |
-| | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +2.01% | +8.35% | 41,863.23 |
+| | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +11.60% | +14.69% | 2,355.46 |
+| | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +7.62% | +13.34% | 2,473.86 |
+| | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +3.68% | +11.82% | 59,236.23 |
+| | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +2.17% | +11.52% | 7,740.28 |
+| | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +2.65% | +8.64% | 41,863.23 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-bse-sensex-index-fund-direct-growth) | | | | |
@@ -396,7 +396,7 @@ Also manages these schemes
 
 HDFC BSE Sensex Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC BSE Sensex Index Fund Direct Growth fund. The fund currently has an Asset Under Managemen
 
-HDFC BSE Sensex Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC BSE Sensex Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹810.26.
+HDFC BSE Sensex Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC BSE Sensex Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 11 Dec 2026 is ₹810.26.
 The HDFC BSE Sensex Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 0.25% if redeemed within 3 days
 
 ...Read more
@@ -415,7 +415,7 @@ Fund benchmarkBSE Sensex Total Return Index
 
 Rank (total assets)#2 in India
 
-Total AUM₹9,33,671.14 Cr
+Total AUM₹10,01,290.28 Cr
 
 Date of Incorporation09 Dec 1999
 
@@ -455,7 +455,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC BSE Sensex Index Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 12.08% since its inception.
+The HDFC BSE Sensex Index Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 12.15% since its inception.
 
 ###
 
@@ -463,13 +463,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC BSE Sensex Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.18% as of 11 Dec 2026...
+The Expense Ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.18% as of 13 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC BSE Sensex Index Fund Direct Growth is ₹9,352.43Cr as of 11 Dec 2026.
+of HDFC BSE Sensex Index Fund Direct Growth is ₹9,352.43Cr as of 13 Dec 2026.
 
 ###
 

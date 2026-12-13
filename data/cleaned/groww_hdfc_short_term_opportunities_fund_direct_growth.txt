@@ -1,68 +1,68 @@
-+70123456789.1012345678970123456789%
++70123456789.1012345678990123456789%
 
 3Y annualised
 
--0.06% 1D
++0.04% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 11 Dec 2023 | ₹28.91 |
-| 28 Dec 2023 | ₹29.07 |
-| 16 Jan 2024 | ₹29.19 |
-| 05 Feb 2024 | ₹29.35 |
-| 22 Feb 2024 | ₹29.45 |
-| 13 Mar 2024 | ₹29.59 |
-| 02 Apr 2024 | ₹29.71 |
-| 23 Apr 2024 | ₹29.78 |
-| 12 May 2024 | ₹29.91 |
-| 02 Jun 2024 | ₹30.10 |
-| 19 Jun 2024 | ₹30.20 |
-| 07 Jul 2024 | ₹30.32 |
-| 25 Jul 2024 | ₹30.49 |
-| 12 Aug 2024 | ₹30.62 |
-| 29 Aug 2024 | ₹30.75 |
-| 18 Sep 2024 | ₹30.93 |
-| 07 Oct 2024 | ₹31.04 |
-| 23 Oct 2024 | ₹31.16 |
-| 11 Nov 2024 | ₹31.27 |
-| 02 Dec 2024 | ₹31.43 |
-| 18 Dec 2024 | ₹31.48 |
-| 06 Jan 2025 | ₹31.60 |
-| 23 Jan 2025 | ₹31.70 |
-| 10 Feb 2025 | ₹31.85 |
-| 02 Mar 2025 | ₹31.91 |
-| 20 Mar 2025 | ₹32.11 |
-| 08 Apr 2025 | ₹32.48 |
-| 29 Apr 2025 | ₹32.72 |
-| 20 May 2025 | ₹33.03 |
-| 05 Jun 2025 | ₹33.19 |
-| 23 Jun 2025 | ₹33.15 |
-| 09 Jul 2025 | ₹33.26 |
-| 28 Jul 2025 | ₹33.36 |
-| 13 Aug 2025 | ₹33.37 |
-| 02 Sep 2025 | ₹33.41 |
+| 13 Dec 2023 | ₹28.96 |
+| 01 Jan 2024 | ₹29.08 |
+| 18 Jan 2024 | ₹29.19 |
+| 07 Feb 2024 | ₹29.36 |
+| 26 Feb 2024 | ₹29.47 |
+| 14 Mar 2024 | ₹29.60 |
+| 04 Apr 2024 | ₹29.72 |
+| 25 Apr 2024 | ₹29.79 |
+| 14 May 2024 | ₹29.94 |
+| 03 Jun 2024 | ₹30.04 |
+| 23 Jun 2024 | ₹30.23 |
+| 09 Jul 2024 | ₹30.33 |
+| 28 Jul 2024 | ₹30.52 |
+| 15 Aug 2024 | ₹30.64 |
+| 02 Sep 2024 | ₹30.77 |
+| 19 Sep 2024 | ₹30.94 |
+| 08 Oct 2024 | ₹31.08 |
+| 27 Oct 2024 | ₹31.16 |
+| 13 Nov 2024 | ₹31.26 |
+| 03 Dec 2024 | ₹31.45 |
+| 19 Dec 2024 | ₹31.48 |
+| 08 Jan 2025 | ₹31.60 |
+| 26 Jan 2025 | ₹31.74 |
+| 11 Feb 2025 | ₹31.85 |
+| 04 Mar 2025 | ₹31.92 |
+| 23 Mar 2025 | ₹32.13 |
+| 10 Apr 2025 | ₹32.51 |
+| 01 May 2025 | ₹32.73 |
+| 21 May 2025 | ₹33.03 |
+| 08 Jun 2025 | ₹33.18 |
+| 24 Jun 2025 | ₹33.14 |
+| 10 Jul 2025 | ₹33.27 |
+| 29 Jul 2025 | ₹33.36 |
+| 17 Aug 2025 | ₹33.37 |
+| 03 Sep 2025 | ₹33.42 |
 | 22 Sep 2025 | ₹33.55 |
-| 09 Oct 2025 | ₹33.73 |
-| 29 Oct 2025 | ₹33.86 |
+| 12 Oct 2025 | ₹33.75 |
+| 30 Oct 2025 | ₹33.87 |
 | 18 Nov 2025 | ₹34.00 |
-| 04 Dec 2025 | ₹34.10 |
-| 22 Dec 2025 | ₹34.05 |
+| 07 Dec 2025 | ₹34.10 |
+| 23 Dec 2025 | ₹34.10 |
 | 11 Jan 2026 | ₹34.15 |
 | 29 Jan 2026 | ₹34.15 |
-| 16 Feb 2026 | ₹34.36 |
-| 08 Mar 2026 | ₹34.41 |
+| 17 Feb 2026 | ₹34.36 |
+| 09 Mar 2026 | ₹34.43 |
 | 29 Mar 2026 | ₹34.35 |
 | 19 Apr 2026 | ₹34.58 |
-| 06 May 2026 | ₹34.62 |
+| 07 May 2026 | ₹34.62 |
 | 25 May 2026 | ₹34.53 |
 | 11 Jun 2026 | ₹34.93 |
-| 30 Jun 2026 | ₹35.22 |
+| 01 Jul 2026 | ₹35.25 |
 | 19 Jul 2026 | ₹35.23 |
 | 04 Aug 2026 | ₹35.37 |
 | 20 Aug 2026 | ₹35.32 |
-| 08 Sep 2026 | ₹35.47 |
+| 09 Sep 2026 | ₹35.46 |
 | 28 Sep 2026 | ₹35.37 |
 | 15 Oct 2026 | ₹35.34 |
 | 03 Nov 2026 | ₹35.44 |
@@ -100,8 +100,8 @@ Monthly investment
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
 | 1 year | ₹1,200 | ₹1,224 | | +2.00% |
-| 3 years | ₹3,600 | ₹3,932 | | +9.22% |
-| 5 years | ₹6,000 | ₹7,076 | | +17.93% |
+| 3 years | ₹3,600 | ₹3,933 | | +9.25% |
+| 5 years | ₹6,000 | ₹7,078 | | +17.97% |
 | 10 years | ₹12,000 | ₹17,079 | | +42.33% |
 
 ## Holdings (142)
@@ -280,7 +280,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +7.2% | +6.5% | +7.2% | +7.8% |
-| Category average (Debt Short Term) | +7.1% | +6.5% | +6.5% | +7.4% |
+| Category average (Debt Short Term) | +7.1% | +6.5% | +6.6% | +7.4% |
 | Rank (Debt Short Term) | 13 | 11 | 4 | -- |
 
 ## Understand terms
@@ -333,11 +333,11 @@ Returns are taxed as per your Income Tax slab.
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Axis Short Term Fund Direct Growth](/mutual-funds/axis-short-term-fund-direct-growth) | +5.14% | +7.53% | 7,474.44 |
-| | [Bandhan Short Term Fund Direct Growth](/mutual-funds/bandhan-short-term-fund-direct-growth) | +5.77% | +7.51% | 8,290.39 |
-| | [ICICI Prudential Short Term Fund Direct Plan Growth](/mutual-funds/icici-prudential-short-term-plan-direct-growth) | +5.14% | +7.46% | 18,974.57 |
-| | [Nippon India Short Term Fund Direct Growth](/mutual-funds/nippon-india-short-term-fund-direct-growth) | +4.67% | +7.38% | 6,430.00 |
-| | [Sundaram Short Term Fund Direct Growth](/mutual-funds/sundaram-short-term-fund-direct-growth) | +4.84% | +7.19% | 190.28 |
+| | [Axis Short Term Fund Direct Growth](/mutual-funds/axis-short-term-fund-direct-growth) | +5.20% | +7.56% | 7,474.44 |
+| | [Bandhan Short Term Fund Direct Growth](/mutual-funds/bandhan-short-term-fund-direct-growth) | +5.77% | +7.52% | 8,290.39 |
+| | [ICICI Prudential Short Term Fund Direct Plan Growth](/mutual-funds/icici-prudential-short-term-plan-direct-growth) | +5.24% | +7.49% | 18,974.57 |
+| | [Nippon India Short Term Fund Direct Growth](/mutual-funds/nippon-india-short-term-fund-direct-growth) | +4.77% | +7.40% | 6,430.00 |
+| | [Sundaram Short Term Fund Direct Growth](/mutual-funds/sundaram-short-term-fund-direct-growth) | +4.92% | +7.22% | 190.28 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-short-term-fund-direct-plan-growth) | | | | |
@@ -496,7 +496,7 @@ Also manages these schemes
 
 HDFC Short Term Fund Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Anil Bamboli is the Current Fund Manager of HDFC Short Term Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AU
 
-HDFC Short Term Fund Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Anil Bamboli is the Current Fund Manager of HDFC Short Term Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹35.60.
+HDFC Short Term Fund Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Anil Bamboli is the Current Fund Manager of HDFC Short Term Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 11 Dec 2026 is ₹35.60.
 The HDFC Short Term Fund Direct Plan Growth is rated Moderate risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100.
 
 ...Read more
@@ -515,7 +515,7 @@ Fund benchmarkCRISIL Short Duration Debt A-II Index
 
 Rank (total assets)#2 in India
 
-Total AUM₹9,33,671.14 Cr
+Total AUM₹10,01,290.28 Cr
 
 Date of Incorporation09 Dec 1999
 
@@ -569,13 +569,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Short Term Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Short Term Fund Direct Plan Growth is 0.33% as of 11 Dec 2026...
+The Expense Ratio of HDFC Short Term Fund Direct Plan Growth is 0.33% as of 13 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Short Term Fund Direct Plan Growth is ₹13,955.26Cr as of 11 Dec 2026.
+of HDFC Short Term Fund Direct Plan Growth is ₹13,955.26Cr as of 13 Dec 2026.
 
 ###
 

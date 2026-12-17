@@ -1,77 +1,77 @@
-+90123456789.2012345678920123456789%
++90123456789.0012345678910123456789%
 
 3Y annualised
 
--0.23% 1D
+-0.56% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
 | 17 Dec 2023 | ₹15.13 |
-| 03 Jan 2024 | ₹15.57 |
+| 04 Jan 2024 | ₹15.68 |
 | 23 Jan 2024 | ₹15.77 |
-| 11 Feb 2024 | ₹15.91 |
+| 12 Feb 2024 | ₹15.96 |
 | 28 Feb 2024 | ₹16.32 |
-| 18 Mar 2024 | ₹14.96 |
+| 19 Mar 2024 | ₹14.98 |
 | 07 Apr 2024 | ₹16.65 |
-| 25 Apr 2024 | ₹17.22 |
+| 28 Apr 2024 | ₹17.23 |
 | 15 May 2024 | ₹16.92 |
-| 03 Jun 2024 | ₹16.07 |
+| 04 Jun 2024 | ₹16.60 |
 | 23 Jun 2024 | ₹18.55 |
-| 09 Jul 2024 | ₹19.14 |
+| 10 Jul 2024 | ₹19.26 |
 | 29 Jul 2024 | ₹19.58 |
-| 15 Aug 2024 | ₹18.93 |
+| 18 Aug 2024 | ₹19.22 |
 | 03 Sep 2024 | ₹19.97 |
-| 19 Sep 2024 | ₹20.11 |
+| 22 Sep 2024 | ₹20.28 |
 | 09 Oct 2024 | ₹19.73 |
-| 27 Oct 2024 | ₹18.67 |
+| 28 Oct 2024 | ₹18.81 |
 | 17 Nov 2024 | ₹18.17 |
-| 04 Dec 2024 | ₹19.85 |
+| 05 Dec 2024 | ₹19.95 |
 | 23 Dec 2024 | ₹19.23 |
-| 09 Jan 2025 | ₹18.31 |
+| 12 Jan 2025 | ₹17.58 |
 | 28 Jan 2025 | ₹16.98 |
-| 13 Feb 2025 | ₹15.78 |
+| 16 Feb 2025 | ₹15.74 |
 | 05 Mar 2025 | ₹15.78 |
-| 24 Mar 2025 | ₹16.52 |
+| 25 Mar 2025 | ₹16.29 |
 | 14 Apr 2025 | ₹16.58 |
-| 04 May 2025 | ₹16.89 |
+| 05 May 2025 | ₹16.51 |
 | 21 May 2025 | ₹17.88 |
-| 08 Jun 2025 | ₹19.05 |
+| 09 Jun 2025 | ₹19.08 |
 | 25 Jun 2025 | ₹19.03 |
-| 13 Jul 2025 | ₹19.37 |
+| 14 Jul 2025 | ₹19.53 |
 | 30 Jul 2025 | ₹18.66 |
-| 18 Aug 2025 | ₹18.53 |
+| 19 Aug 2025 | ₹18.60 |
 | 07 Sep 2025 | ₹18.46 |
-| 23 Sep 2025 | ₹18.71 |
+| 24 Sep 2025 | ₹18.58 |
 | 13 Oct 2025 | ₹18.42 |
-| 02 Nov 2025 | ₹18.99 |
+| 03 Nov 2025 | ₹18.86 |
 | 20 Nov 2025 | ₹18.22 |
-| 08 Dec 2025 | ₹17.74 |
+| 09 Dec 2025 | ₹17.61 |
 | 28 Dec 2025 | ₹18.00 |
-| 13 Jan 2026 | ₹17.73 |
+| 15 Jan 2026 | ₹17.65 |
 | 03 Feb 2026 | ₹17.52 |
-| 19 Feb 2026 | ₹17.39 |
+| 22 Feb 2026 | ₹17.46 |
 | 11 Mar 2026 | ₹16.63 |
-| 30 Mar 2026 | ₹15.56 |
+| 31 Mar 2026 | ₹16.06 |
 | 20 Apr 2026 | ₹17.97 |
-| 07 May 2026 | ₹18.98 |
+| 10 May 2026 | ₹18.78 |
 | 26 May 2026 | ₹18.62 |
-| 14 Jun 2026 | ₹18.83 |
+| 15 Jun 2026 | ₹18.91 |
 | 02 Jul 2026 | ₹19.59 |
-| 20 Jul 2026 | ₹19.72 |
+| 21 Jul 2026 | ₹19.46 |
 | 06 Aug 2026 | ₹20.01 |
-| 24 Aug 2026 | ₹20.01 |
+| 25 Aug 2026 | ₹20.13 |
 | 10 Sep 2026 | ₹20.00 |
-| 29 Sep 2026 | ₹19.39 |
+| 30 Sep 2026 | ₹19.15 |
 | 20 Oct 2026 | ₹18.55 |
-| 05 Nov 2026 | ₹18.93 |
+| 08 Nov 2026 | ₹19.14 |
 | 26 Nov 2026 | ₹19.42 |
-| 14 Dec 2026 | ₹19.64 |
+| 15 Dec 2026 | ₹19.53 |
 
-NAV: 15 Dec '26
+NAV: 16 Dec '26
 
-₹19.64
+₹19.53
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 3 months | ₹300 | ₹306 | | +2.00% |
-| 6 months | ₹600 | ₹606 | | +1.00% |
-| 1 year | ₹1,200 | ₹1,277 | | +6.42% |
-| 3 years | ₹3,600 | ₹3,922 | | +8.94% |
+| 3 months | ₹300 | ₹305 | | +1.67% |
+| 6 months | ₹600 | ₹603 | | +0.50% |
+| 1 year | ₹1,200 | ₹1,270 | | +5.83% |
+| 3 years | ₹3,600 | ₹3,900 | | +8.33% |
 
 ## Holdings (253)
 
@@ -390,9 +390,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 6M | 1Y | 3Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +4.3% | +9.6% | +9.2% | +20.3% |
+| Fund returns | +3.3% | +9.8% | +9.0% | +20.1% |
 | Category average (Equity Small Cap) | +11.4% | +15.2% | +12.7% | +20.0% |
-| Rank (Equity Small Cap) | -- | 38 | 26 | -- |
+| Rank (Equity Small Cap) | -- | 40 | 28 | -- |
 
 ## Understand terms
 
@@ -436,11 +436,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +26.45% | +20.78% | 19,297.84 |
-| | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +25.29% | +18.79% | 3,936.31 |
-| | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +12.09% | +18.22% | 38,707.51 |
-| | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +12.04% | +11.80% | 35,265.52 |
-| | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +10.62% | +10.98% | 82,507.19 |
+| | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +27.60% | +20.71% | 19,297.84 |
+| | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +25.14% | +18.57% | 3,936.31 |
+| | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +11.90% | +17.99% | 38,707.51 |
+| | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +12.14% | +11.51% | 35,265.52 |
+| | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +10.71% | +10.79% | 82,507.19 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-nifty-smallcap-250-index-fund-direct-growth) | | | | |
@@ -613,7 +613,7 @@ Also manages these schemes
 
 HDFC Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset
 
-HDFC Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 15 Dec 2026 is ₹19.64.
+HDFC Nifty Smallcap 250 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Nifty Smallcap 250 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 16 Dec 2026 is ₹19.53.
 The HDFC Nifty Smallcap 250 Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100.
 
 ...Read more
@@ -672,7 +672,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Nifty Smallcap 250 Index Fund Direct Growth has been there from 21 Apr 2023 and the average annual returns provided by this fund is 20.29% since its inception.
+The HDFC Nifty Smallcap 250 Index Fund Direct Growth has been there from 21 Apr 2023 and the average annual returns provided by this fund is 20.09% since its inception.
 
 ###
 
@@ -680,13 +680,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Nifty Smallcap 250 Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Nifty Smallcap 250 Index Fund Direct Growth is 0.24% as of 16 Dec 2026...
+The Expense Ratio of HDFC Nifty Smallcap 250 Index Fund Direct Growth is 0.24% as of 17 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Nifty Smallcap 250 Index Fund Direct Growth is ₹781.07Cr as of 16 Dec 2026.
+of HDFC Nifty Smallcap 250 Index Fund Direct Growth is ₹781.07Cr as of 17 Dec 2026.
 
 ###
 
@@ -703,7 +703,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Nifty Smallcap 250 Index Fund Direct Growth is ₹19.64 as of 15 Dec 2026.
+The NAV of HDFC Nifty Smallcap 250 Index Fund Direct Growth is ₹19.53 as of 16 Dec 2026.
 
 ###
 

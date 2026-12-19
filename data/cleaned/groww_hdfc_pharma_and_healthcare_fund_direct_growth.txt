@@ -1,77 +1,77 @@
-+3012345678920123456789.3012345678960123456789%
++3012345678920123456789.8012345678940123456789%
 
 3Y annualised
 
--0.20% 1D
++1.33% 1D
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 17 Dec 2023 | ₹10.96 |
-| 04 Jan 2024 | ₹11.67 |
-| 23 Jan 2024 | ₹11.91 |
-| 12 Feb 2024 | ₹12.49 |
-| 28 Feb 2024 | ₹12.44 |
-| 19 Mar 2024 | ₹11.89 |
-| 07 Apr 2024 | ₹12.56 |
-| 28 Apr 2024 | ₹12.68 |
-| 15 May 2024 | ₹12.80 |
-| 04 Jun 2024 | ₹12.77 |
-| 23 Jun 2024 | ₹13.11 |
-| 10 Jul 2024 | ₹13.89 |
-| 29 Jul 2024 | ₹14.58 |
-| 18 Aug 2024 | ₹15.24 |
-| 03 Sep 2024 | ₹16.05 |
-| 22 Sep 2024 | ₹16.24 |
-| 09 Oct 2024 | ₹16.44 |
-| 28 Oct 2024 | ₹16.19 |
-| 17 Nov 2024 | ₹15.95 |
-| 05 Dec 2024 | ₹16.84 |
-| 23 Dec 2024 | ₹16.79 |
-| 12 Jan 2025 | ₹16.31 |
-| 28 Jan 2025 | ₹15.92 |
-| 16 Feb 2025 | ₹15.62 |
-| 05 Mar 2025 | ₹15.46 |
-| 25 Mar 2025 | ₹16.12 |
-| 14 Apr 2025 | ₹15.99 |
-| 05 May 2025 | ₹16.26 |
-| 21 May 2025 | ₹16.52 |
-| 09 Jun 2025 | ₹16.85 |
-| 25 Jun 2025 | ₹16.95 |
-| 14 Jul 2025 | ₹17.93 |
-| 30 Jul 2025 | ₹18.10 |
-| 19 Aug 2025 | ₹17.74 |
-| 07 Sep 2025 | ₹17.65 |
-| 24 Sep 2025 | ₹17.55 |
-| 13 Oct 2025 | ₹17.56 |
-| 03 Nov 2025 | ₹17.92 |
-| 20 Nov 2025 | ₹17.80 |
-| 09 Dec 2025 | ₹17.61 |
-| 28 Dec 2025 | ₹17.58 |
-| 15 Jan 2026 | ₹17.52 |
-| 03 Feb 2026 | ₹17.24 |
-| 22 Feb 2026 | ₹18.03 |
-| 11 Mar 2026 | ₹18.05 |
-| 31 Mar 2026 | ₹17.45 |
-| 20 Apr 2026 | ₹18.38 |
-| 10 May 2026 | ₹19.84 |
-| 26 May 2026 | ₹20.01 |
-| 15 Jun 2026 | ₹20.15 |
-| 02 Jul 2026 | ₹21.41 |
-| 21 Jul 2026 | ₹21.45 |
-| 06 Aug 2026 | ₹22.19 |
-| 25 Aug 2026 | ₹22.39 |
-| 10 Sep 2026 | ₹22.71 |
-| 30 Sep 2026 | ₹21.98 |
-| 20 Oct 2026 | ₹20.82 |
-| 08 Nov 2026 | ₹23.47 |
-| 26 Nov 2026 | ₹23.96 |
-| 15 Dec 2026 | ₹25.32 |
+| 18 Dec 2023 | ₹11.02 |
+| 07 Jan 2024 | ₹11.55 |
+| 24 Jan 2024 | ₹11.81 |
+| 13 Feb 2024 | ₹12.38 |
+| 29 Feb 2024 | ₹12.34 |
+| 20 Mar 2024 | ₹12.02 |
+| 08 Apr 2024 | ₹12.57 |
+| 29 Apr 2024 | ₹12.63 |
+| 16 May 2024 | ₹12.78 |
+| 05 Jun 2024 | ₹12.84 |
+| 24 Jun 2024 | ₹13.13 |
+| 11 Jul 2024 | ₹13.87 |
+| 30 Jul 2024 | ₹14.81 |
+| 19 Aug 2024 | ₹15.34 |
+| 04 Sep 2024 | ₹16.15 |
+| 23 Sep 2024 | ₹16.26 |
+| 10 Oct 2024 | ₹16.60 |
+| 29 Oct 2024 | ₹16.17 |
+| 18 Nov 2024 | ₹16.12 |
+| 08 Dec 2024 | ₹16.77 |
+| 26 Dec 2024 | ₹17.04 |
+| 13 Jan 2025 | ₹16.51 |
+| 30 Jan 2025 | ₹16.14 |
+| 17 Feb 2025 | ₹15.52 |
+| 09 Mar 2025 | ₹15.32 |
+| 26 Mar 2025 | ₹16.21 |
+| 16 Apr 2025 | ₹16.07 |
+| 06 May 2025 | ₹16.26 |
+| 25 May 2025 | ₹16.58 |
+| 10 Jun 2025 | ₹17.01 |
+| 29 Jun 2025 | ₹17.19 |
+| 15 Jul 2025 | ₹17.97 |
+| 03 Aug 2025 | ₹17.74 |
+| 20 Aug 2025 | ₹17.78 |
+| 09 Sep 2025 | ₹17.78 |
+| 25 Sep 2025 | ₹17.15 |
+| 15 Oct 2025 | ₹17.70 |
+| 05 Nov 2025 | ₹17.79 |
+| 24 Nov 2025 | ₹17.82 |
+| 10 Dec 2025 | ₹17.74 |
+| 30 Dec 2025 | ₹17.70 |
+| 19 Jan 2026 | ₹17.00 |
+| 05 Feb 2026 | ₹17.31 |
+| 24 Feb 2026 | ₹18.24 |
+| 15 Mar 2026 | ₹17.48 |
+| 05 Apr 2026 | ₹17.37 |
+| 22 Apr 2026 | ₹18.59 |
+| 12 May 2026 | ₹19.58 |
+| 31 May 2026 | ₹19.78 |
+| 17 Jun 2026 | ₹20.41 |
+| 06 Jul 2026 | ₹21.22 |
+| 23 Jul 2026 | ₹21.25 |
+| 10 Aug 2026 | ₹22.37 |
+| 27 Aug 2026 | ₹22.51 |
+| 15 Sep 2026 | ₹22.21 |
+| 05 Oct 2026 | ₹21.99 |
+| 22 Oct 2026 | ₹20.66 |
+| 11 Nov 2026 | ₹23.56 |
+| 30 Nov 2026 | ₹24.30 |
+| 17 Dec 2026 | ₹25.95 |
 
-NAV: 16 Dec '26
+NAV: 18 Dec '26
 
-₹25.32
+₹25.95
 
 Min. for SIP
 
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 3 months | ₹300 | ₹323 | | +7.67% |
-| 6 months | ₹600 | ₹669 | | +11.50% |
-| 1 year | ₹1,200 | ₹1,493 | | +24.42% |
-| 3 years | ₹3,600 | ₹5,484 | | +52.33% |
+| 3 months | ₹300 | ₹325 | | +8.33% |
+| 6 months | ₹600 | ₹675 | | +12.50% |
+| 1 year | ₹1,200 | ₹1,508 | | +25.67% |
+| 3 years | ₹3,600 | ₹5,544 | | +54.00% |
 
 ## Holdings (40)
 
@@ -177,7 +177,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 6M | 1Y | 3Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +25.6% | +43.4% | +32.4% | +33.6% |
+| Fund returns | +27.1% | +46.1% | +32.8% | +34.1% |
 | Category average (Equity Sectoral) | +19.4% | +29.0% | +23.6% | +18.0% |
 | Rank (Equity Sectoral) | -- | 2 | 1 | -- |
 
@@ -415,7 +415,7 @@ Also manages these schemes
 
 HDFC Pharma And Healthcare Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Nikhil Mathur is the Current Fund Manager of HDFC Pharma And Healthcare Fund Direct Growth fund. The fund currently has an Asset Unde
 
-HDFC Pharma And Healthcare Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Nikhil Mathur is the Current Fund Manager of HDFC Pharma And Healthcare Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 16 Dec 2026 is ₹25.32.
+HDFC Pharma And Healthcare Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Nikhil Mathur is the Current Fund Manager of HDFC Pharma And Healthcare Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 18 Dec 2026 is ₹25.95.
 The HDFC Pharma And Healthcare Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 30 days.
 
 ...Read more
@@ -480,7 +480,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Pharma And Healthcare Fund Direct Growth has been there from 04 Oct 2023 and the average annual returns provided by this fund is 33.64% since its inception.
+The HDFC Pharma And Healthcare Fund Direct Growth has been there from 04 Oct 2023 and the average annual returns provided by this fund is 34.10% since its inception.
 
 ###
 
@@ -488,13 +488,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Pharma And Healthcare Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Pharma And Healthcare Fund Direct Growth is 0.73% as of 17 Dec 2026...
+The Expense Ratio of HDFC Pharma And Healthcare Fund Direct Growth is 0.73% as of 19 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Pharma And Healthcare Fund Direct Growth is ₹4,311.15Cr as of 17 Dec 2026.
+of HDFC Pharma And Healthcare Fund Direct Growth is ₹4,311.15Cr as of 19 Dec 2026.
 
 ###
 
@@ -511,7 +511,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Pharma And Healthcare Fund Direct Growth is ₹25.32 as of 16 Dec 2026.
+The NAV of HDFC Pharma And Healthcare Fund Direct Growth is ₹25.95 as of 18 Dec 2026.
 
 ###
 

@@ -1,4 +1,4 @@
-+60123456789.8012345678970123456789%
++60123456789.8012345678980123456789%
 
 3Y annualised
 
@@ -8,70 +8,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 16 Dec 2023 | ₹46.43 |
-| 04 Jan 2024 | ₹46.62 |
-| 22 Jan 2024 | ₹46.78 |
-| 10 Feb 2024 | ₹46.96 |
-| 28 Feb 2024 | ₹47.13 |
-| 18 Mar 2024 | ₹47.31 |
-| 05 Apr 2024 | ₹47.52 |
-| 24 Apr 2024 | ₹47.69 |
-| 12 May 2024 | ₹47.85 |
-| 31 May 2024 | ₹48.03 |
-| 19 Jun 2024 | ₹48.20 |
-| 07 Jul 2024 | ₹48.37 |
-| 26 Jul 2024 | ₹48.55 |
-| 13 Aug 2024 | ₹48.71 |
-| 01 Sep 2024 | ₹48.89 |
-| 19 Sep 2024 | ₹49.06 |
-| 08 Oct 2024 | ₹49.25 |
-| 27 Oct 2024 | ₹49.42 |
-| 14 Nov 2024 | ₹49.59 |
-| 03 Dec 2024 | ₹49.76 |
-| 21 Dec 2024 | ₹49.93 |
-| 09 Jan 2025 | ₹50.11 |
-| 27 Jan 2025 | ₹50.28 |
-| 15 Feb 2025 | ₹50.48 |
-| 05 Mar 2025 | ₹50.64 |
-| 24 Mar 2025 | ₹50.83 |
-| 12 Apr 2025 | ₹51.10 |
-| 30 Apr 2025 | ₹51.25 |
-| 19 May 2025 | ₹51.42 |
-| 06 Jun 2025 | ₹51.60 |
-| 25 Jun 2025 | ₹51.75 |
-| 13 Jul 2025 | ₹51.92 |
-| 01 Aug 2025 | ₹52.06 |
-| 19 Aug 2025 | ₹52.20 |
-| 07 Sep 2025 | ₹52.35 |
-| 26 Sep 2025 | ₹52.50 |
-| 14 Oct 2025 | ₹52.66 |
-| 02 Nov 2025 | ₹52.82 |
-| 20 Nov 2025 | ₹52.97 |
-| 09 Dec 2025 | ₹53.13 |
-| 27 Dec 2025 | ₹53.28 |
-| 15 Jan 2026 | ₹53.43 |
-| 02 Feb 2026 | ₹53.59 |
-| 21 Feb 2026 | ₹53.78 |
-| 12 Mar 2026 | ₹53.92 |
-| 30 Mar 2026 | ₹54.10 |
-| 18 Apr 2026 | ₹54.40 |
-| 06 May 2026 | ₹54.52 |
-| 25 May 2026 | ₹54.68 |
-| 12 Jun 2026 | ₹54.88 |
-| 01 Jul 2026 | ₹55.12 |
-| 20 Jul 2026 | ₹55.27 |
-| 07 Aug 2026 | ₹55.45 |
-| 26 Aug 2026 | ₹55.62 |
-| 13 Sep 2026 | ₹55.81 |
-| 02 Oct 2026 | ₹55.97 |
-| 20 Oct 2026 | ₹56.11 |
-| 08 Nov 2026 | ₹56.31 |
-| 26 Nov 2026 | ₹56.47 |
-| 15 Dec 2026 | ₹56.68 |
+| 18 Dec 2023 | ₹46.45 |
+| 06 Jan 2024 | ₹46.64 |
+| 24 Jan 2024 | ₹46.80 |
+| 12 Feb 2024 | ₹46.97 |
+| 01 Mar 2024 | ₹47.15 |
+| 20 Mar 2024 | ₹47.33 |
+| 07 Apr 2024 | ₹47.54 |
+| 26 Apr 2024 | ₹47.71 |
+| 14 May 2024 | ₹47.87 |
+| 02 Jun 2024 | ₹48.05 |
+| 21 Jun 2024 | ₹48.22 |
+| 09 Jul 2024 | ₹48.39 |
+| 28 Jul 2024 | ₹48.57 |
+| 15 Aug 2024 | ₹48.73 |
+| 03 Sep 2024 | ₹48.91 |
+| 21 Sep 2024 | ₹49.07 |
+| 10 Oct 2024 | ₹49.27 |
+| 29 Oct 2024 | ₹49.44 |
+| 16 Nov 2024 | ₹49.61 |
+| 05 Dec 2024 | ₹49.78 |
+| 23 Dec 2024 | ₹49.93 |
+| 11 Jan 2025 | ₹50.13 |
+| 29 Jan 2025 | ₹50.30 |
+| 17 Feb 2025 | ₹50.49 |
+| 07 Mar 2025 | ₹50.66 |
+| 26 Mar 2025 | ₹50.84 |
+| 14 Apr 2025 | ₹51.12 |
+| 02 May 2025 | ₹51.27 |
+| 21 May 2025 | ₹51.44 |
+| 08 Jun 2025 | ₹51.62 |
+| 27 Jun 2025 | ₹51.77 |
+| 15 Jul 2025 | ₹51.93 |
+| 03 Aug 2025 | ₹52.08 |
+| 21 Aug 2025 | ₹52.22 |
+| 09 Sep 2025 | ₹52.37 |
+| 28 Sep 2025 | ₹52.51 |
+| 16 Oct 2025 | ₹52.68 |
+| 04 Nov 2025 | ₹52.83 |
+| 22 Nov 2025 | ₹52.99 |
+| 11 Dec 2025 | ₹53.14 |
+| 29 Dec 2025 | ₹53.29 |
+| 17 Jan 2026 | ₹53.45 |
+| 04 Feb 2026 | ₹53.62 |
+| 23 Feb 2026 | ₹53.79 |
+| 14 Mar 2026 | ₹53.94 |
+| 01 Apr 2026 | ₹54.20 |
+| 20 Apr 2026 | ₹54.41 |
+| 08 May 2026 | ₹54.54 |
+| 27 May 2026 | ₹54.70 |
+| 14 Jun 2026 | ₹54.91 |
+| 03 Jul 2026 | ₹55.14 |
+| 22 Jul 2026 | ₹55.28 |
+| 09 Aug 2026 | ₹55.47 |
+| 28 Aug 2026 | ₹55.64 |
+| 15 Sep 2026 | ₹55.82 |
+| 04 Oct 2026 | ₹55.99 |
+| 22 Oct 2026 | ₹56.11 |
+| 10 Nov 2026 | ₹56.33 |
+| 28 Nov 2026 | ₹56.50 |
+| 17 Dec 2026 | ₹56.71 |
 
-NAV: 16 Dec '26
+NAV: 19 Dec '26
 
-₹5,667.99
+₹5,671.69
 
 Min. for SIP
 
@@ -334,11 +334,11 @@ Returns are taxed as per your Income Tax slab.
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Aditya Birla Sun Life Liquid Fund Direct Growth](/mutual-funds/birla-sun-life-cash-plus-direct-growth) | +6.70% | +6.96% | 74,102.50 |
-| | [Edelweiss Liquid Direct Growth](/mutual-funds/edelweiss-liquid-fund-direct-growth) | +6.67% | +6.96% | 17,405.19 |
-| | [Axis Liquid Direct Fund Growth](/mutual-funds/axis-liquid-direct-fund-growth) | +6.71% | +6.95% | 54,037.34 |
-| | [PGIM India Liquid Fund Direct Plan Growth](/mutual-funds/pgim-india-liquid-fund-direct-plan-growth) | +6.68% | +6.93% | 1,653.92 |
-| | [Nippon India Liquid Fund Direct Growth](/mutual-funds/nippon-india-liquid-fund-direct-growth) | +6.68% | +6.93% | 44,504.55 |
+| | [Aditya Birla Sun Life Liquid Fund Direct Growth](/mutual-funds/birla-sun-life-cash-plus-direct-growth) | +6.71% | +6.96% | 74,102.50 |
+| | [Axis Liquid Direct Fund Growth](/mutual-funds/axis-liquid-direct-fund-growth) | +6.72% | +6.96% | 54,037.34 |
+| | [Edelweiss Liquid Direct Growth](/mutual-funds/edelweiss-liquid-fund-direct-growth) | +6.68% | +6.96% | 17,405.19 |
+| | [PGIM India Liquid Fund Direct Plan Growth](/mutual-funds/pgim-india-liquid-fund-direct-plan-growth) | +6.69% | +6.94% | 1,653.92 |
+| | [Nippon India Liquid Fund Direct Growth](/mutual-funds/nippon-india-liquid-fund-direct-growth) | +6.69% | +6.94% | 44,504.55 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-liquid-fund-direct-growth) | | | | |
@@ -487,7 +487,7 @@ Also manages these schemes
 
 HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290
 
-HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 16 Dec 2026 is ₹5,667.99.
+HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 19 Dec 2026 is ₹5,671.69.
 The HDFC Liquid Direct Plan Growth is rated Moderate risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
 
 ...Read more
@@ -554,13 +554,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Liquid Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Liquid Direct Plan Growth is 0.17% as of 17 Dec 2026...
+The Expense Ratio of HDFC Liquid Direct Plan Growth is 0.17% as of 19 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Liquid Direct Plan Growth is ₹75,878.05Cr as of 17 Dec 2026.
+of HDFC Liquid Direct Plan Growth is ₹75,878.05Cr as of 19 Dec 2026.
 
 ###
 
@@ -577,7 +577,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Liquid Direct Plan Growth is ₹5,667.99 as of 16 Dec 2026.
+The NAV of HDFC Liquid Direct Plan Growth is ₹5,671.69 as of 19 Dec 2026.
 
 ###
 

@@ -1,4 +1,4 @@
-+70123456789.1012345678900123456789%
++70123456789.0012345678970123456789%
 
 3Y annualised
 
@@ -8,61 +8,61 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 18 Dec 2023 | ₹29.01 |
-| 04 Jan 2024 | ₹29.08 |
-| 24 Jan 2024 | ₹29.22 |
-| 12 Feb 2024 | ₹29.38 |
-| 29 Feb 2024 | ₹29.50 |
-| 20 Mar 2024 | ₹29.63 |
-| 11 Apr 2024 | ₹29.72 |
-| 01 May 2024 | ₹29.83 |
-| 20 May 2024 | ₹30.00 |
-| 09 Jun 2024 | ₹30.11 |
-| 26 Jun 2024 | ₹30.23 |
-| 14 Jul 2024 | ₹30.37 |
-| 01 Aug 2024 | ₹30.55 |
-| 20 Aug 2024 | ₹30.68 |
-| 05 Sep 2024 | ₹30.79 |
-| 25 Sep 2024 | ₹31.00 |
-| 14 Oct 2024 | ₹31.14 |
-| 30 Oct 2024 | ₹31.19 |
-| 20 Nov 2024 | ₹31.31 |
-| 09 Dec 2024 | ₹31.47 |
-| 26 Dec 2024 | ₹31.52 |
-| 13 Jan 2025 | ₹31.58 |
-| 30 Jan 2025 | ₹31.76 |
-| 17 Feb 2025 | ₹31.88 |
-| 09 Mar 2025 | ₹31.96 |
-| 27 Mar 2025 | ₹32.27 |
-| 20 Apr 2025 | ₹32.66 |
-| 07 May 2025 | ₹32.71 |
-| 27 May 2025 | ₹33.08 |
-| 12 Jun 2025 | ₹33.07 |
-| 30 Jun 2025 | ₹33.19 |
-| 16 Jul 2025 | ₹33.31 |
-| 04 Aug 2025 | ₹33.42 |
-| 21 Aug 2025 | ₹33.39 |
-| 10 Sep 2025 | ₹33.48 |
+| 20 Dec 2023 | ₹29.01 |
+| 08 Jan 2024 | ₹29.12 |
+| 29 Jan 2024 | ₹29.26 |
+| 14 Feb 2024 | ₹29.39 |
+| 04 Mar 2024 | ₹29.52 |
+| 21 Mar 2024 | ₹29.62 |
+| 15 Apr 2024 | ₹29.74 |
+| 05 May 2024 | ₹29.88 |
+| 23 May 2024 | ₹30.03 |
+| 10 Jun 2024 | ₹30.13 |
+| 30 Jun 2024 | ₹30.26 |
+| 17 Jul 2024 | ₹30.40 |
+| 04 Aug 2024 | ₹30.58 |
+| 22 Aug 2024 | ₹30.70 |
+| 09 Sep 2024 | ₹30.81 |
+| 26 Sep 2024 | ₹30.99 |
+| 15 Oct 2024 | ₹31.14 |
+| 04 Nov 2024 | ₹31.22 |
+| 24 Nov 2024 | ₹31.32 |
+| 10 Dec 2024 | ₹31.47 |
+| 29 Dec 2024 | ₹31.53 |
+| 15 Jan 2025 | ₹31.64 |
+| 02 Feb 2025 | ₹31.79 |
+| 19 Feb 2025 | ₹31.89 |
+| 11 Mar 2025 | ₹31.97 |
+| 30 Mar 2025 | ₹32.29 |
+| 21 Apr 2025 | ₹32.69 |
+| 08 May 2025 | ₹32.71 |
+| 28 May 2025 | ₹33.08 |
+| 15 Jun 2025 | ₹33.09 |
+| 01 Jul 2025 | ₹33.21 |
+| 17 Jul 2025 | ₹33.32 |
+| 05 Aug 2025 | ₹33.38 |
+| 24 Aug 2025 | ₹33.39 |
+| 11 Sep 2025 | ₹33.48 |
 | 29 Sep 2025 | ₹33.60 |
-| 16 Oct 2025 | ₹33.80 |
-| 06 Nov 2025 | ₹33.93 |
+| 19 Oct 2025 | ₹33.81 |
+| 09 Nov 2025 | ₹33.95 |
 | 25 Nov 2025 | ₹34.05 |
-| 11 Dec 2025 | ₹34.04 |
-| 30 Dec 2025 | ₹34.13 |
+| 14 Dec 2025 | ₹34.03 |
+| 31 Dec 2025 | ₹34.14 |
 | 19 Jan 2026 | ₹34.08 |
 | 05 Feb 2026 | ₹34.22 |
-| 24 Feb 2026 | ₹34.39 |
-| 15 Mar 2026 | ₹34.41 |
+| 25 Feb 2026 | ₹34.40 |
+| 16 Mar 2026 | ₹34.40 |
 | 07 Apr 2026 | ₹34.44 |
 | 26 Apr 2026 | ₹34.58 |
-| 13 May 2026 | ₹34.58 |
+| 14 May 2026 | ₹34.54 |
 | 02 Jun 2026 | ₹34.61 |
 | 18 Jun 2026 | ₹35.00 |
-| 07 Jul 2026 | ₹35.19 |
+| 08 Jul 2026 | ₹35.21 |
 | 26 Jul 2026 | ₹35.30 |
 | 11 Aug 2026 | ₹35.43 |
 | 30 Aug 2026 | ₹35.33 |
-| 16 Sep 2026 | ₹35.39 |
+| 17 Sep 2026 | ₹35.41 |
 | 06 Oct 2026 | ₹35.41 |
 | 25 Oct 2026 | ₹35.27 |
 | 11 Nov 2026 | ₹35.56 |
@@ -100,9 +100,9 @@ Monthly investment
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
 | 1 year | ₹1,200 | ₹1,224 | | +2.00% |
-| 3 years | ₹3,600 | ₹3,932 | | +9.22% |
-| 5 years | ₹6,000 | ₹7,076 | | +17.93% |
-| 10 years | ₹12,000 | ₹17,079 | | +42.33% |
+| 3 years | ₹3,600 | ₹3,930 | | +9.17% |
+| 5 years | ₹6,000 | ₹7,073 | | +17.88% |
+| 10 years | ₹12,000 | ₹17,070 | | +42.25% |
 
 ## Holdings (142)
 
@@ -280,7 +280,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +7.1% | +6.5% | +7.2% | +7.8% |
-| Category average (Debt Short Term) | +7.1% | +6.5% | +6.6% | +7.4% |
+| Category average (Debt Short Term) | +7.0% | +6.5% | +6.6% | +7.4% |
 | Rank (Debt Short Term) | 13 | 11 | 4 | -- |
 
 ## Understand terms
@@ -569,13 +569,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Short Term Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Short Term Fund Direct Plan Growth is 0.33% as of 19 Dec 2026...
+The Expense Ratio of HDFC Short Term Fund Direct Plan Growth is 0.33% as of 21 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Short Term Fund Direct Plan Growth is ₹13,955.26Cr as of 19 Dec 2026.
+of HDFC Short Term Fund Direct Plan Growth is ₹13,955.26Cr as of 21 Dec 2026.
 
 ###
 

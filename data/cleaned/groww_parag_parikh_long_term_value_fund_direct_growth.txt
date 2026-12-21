@@ -1,4 +1,4 @@
-+1012345678910123456789.4012345678960123456789%
++1012345678910123456789.5012345678900123456789%
 
 3Y annualised
 
@@ -8,65 +8,65 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 18 Dec 2023 | ₹69.84 |
-| 07 Jan 2024 | ₹70.34 |
-| 24 Jan 2024 | ₹71.21 |
-| 13 Feb 2024 | ₹74.37 |
-| 29 Feb 2024 | ₹75.43 |
-| 20 Mar 2024 | ₹74.47 |
-| 08 Apr 2024 | ₹76.98 |
-| 29 Apr 2024 | ₹76.96 |
-| 16 May 2024 | ₹78.12 |
-| 05 Jun 2024 | ₹78.82 |
-| 24 Jun 2024 | ₹81.77 |
-| 11 Jul 2024 | ₹84.11 |
-| 30 Jul 2024 | ₹84.90 |
-| 19 Aug 2024 | ₹85.16 |
-| 04 Sep 2024 | ₹86.23 |
-| 23 Sep 2024 | ₹88.90 |
-| 10 Oct 2024 | ₹87.54 |
-| 29 Oct 2024 | ₹86.53 |
-| 18 Nov 2024 | ₹85.57 |
-| 08 Dec 2024 | ₹88.80 |
-| 26 Dec 2024 | ₹87.60 |
-| 13 Jan 2025 | ₹85.38 |
-| 30 Jan 2025 | ₹87.43 |
-| 17 Feb 2025 | ₹85.89 |
-| 09 Mar 2025 | ₹83.34 |
-| 26 Mar 2025 | ₹86.45 |
-| 16 Apr 2025 | ₹85.99 |
-| 06 May 2025 | ₹88.04 |
-| 25 May 2025 | ₹90.35 |
-| 10 Jun 2025 | ₹91.80 |
-| 29 Jun 2025 | ₹92.90 |
-| 15 Jul 2025 | ₹92.41 |
-| 03 Aug 2025 | ₹91.68 |
-| 20 Aug 2025 | ₹92.31 |
-| 09 Sep 2025 | ₹93.08 |
-| 25 Sep 2025 | ₹92.61 |
-| 15 Oct 2025 | ₹94.13 |
-| 05 Nov 2025 | ₹93.78 |
-| 24 Nov 2025 | ₹94.39 |
-| 10 Dec 2025 | ₹94.74 |
-| 30 Dec 2025 | ₹95.17 |
+| 20 Dec 2023 | ₹69.28 |
+| 08 Jan 2024 | ₹70.55 |
+| 29 Jan 2024 | ₹71.71 |
+| 14 Feb 2024 | ₹74.71 |
+| 04 Mar 2024 | ₹75.29 |
+| 21 Mar 2024 | ₹74.90 |
+| 11 Apr 2024 | ₹76.71 |
+| 01 May 2024 | ₹77.54 |
+| 21 May 2024 | ₹78.61 |
+| 06 Jun 2024 | ₹79.77 |
+| 26 Jun 2024 | ₹82.06 |
+| 14 Jul 2024 | ₹84.31 |
+| 01 Aug 2024 | ₹84.45 |
+| 20 Aug 2024 | ₹85.31 |
+| 08 Sep 2024 | ₹85.05 |
+| 24 Sep 2024 | ₹89.19 |
+| 14 Oct 2024 | ₹88.09 |
+| 30 Oct 2024 | ₹85.98 |
+| 21 Nov 2024 | ₹86.22 |
+| 09 Dec 2024 | ₹88.97 |
+| 29 Dec 2024 | ₹87.96 |
+| 14 Jan 2025 | ₹86.02 |
+| 02 Feb 2025 | ₹87.38 |
+| 18 Feb 2025 | ₹85.75 |
+| 10 Mar 2025 | ₹83.26 |
+| 27 Mar 2025 | ₹85.84 |
+| 20 Apr 2025 | ₹86.60 |
+| 07 May 2025 | ₹87.83 |
+| 26 May 2025 | ₹90.13 |
+| 11 Jun 2025 | ₹91.06 |
+| 30 Jun 2025 | ₹92.68 |
+| 16 Jul 2025 | ₹92.33 |
+| 04 Aug 2025 | ₹91.51 |
+| 21 Aug 2025 | ₹92.16 |
+| 10 Sep 2025 | ₹93.35 |
+| 28 Sep 2025 | ₹92.36 |
+| 16 Oct 2025 | ₹94.55 |
+| 06 Nov 2025 | ₹93.54 |
+| 25 Nov 2025 | ₹95.00 |
+| 11 Dec 2025 | ₹94.76 |
+| 31 Dec 2025 | ₹94.93 |
 | 19 Jan 2026 | ₹92.76 |
-| 05 Feb 2026 | ₹93.79 |
+| 08 Feb 2026 | ₹94.15 |
 | 24 Feb 2026 | ₹93.08 |
-| 15 Mar 2026 | ₹88.70 |
+| 16 Mar 2026 | ₹89.09 |
 | 05 Apr 2026 | ₹87.49 |
-| 22 Apr 2026 | ₹91.08 |
+| 23 Apr 2026 | ₹90.56 |
 | 12 May 2026 | ₹89.76 |
-| 31 May 2026 | ₹89.68 |
+| 01 Jun 2026 | ₹89.79 |
 | 17 Jun 2026 | ₹90.52 |
-| 06 Jul 2026 | ₹91.52 |
+| 07 Jul 2026 | ₹90.03 |
 | 23 Jul 2026 | ₹89.78 |
-| 10 Aug 2026 | ₹92.15 |
+| 11 Aug 2026 | ₹91.75 |
 | 27 Aug 2026 | ₹91.18 |
-| 15 Sep 2026 | ₹89.44 |
+| 16 Sep 2026 | ₹89.72 |
 | 05 Oct 2026 | ₹89.00 |
-| 22 Oct 2026 | ₹88.97 |
+| 25 Oct 2026 | ₹89.30 |
 | 11 Nov 2026 | ₹94.81 |
-| 30 Nov 2026 | ₹97.44 |
+| 01 Dec 2026 | ₹96.51 |
 | 17 Dec 2026 | ₹96.53 |
 
 NAV: 18 Dec '26
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹12,000 | ₹12,615 | | +5.13% |
-| 3 years | ₹36,000 | ₹39,897 | | +10.82% |
-| 5 years | ₹60,000 | ₹82,275 | | +37.13% |
-| 10 years | ₹1,20,000 | ₹2,94,958 | | +145.80% |
+| 1 year | ₹12,000 | ₹12,623 | | +5.19% |
+| 3 years | ₹36,000 | ₹39,925 | | +10.90% |
+| 5 years | ₹60,000 | ₹82,314 | | +37.19% |
+| 10 years | ₹1,20,000 | ₹2,95,115 | | +145.93% |
 
 ## Holdings (132)
 
@@ -270,8 +270,8 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +11.5% | +12.5% | +17.9% | +18.2% |
-| Category average (Equity Flexi Cap) | +11.4% | +11.9% | +14.7% | +14.4% |
-| Rank (Equity Flexi Cap) | 21 | 16 | 1 | -- |
+| Category average (Equity Flexi Cap) | +10.6% | +12.5% | +14.9% | +14.4% |
+| Rank (Equity Flexi Cap) | 22 | 18 | 1 | -- |
 
 ## Understand terms
 
@@ -325,7 +325,7 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 | --- | --- | --- | --- | --- |
 | | [ITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +21.86% | +17.22% | 1,884.09 |
 | | [Helios Flexi Cap Fund Direct Growth](/mutual-funds/helios-flexi-cap-fund-direct-growth) | +13.87% | +16.42% | 10,488.23 |
-| | [HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +9.75% | +15.11% | 1,24,983.04 |
+| | [HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +10.09% | +15.31% | 1,24,983.04 |
 | | [Bank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +15.34% | +14.44% | 3,597.87 |
 | | [HSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +12.54% | +13.97% | 6,166.09 |
 | | | | | |
@@ -575,13 +575,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Parag Parikh Flexi Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Parag Parikh Flexi Cap Fund Direct Growth is 0.52% as of 19 Dec 2026...
+The Expense Ratio of Parag Parikh Flexi Cap Fund Direct Growth is 0.52% as of 21 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Parag Parikh Flexi Cap Fund Direct Growth is ₹1,61,562.09Cr as of 19 Dec 2026.
+of Parag Parikh Flexi Cap Fund Direct Growth is ₹1,61,562.09Cr as of 21 Dec 2026.
 
 ###
 

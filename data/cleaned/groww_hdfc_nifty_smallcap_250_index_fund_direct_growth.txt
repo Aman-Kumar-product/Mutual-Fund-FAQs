@@ -1,4 +1,4 @@
-+90123456789.2012345678920123456789%
++90123456789.3012345678930123456789%
 
 3Y annualised
 
@@ -8,65 +8,65 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 18 Dec 2023 | ₹15.15 |
-| 07 Jan 2024 | ₹15.58 |
-| 24 Jan 2024 | ₹15.85 |
-| 13 Feb 2024 | ₹16.17 |
-| 29 Feb 2024 | ₹16.43 |
-| 20 Mar 2024 | ₹15.32 |
-| 08 Apr 2024 | ₹16.66 |
-| 29 Apr 2024 | ₹17.24 |
-| 16 May 2024 | ₹17.19 |
-| 05 Jun 2024 | ₹17.14 |
-| 24 Jun 2024 | ₹18.57 |
-| 11 Jul 2024 | ₹19.24 |
-| 30 Jul 2024 | ₹19.55 |
-| 19 Aug 2024 | ₹19.33 |
-| 04 Sep 2024 | ₹20.13 |
-| 23 Sep 2024 | ₹20.24 |
-| 10 Oct 2024 | ₹19.83 |
-| 29 Oct 2024 | ₹19.03 |
-| 18 Nov 2024 | ₹18.34 |
-| 08 Dec 2024 | ₹20.02 |
-| 26 Dec 2024 | ₹19.27 |
-| 13 Jan 2025 | ₹17.87 |
-| 30 Jan 2025 | ₹17.24 |
-| 17 Feb 2025 | ₹15.53 |
-| 09 Mar 2025 | ₹15.59 |
-| 26 Mar 2025 | ₹16.44 |
-| 16 Apr 2025 | ₹16.81 |
-| 06 May 2025 | ₹16.71 |
-| 25 May 2025 | ₹18.07 |
-| 10 Jun 2025 | ₹19.06 |
-| 29 Jun 2025 | ₹19.36 |
-| 15 Jul 2025 | ₹19.56 |
-| 03 Aug 2025 | ₹18.54 |
-| 20 Aug 2025 | ₹18.61 |
-| 09 Sep 2025 | ₹18.63 |
-| 25 Sep 2025 | ₹18.18 |
-| 15 Oct 2025 | ₹18.64 |
-| 05 Nov 2025 | ₹18.58 |
-| 24 Nov 2025 | ₹18.12 |
-| 10 Dec 2025 | ₹17.72 |
-| 30 Dec 2025 | ₹18.17 |
+| 20 Dec 2023 | ₹14.89 |
+| 08 Jan 2024 | ₹15.64 |
+| 29 Jan 2024 | ₹16.08 |
+| 14 Feb 2024 | ₹16.36 |
+| 04 Mar 2024 | ₹16.34 |
+| 21 Mar 2024 | ₹15.44 |
+| 11 Apr 2024 | ₹16.69 |
+| 01 May 2024 | ₹17.25 |
+| 21 May 2024 | ₹17.25 |
+| 06 Jun 2024 | ₹17.52 |
+| 26 Jun 2024 | ₹18.50 |
+| 14 Jul 2024 | ₹19.31 |
+| 01 Aug 2024 | ₹19.25 |
+| 20 Aug 2024 | ₹19.54 |
+| 08 Sep 2024 | ₹19.77 |
+| 24 Sep 2024 | ₹20.17 |
+| 14 Oct 2024 | ₹20.10 |
+| 30 Oct 2024 | ₹19.32 |
+| 21 Nov 2024 | ₹18.41 |
+| 09 Dec 2024 | ₹20.08 |
+| 29 Dec 2024 | ₹19.19 |
+| 14 Jan 2025 | ₹17.96 |
+| 02 Feb 2025 | ₹17.06 |
+| 18 Feb 2025 | ₹15.88 |
+| 10 Mar 2025 | ₹15.49 |
+| 27 Mar 2025 | ₹16.43 |
+| 20 Apr 2025 | ₹17.13 |
+| 07 May 2025 | ₹16.51 |
+| 26 May 2025 | ₹18.09 |
+| 11 Jun 2025 | ₹18.79 |
+| 30 Jun 2025 | ₹19.32 |
+| 16 Jul 2025 | ₹19.62 |
+| 04 Aug 2025 | ₹18.48 |
+| 21 Aug 2025 | ₹18.58 |
+| 10 Sep 2025 | ₹18.63 |
+| 28 Sep 2025 | ₹18.16 |
+| 16 Oct 2025 | ₹18.60 |
+| 06 Nov 2025 | ₹18.54 |
+| 25 Nov 2025 | ₹18.34 |
+| 11 Dec 2025 | ₹17.86 |
+| 31 Dec 2025 | ₹18.16 |
 | 19 Jan 2026 | ₹16.99 |
-| 05 Feb 2026 | ₹17.28 |
+| 08 Feb 2026 | ₹17.72 |
 | 24 Feb 2026 | ₹17.47 |
-| 15 Mar 2026 | ₹16.13 |
+| 16 Mar 2026 | ₹16.22 |
 | 05 Apr 2026 | ₹16.20 |
-| 22 Apr 2026 | ₹18.06 |
+| 23 Apr 2026 | ₹17.86 |
 | 12 May 2026 | ₹18.27 |
-| 31 May 2026 | ₹18.35 |
+| 01 Jun 2026 | ₹18.45 |
 | 17 Jun 2026 | ₹19.17 |
-| 06 Jul 2026 | ₹19.55 |
+| 07 Jul 2026 | ₹19.16 |
 | 23 Jul 2026 | ₹19.18 |
-| 10 Aug 2026 | ₹20.04 |
+| 11 Aug 2026 | ₹19.99 |
 | 27 Aug 2026 | ₹20.17 |
-| 15 Sep 2026 | ₹19.48 |
+| 16 Sep 2026 | ₹19.65 |
 | 05 Oct 2026 | ₹19.49 |
-| 22 Oct 2026 | ₹17.84 |
+| 25 Oct 2026 | ₹18.04 |
 | 11 Nov 2026 | ₹19.60 |
-| 30 Nov 2026 | ₹19.71 |
+| 01 Dec 2026 | ₹19.62 |
 | 17 Dec 2026 | ₹19.78 |
 
 NAV: 18 Dec '26
@@ -99,10 +99,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 3 months | ₹300 | ₹306 | | +2.00% |
-| 6 months | ₹600 | ₹606 | | +1.00% |
-| 1 year | ₹1,200 | ₹1,277 | | +6.42% |
-| 3 years | ₹3,600 | ₹3,923 | | +8.97% |
+| 3 months | ₹300 | ₹307 | | +2.33% |
+| 6 months | ₹600 | ₹609 | | +1.50% |
+| 1 year | ₹1,200 | ₹1,284 | | +7.00% |
+| 3 years | ₹3,600 | ₹3,947 | | +9.64% |
 
 ## Holdings (253)
 
@@ -390,8 +390,8 @@ The total return of a mutual fund over a given period.
 
 | Name | 6M | 1Y | 3Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +3.2% | +11.3% | +9.2% | +20.3% |
-| Category average (Equity Small Cap) | +11.4% | +15.2% | +12.7% | +20.0% |
+| Fund returns | +3.2% | +12.1% | +9.3% | +20.5% |
+| Category average (Equity Small Cap) | +6.2% | +16.6% | +12.2% | +20.1% |
 | Rank (Equity Small Cap) | -- | 40 | 28 | -- |
 
 ## Understand terms
@@ -672,7 +672,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Nifty Smallcap 250 Index Fund Direct Growth has been there from 21 Apr 2023 and the average annual returns provided by this fund is 20.27% since its inception.
+The HDFC Nifty Smallcap 250 Index Fund Direct Growth has been there from 21 Apr 2023 and the average annual returns provided by this fund is 20.47% since its inception.
 
 ###
 
@@ -680,13 +680,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Nifty Smallcap 250 Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Nifty Smallcap 250 Index Fund Direct Growth is 0.24% as of 19 Dec 2026...
+The Expense Ratio of HDFC Nifty Smallcap 250 Index Fund Direct Growth is 0.24% as of 21 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Nifty Smallcap 250 Index Fund Direct Growth is ₹781.07Cr as of 19 Dec 2026.
+of HDFC Nifty Smallcap 250 Index Fund Direct Growth is ₹781.07Cr as of 21 Dec 2026.
 
 ###
 

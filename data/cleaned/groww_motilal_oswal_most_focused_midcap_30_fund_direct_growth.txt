@@ -1,77 +1,79 @@
-+1012345678950123456789.1012345678910123456789%
++1012345678940123456789.3012345678990123456789%
 
 3Y annualised
 
-+0.93% 1D
+-0.37% 1D
+
+Use left and right arrow keys to step through sampled data points.
 
 NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 20 Dec 2023 | ₹79.35 |
-| 08 Jan 2024 | ₹82.45 |
-| 29 Jan 2024 | ₹82.65 |
-| 14 Feb 2024 | ₹85.24 |
-| 04 Mar 2024 | ₹86.93 |
-| 21 Mar 2024 | ₹86.76 |
-| 11 Apr 2024 | ₹91.95 |
-| 01 May 2024 | ₹94.08 |
-| 21 May 2024 | ₹95.20 |
-| 06 Jun 2024 | ₹100.23 |
-| 26 Jun 2024 | ₹107.26 |
-| 14 Jul 2024 | ₹111.49 |
-| 01 Aug 2024 | ₹112.69 |
-| 20 Aug 2024 | ₹113.82 |
-| 08 Sep 2024 | ₹116.97 |
-| 24 Sep 2024 | ₹122.06 |
-| 14 Oct 2024 | ₹124.83 |
-| 30 Oct 2024 | ₹117.15 |
-| 21 Nov 2024 | ₹119.65 |
-| 09 Dec 2024 | ₹128.87 |
-| 29 Dec 2024 | ₹128.54 |
-| 14 Jan 2025 | ₹115.59 |
-| 02 Feb 2025 | ₹110.14 |
-| 18 Feb 2025 | ₹105.56 |
-| 10 Mar 2025 | ₹102.01 |
-| 27 Mar 2025 | ₹105.80 |
-| 20 Apr 2025 | ₹105.58 |
-| 07 May 2025 | ₹109.05 |
-| 26 May 2025 | ₹113.54 |
-| 11 Jun 2025 | ₹114.52 |
-| 30 Jun 2025 | ₹119.81 |
-| 16 Jul 2025 | ₹118.42 |
-| 04 Aug 2025 | ₹117.75 |
-| 21 Aug 2025 | ₹119.71 |
-| 10 Sep 2025 | ₹120.40 |
-| 28 Sep 2025 | ₹113.27 |
-| 16 Oct 2025 | ₹120.18 |
-| 06 Nov 2025 | ₹117.85 |
-| 25 Nov 2025 | ₹118.93 |
-| 11 Dec 2025 | ₹115.39 |
-| 31 Dec 2025 | ₹113.91 |
-| 19 Jan 2026 | ₹109.77 |
-| 08 Feb 2026 | ₹109.95 |
-| 24 Feb 2026 | ₹103.33 |
-| 16 Mar 2026 | ₹96.88 |
-| 05 Apr 2026 | ₹98.08 |
-| 23 Apr 2026 | ₹104.78 |
-| 12 May 2026 | ₹103.73 |
-| 01 Jun 2026 | ₹105.64 |
-| 17 Jun 2026 | ₹108.84 |
-| 07 Jul 2026 | ₹107.98 |
-| 23 Jul 2026 | ₹112.30 |
-| 11 Aug 2026 | ₹120.14 |
-| 27 Aug 2026 | ₹122.78 |
-| 16 Sep 2026 | ₹118.24 |
-| 05 Oct 2026 | ₹116.04 |
-| 25 Oct 2026 | ₹110.24 |
-| 11 Nov 2026 | ₹123.67 |
-| 01 Dec 2026 | ₹122.48 |
-| 17 Dec 2026 | ₹123.18 |
+| 25 Dec 2023 | ₹80.59 |
+| 10 Jan 2024 | ₹83.90 |
+| 31 Jan 2024 | ₹82.71 |
+| 18 Feb 2024 | ₹85.87 |
+| 06 Mar 2024 | ₹87.22 |
+| 26 Mar 2024 | ₹89.31 |
+| 15 Apr 2024 | ₹90.48 |
+| 05 May 2024 | ₹93.72 |
+| 23 May 2024 | ₹96.83 |
+| 10 Jun 2024 | ₹100.69 |
+| 30 Jun 2024 | ₹108.94 |
+| 17 Jul 2024 | ₹110.85 |
+| 05 Aug 2024 | ₹109.08 |
+| 22 Aug 2024 | ₹114.57 |
+| 10 Sep 2024 | ₹118.70 |
+| 26 Sep 2024 | ₹122.25 |
+| 16 Oct 2024 | ₹122.66 |
+| 04 Nov 2024 | ₹117.65 |
+| 25 Nov 2024 | ₹120.94 |
+| 11 Dec 2024 | ₹129.21 |
+| 31 Dec 2024 | ₹128.58 |
+| 16 Jan 2025 | ₹114.94 |
+| 04 Feb 2025 | ₹111.80 |
+| 20 Feb 2025 | ₹105.09 |
+| 12 Mar 2025 | ₹101.17 |
+| 31 Mar 2025 | ₹104.34 |
+| 22 Apr 2025 | ₹108.04 |
+| 11 May 2025 | ₹112.61 |
+| 28 May 2025 | ₹114.55 |
+| 15 Jun 2025 | ₹115.52 |
+| 02 Jul 2025 | ₹120.15 |
+| 20 Jul 2025 | ₹119.06 |
+| 06 Aug 2025 | ₹117.14 |
+| 25 Aug 2025 | ₹118.25 |
+| 14 Sep 2025 | ₹120.26 |
+| 30 Sep 2025 | ₹114.70 |
+| 22 Oct 2025 | ₹119.19 |
+| 10 Nov 2025 | ₹118.38 |
+| 27 Nov 2025 | ₹118.86 |
+| 15 Dec 2025 | ₹114.91 |
+| 04 Jan 2026 | ₹114.48 |
+| 21 Jan 2026 | ₹107.83 |
+| 10 Feb 2026 | ₹109.46 |
+| 26 Feb 2026 | ₹102.50 |
+| 18 Mar 2026 | ₹96.07 |
+| 07 Apr 2026 | ₹103.29 |
+| 27 Apr 2026 | ₹105.59 |
+| 14 May 2026 | ₹104.73 |
+| 03 Jun 2026 | ₹104.95 |
+| 21 Jun 2026 | ₹109.46 |
+| 09 Jul 2026 | ₹113.64 |
+| 27 Jul 2026 | ₹114.84 |
+| 13 Aug 2026 | ₹120.28 |
+| 31 Aug 2026 | ₹120.45 |
+| 20 Sep 2026 | ₹119.72 |
+| 07 Oct 2026 | ₹113.67 |
+| 27 Oct 2026 | ₹111.14 |
+| 15 Nov 2026 | ₹122.64 |
+| 03 Dec 2026 | ₹122.29 |
+| 21 Dec 2026 | ₹120.70 |
 
-NAV: 18 Dec '26
+NAV: 22 Dec '26
 
-₹123.18
+₹120.70
 
 Min. for SIP
 
@@ -83,7 +85,7 @@ Fund size (AUM)
 
 Expense ratio
 
-0.65%
+0.67%
 
 Exclusive of GST & statutory charges
 
@@ -99,10 +101,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,333 | | +11.08% |
-| 3 years | ₹3,600 | ₹4,093 | | +13.69% |
-| 5 years | ₹6,000 | ₹9,233 | | +53.88% |
-| 10 years | ₹12,000 | ₹35,428 | | +195.23% |
+| 1 year | ₹1,200 | ₹1,306 | | +8.83% |
+| 3 years | ₹3,600 | ₹4,010 | | +11.39% |
+| 5 years | ₹6,000 | ₹9,035 | | +50.58% |
+| 10 years | ₹12,000 | ₹34,643 | | +188.69% |
 
 ## Holdings (32)
 
@@ -140,20 +142,20 @@ Monthly investment
 | [Meesho Ltd.](/stocks/meesho-ltd) | Consumer Discretionary | Equity | 1.35% |
 | [Adani Enterprises Ltd](/stocks/adani-enterprises-ltd) | Materials | Equity | 0.72% |
 | Net Receivables | Unspecified | Net Receivables | 0.32% |
+| | | | |
+| --- | --- | --- | --- |
+| | | | |
 
 ### Minimum investments
 
 Min. for 1st investment
-
-₹100
+: ₹100
 
 Min. for 2nd investment
-
-₹100
+: ₹100
 
 Min. for SIP
-
-₹100
+: ₹100
 
 ## Understand terms
 
@@ -169,9 +171,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +15.1% | +20.3% | +18.6% | +21.6% |
+| Fund returns | +14.4% | +19.9% | +18.8% | +21.4% |
 | Category average (Equity Mid Cap) | +12.6% | +15.9% | +17.4% | +18.4% |
-| Rank (Equity Mid Cap) | 9 | 3 | 5 | -- |
+| Rank (Equity Mid Cap) | 10 | 3 | 5 | -- |
 
 ## Understand terms
 
@@ -235,11 +237,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| | [Invesco India Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-mid-cap-fund-direct-growth) | +19.02% | +23.13% | 18,790.41 |
-| | [HSBC Midcap Fund Direct Growth](/mutual-funds/hsbc-midcap-fund-direct-growth) | +24.38% | +20.16% | 18,512.78 |
-| | [WhiteOak Capital Mid Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth) | +14.75% | +18.04% | 8,759.60 |
-| | [Edelweiss Mid Cap Direct Plan Growth](/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth) | +7.32% | +16.13% | 20,753.35 |
-| | [Nippon India Growth Mid Cap Fund Direct Growth](/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth) | +9.84% | +13.62% | 53,832.19 |
+| Select Invesco India Mid Cap Fund Direct Growth to compare | [Invesco India Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-mid-cap-fund-direct-growth) | +16.19% | +22.79% | 18,790.41 |
+| Select HSBC Midcap Fund Direct Growth to compare | [HSBC Midcap Fund Direct Growth](/mutual-funds/hsbc-midcap-fund-direct-growth) | +18.37% | +19.73% | 18,512.78 |
+| Select WhiteOak Capital Mid Cap Fund Direct Growth to compare | [WhiteOak Capital Mid Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth) | +10.91% | +17.88% | 8,759.60 |
+| Select Edelweiss Mid Cap Direct Plan Growth to compare | [Edelweiss Mid Cap Direct Plan Growth](/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth) | +3.16% | +15.80% | 20,753.35 |
+| Select Nippon India Growth Mid Cap Fund Direct Growth to compare | [Nippon India Growth Mid Cap Fund Direct Growth](/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth) | +5.58% | +13.20% | 53,832.19 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/motilal-oswal-most-focused-midcap-30-fund-direct-growth) | | | | |
@@ -248,375 +250,230 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 ###
 
-Education
+#### Education
 
 Mr. Agarwal has done B. Tech. Computer Science and Engg., Economics Management, PGDM Finance.
 
-Experience
+#### Experience
 
 Prior to joining Motilal Oswal Mutual Fund he has worked with UTI Mutual Fund, Centrum Capital Ltd as Senior Vice President - Fund Manager, Wealth and Investment Management at Barclays as Asst Vice President, Lehman Brothers, London as Senior analyst, BNP Paribas and D. E. Shaw & Co..
 
-Also manages these schemes
+#### Also manages these schemes
 
-[Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
-
-[Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
-
-[Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
-
-[Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
-
-[Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
-
-[Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
-
-[Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
-
-[Motilal Oswal Quant Fund Direct Growth](/mutual-funds/motilal-oswal-quant-fund-direct-growth)
-
-[Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
-
-[Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
-
-[Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
-
-[Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
-
-[Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
-
-[Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
+* [Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
+* [Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
+* [Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
+* [Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
+* [Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
+* [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
+* [Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
+* [Motilal Oswal Quant Fund Direct Growth](/mutual-funds/motilal-oswal-quant-fund-direct-growth)
+* [Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
+* [Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
+* [Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
+* [Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
+* [Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
+* [Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
 
 ###
 
-Education
+#### Education
 
 Mr. Mayekar is an M.Com from Mumbai University and also holds an Advanced Diploma in Business Administration from Welingkar, Mumbai.
 
-Experience
+#### Experience
 
 Prior to joining Motilal Oswal AMC he worked with Business Standard Limited from Aug 2005 to Feb 2010.
 
-Also manages these schemes
+#### Also manages these schemes
 
-[Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
-
-[Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
-
-[Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
-
-[Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
-
-[Motilal Oswal Nasdaq 100 FOF Direct Growth](/mutual-funds/motilal-oswal-nasdaq-100-fof-direct-growth)
-
-[Motilal Oswal Nifty Bank Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-bank-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Midcap 150 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap-150-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Smallcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-smallcap-250-index-fund-direct-growth)
-
-[Motilal Oswal Nifty 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-index-fund-direct-growth)
-
-[Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
-
-[Motilal Oswal Nifty Next 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-next-50-index-fund-direct-growth)
-
-[Motilal Oswal Nifty 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-50-index-fund-direct-growth)
-
-[Motilal Oswal S&P 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-s-p-500-index-fund-direct-growth)
-
-[Motilal Oswal Multi Asset Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-passive-fof-direct-growth)
-
-[Motilal Oswal Nifty 200 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-200-momentum-30-index-fund-direct-growth)
-
-[Motilal Oswal BSE Low Volatility Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-low-volatility-index-fund-direct-growth)
-
-[Motilal Oswal BSE Financials ex Bank 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-financials-ex-bank-30-index-fund-direct-growth)
-
-[Motilal Oswal BSE Enhanced Value Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth)
-
-[Motilal Oswal BSE Quality Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-quality-index-fund-direct-growth)
-
-[Motilal Oswal Gold and Silver Passive FoF Direct Growth](/mutual-funds/motilal-oswal-gold-and-silver-passive-fof-direct-growth)
-
-[Motilal Oswal Nifty Microcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-microcap-250-index-fund-direct-growth)
-
-[Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FoF Direct Growth](/mutual-funds/motilal-oswal-developed-market-ex-us-etfs-overseas-equity-passive-fof-direct-growth)
-
-[Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
-
-[Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
-
-[Motilal Oswal Multi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-multi-cap-fund-direct-growth)
-
-[Motilal Oswal Nifty India Defence Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-india-defence-index-fund-direct-growth)
-
-[Motilal Oswal Manufacturing Fund Direct Growth](/mutual-funds/motilal-oswal-manufacturing-fund-direct-growth)
-
-[Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
-
-[Motilal Oswal Nifty 500 Momentum 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-momentum-50-index-fund-direct-growth)
-
-[Motilal Oswal Digital India Fund Direct Growth](/mutual-funds/motilal-oswal-digital-india-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall India Consumption Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-india-consumption-index-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall Financial Services Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-financial-services-index-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall IT and Telecom Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-it-and-tel-com-index-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall Healthcare Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-healthcare-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Capital Market Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-capital-market-index-fund-direct-growth)
-
-[Motilal Oswal Innovation Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-innovation-opportunities-fund-direct-growth)
-
-[Motilal Oswal Infrastructure Fund Direct Growth](/mutual-funds/motilal-oswal-infrastructure-fund-direct-growth)
-
-[Motilal Oswal Services Fund Direct Growth](/mutual-funds/motilal-oswal-services-fund-direct-growth)
-
-[Motilal Oswal BSE 1000 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-1000-index-fund-direct-growth)
-
-[Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
-
-[Motilal Oswal Consumption Fund Direct Growth](/mutual-funds/motilal-oswal-consumption-fund-direct-growth)
-
-[Motilal Oswal Diversified Equity Flexicap Passive FoF Direct Growth](/mutual-funds/motilal-oswal-diversified-equity-flexicap-passive-fof-direct-growth)
-
-[Motilal Oswal Financial Services Fund Direct Growth](/mutual-funds/motilal-oswal-financial-services-fund-direct-growth)
-
-[Motilal Oswal Multi Factor Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-factor-passive-fof-direct-growth)
-
-[Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
-
-[Motilal Oswal BSE Clean Environment Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-clean-environment-index-fund-direct-growth)
-
-[Motilal Oswal BSE Midcap 150 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-midcap-150-momentum-30-index-fund-direct-growth)
-
-[Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
-
-[Motilal Oswal Nifty REITs & Realty Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-reits-realty-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Midcap150 Plus 8 13 Yr G Sec 70:30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap150-plus-8-13-yr-g-sec-70%3A30-index-fund-direct-growth)
-
-[Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
+* [Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
+* [Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
+* [Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
+* [Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
+* [Motilal Oswal Nasdaq 100 FOF Direct Growth](/mutual-funds/motilal-oswal-nasdaq-100-fof-direct-growth)
+* [Motilal Oswal Nifty Bank Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-bank-index-fund-direct-growth)
+* [Motilal Oswal Nifty Midcap 150 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap-150-index-fund-direct-growth)
+* [Motilal Oswal Nifty Smallcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-smallcap-250-index-fund-direct-growth)
+* [Motilal Oswal Nifty 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-index-fund-direct-growth)
+* [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
+* [Motilal Oswal Nifty Next 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-next-50-index-fund-direct-growth)
+* [Motilal Oswal Nifty 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-50-index-fund-direct-growth)
+* [Motilal Oswal S&P 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-s-p-500-index-fund-direct-growth)
+* [Motilal Oswal Multi Asset Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-passive-fof-direct-growth)
+* [Motilal Oswal Nifty 200 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-200-momentum-30-index-fund-direct-growth)
+* [Motilal Oswal BSE Low Volatility Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-low-volatility-index-fund-direct-growth)
+* [Motilal Oswal BSE Financials ex Bank 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-financials-ex-bank-30-index-fund-direct-growth)
+* [Motilal Oswal BSE Enhanced Value Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth)
+* [Motilal Oswal BSE Quality Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-quality-index-fund-direct-growth)
+* [Motilal Oswal Gold and Silver Passive FoF Direct Growth](/mutual-funds/motilal-oswal-gold-and-silver-passive-fof-direct-growth)
+* [Motilal Oswal Nifty Microcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-microcap-250-index-fund-direct-growth)
+* [Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FoF Direct Growth](/mutual-funds/motilal-oswal-developed-market-ex-us-etfs-overseas-equity-passive-fof-direct-growth)
+* [Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
+* [Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
+* [Motilal Oswal Multi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-multi-cap-fund-direct-growth)
+* [Motilal Oswal Nifty India Defence Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-india-defence-index-fund-direct-growth)
+* [Motilal Oswal Manufacturing Fund Direct Growth](/mutual-funds/motilal-oswal-manufacturing-fund-direct-growth)
+* [Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
+* [Motilal Oswal Nifty 500 Momentum 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-momentum-50-index-fund-direct-growth)
+* [Motilal Oswal Digital India Fund Direct Growth](/mutual-funds/motilal-oswal-digital-india-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall India Consumption Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-india-consumption-index-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall Financial Services Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-financial-services-index-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall IT and Telecom Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-it-and-tel-com-index-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall Healthcare Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-healthcare-index-fund-direct-growth)
+* [Motilal Oswal Nifty Capital Market Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-capital-market-index-fund-direct-growth)
+* [Motilal Oswal Innovation Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-innovation-opportunities-fund-direct-growth)
+* [Motilal Oswal Infrastructure Fund Direct Growth](/mutual-funds/motilal-oswal-infrastructure-fund-direct-growth)
+* [Motilal Oswal Services Fund Direct Growth](/mutual-funds/motilal-oswal-services-fund-direct-growth)
+* [Motilal Oswal BSE 1000 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-1000-index-fund-direct-growth)
+* [Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
+* [Motilal Oswal Consumption Fund Direct Growth](/mutual-funds/motilal-oswal-consumption-fund-direct-growth)
+* [Motilal Oswal Diversified Equity Flexicap Passive FoF Direct Growth](/mutual-funds/motilal-oswal-diversified-equity-flexicap-passive-fof-direct-growth)
+* [Motilal Oswal Financial Services Fund Direct Growth](/mutual-funds/motilal-oswal-financial-services-fund-direct-growth)
+* [Motilal Oswal Multi Factor Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-factor-passive-fof-direct-growth)
+* [Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
+* [Motilal Oswal BSE Clean Environment Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-clean-environment-index-fund-direct-growth)
+* [Motilal Oswal BSE Midcap 150 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-midcap-150-momentum-30-index-fund-direct-growth)
+* [Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
+* [Motilal Oswal Nifty REITs & Realty Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-reits-realty-index-fund-direct-growth)
+* [Motilal Oswal Nifty Midcap150 Plus 8 13 Yr G Sec 70:30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap150-plus-8-13-yr-g-sec-70%3A30-index-fund-direct-growth)
+* [Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
+* [Motilal Oswal Nifty Energy Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-energy-index-fund-direct-growth)
 
 ###
 
-Education
+#### Education
 
 Mr. Khandelwal is MBA & Bachelor of Engineering.
 
-Experience
+#### Experience
 
 Prior to joining Motilal Oswal Mutual Fund, he has worked with Canara Robeco Mutual Fund, BOI AXA Mutual Fund, B&K Securities and Infosys.
 
-Also manages these schemes
+#### Also manages these schemes
 
-[Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
-
-[Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
-
-[Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
-
-[Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
-
-[Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
-
-[Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
-
-[Motilal Oswal Quant Fund Direct Growth](/mutual-funds/motilal-oswal-quant-fund-direct-growth)
-
-[Motilal Oswal Manufacturing Fund Direct Growth](/mutual-funds/motilal-oswal-manufacturing-fund-direct-growth)
-
-[Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
-
-[Motilal Oswal Infrastructure Fund Direct Growth](/mutual-funds/motilal-oswal-infrastructure-fund-direct-growth)
-
-[Motilal Oswal Services Fund Direct Growth](/mutual-funds/motilal-oswal-services-fund-direct-growth)
-
-[Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
-
-[Motilal Oswal Financial Services Fund Direct Growth](/mutual-funds/motilal-oswal-financial-services-fund-direct-growth)
-
-[Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
-
-[Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
+* [Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
+* [Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
+* [Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
+* [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
+* [Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
+* [Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
+* [Motilal Oswal Quant Fund Direct Growth](/mutual-funds/motilal-oswal-quant-fund-direct-growth)
+* [Motilal Oswal Manufacturing Fund Direct Growth](/mutual-funds/motilal-oswal-manufacturing-fund-direct-growth)
+* [Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
+* [Motilal Oswal Infrastructure Fund Direct Growth](/mutual-funds/motilal-oswal-infrastructure-fund-direct-growth)
+* [Motilal Oswal Services Fund Direct Growth](/mutual-funds/motilal-oswal-services-fund-direct-growth)
+* [Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
+* [Motilal Oswal Financial Services Fund Direct Growth](/mutual-funds/motilal-oswal-financial-services-fund-direct-growth)
+* [Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
+* [Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
 
 ###
 
-Education
+#### Education
 
 Mr. Sharma is a Bachelor in Business Studies from Sukhdev College of Business Studies, University of Delhi and holds a Post Graduate Diploma in Management from IIM - Calcutta.
 
-Experience
+#### Experience
 
 Prior to joining Motilal Oswal Asset management, he has worked with Franklin Templeton Asset Management (India) Pvt. Ltd. ICICI Securities (Feb 2010 - August 2014) as an Equity research Analyst and Credit Analysis and Research Limited (Apr 2009 - Feb 2010) as a Ratings Analyst.
 
-Also manages these schemes
+#### Also manages these schemes
 
-[Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
-
-[Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
-
-[Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
-
-[Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
-
-[Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
-
-[Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
-
-[Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
-
-[Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
-
-[Motilal Oswal Digital India Fund Direct Growth](/mutual-funds/motilal-oswal-digital-india-fund-direct-growth)
-
-[Motilal Oswal Innovation Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-innovation-opportunities-fund-direct-growth)
-
-[Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
-
-[Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
-
-[Motilal Oswal Consumption Fund Direct Growth](/mutual-funds/motilal-oswal-consumption-fund-direct-growth)
-
-[Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
-
-[Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
+* [Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
+* [Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
+* [Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
+* [Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
+* [Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
+* [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
+* [Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
+* [Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
+* [Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
+* [Motilal Oswal Digital India Fund Direct Growth](/mutual-funds/motilal-oswal-digital-india-fund-direct-growth)
+* [Motilal Oswal Innovation Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-innovation-opportunities-fund-direct-growth)
+* [Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
+* [Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
+* [Motilal Oswal Consumption Fund Direct Growth](/mutual-funds/motilal-oswal-consumption-fund-direct-growth)
+* [Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
+* [Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
 
 ###
 
-Education
+#### Education
 
 Mr. Shetty has done B.Com
 
-Experience
+#### Experience
 
 Prior to joining Motilal Oswal Mutual Fund, he has worked with Company engaged in Capital Market Business wherein he was in charge of equity and debt ETFs, customized indices and has also been part of product development.
 
-Also manages these schemes
+#### Also manages these schemes
 
-[Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
-
-[Motilal Oswal Ultra Short Term Fund Direct Growth](/mutual-funds/motilal-oswal-most-ultra-short-term-bond-fund-direct-growth)
-
-[Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
-
-[Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
-
-[Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
-
-[Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
-
-[Motilal Oswal Nasdaq 100 FOF Direct Growth](/mutual-funds/motilal-oswal-nasdaq-100-fof-direct-growth)
-
-[Motilal Oswal Liquid Fund Direct Growth](/mutual-funds/motilal-oswal-liquid-fund-direct-growth)
-
-[Motilal Oswal Nifty Bank Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-bank-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Midcap 150 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap-150-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Smallcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-smallcap-250-index-fund-direct-growth)
-
-[Motilal Oswal Nifty 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-index-fund-direct-growth)
-
-[Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
-
-[Motilal Oswal Nifty Next 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-next-50-index-fund-direct-growth)
-
-[Motilal Oswal Nifty 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-50-index-fund-direct-growth)
-
-[Motilal Oswal S&P 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-s-p-500-index-fund-direct-growth)
-
-[Motilal Oswal Multi Asset Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-passive-fof-direct-growth)
-
-[Motilal Oswal 5 Year G Sec FoF Direct Growth](/mutual-funds/motilal-oswal-5-year-g-sec-fof-direct-growth)
-
-[Motilal Oswal Nifty 200 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-200-momentum-30-index-fund-direct-growth)
-
-[Motilal Oswal BSE Low Volatility Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-low-volatility-index-fund-direct-growth)
-
-[Motilal Oswal BSE Financials ex Bank 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-financials-ex-bank-30-index-fund-direct-growth)
-
-[Motilal Oswal BSE Enhanced Value Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth)
-
-[Motilal Oswal BSE Quality Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-quality-index-fund-direct-growth)
-
-[Motilal Oswal Gold and Silver Passive FoF Direct Growth](/mutual-funds/motilal-oswal-gold-and-silver-passive-fof-direct-growth)
-
-[Motilal Oswal Nifty Microcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-microcap-250-index-fund-direct-growth)
-
-[Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FoF Direct Growth](/mutual-funds/motilal-oswal-developed-market-ex-us-etfs-overseas-equity-passive-fof-direct-growth)
-
-[Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
-
-[Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
-
-[Motilal Oswal Multi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-multi-cap-fund-direct-growth)
-
-[Motilal Oswal Quant Fund Direct Growth](/mutual-funds/motilal-oswal-quant-fund-direct-growth)
-
-[Motilal Oswal Nifty India Defence Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-india-defence-index-fund-direct-growth)
-
-[Motilal Oswal Manufacturing Fund Direct Growth](/mutual-funds/motilal-oswal-manufacturing-fund-direct-growth)
-
-[Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
-
-[Motilal Oswal Nifty 500 Momentum 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-momentum-50-index-fund-direct-growth)
-
-[Motilal Oswal Digital India Fund Direct Growth](/mutual-funds/motilal-oswal-digital-india-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall India Consumption Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-india-consumption-index-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall Financial Services Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-financial-services-index-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall IT and Telecom Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-it-and-tel-com-index-fund-direct-growth)
-
-[Motilal Oswal Nifty MidSmall Healthcare Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-healthcare-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Capital Market Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-capital-market-index-fund-direct-growth)
-
-[Motilal Oswal Arbitrage Fund Direct Growth](/mutual-funds/motilal-oswal-arbitrage-fund-direct-growth)
-
-[Motilal Oswal Innovation Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-innovation-opportunities-fund-direct-growth)
-
-[Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
-
-[Motilal Oswal Infrastructure Fund Direct Growth](/mutual-funds/motilal-oswal-infrastructure-fund-direct-growth)
-
-[Motilal Oswal Services Fund Direct Growth](/mutual-funds/motilal-oswal-services-fund-direct-growth)
-
-[Motilal Oswal BSE 1000 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-1000-index-fund-direct-growth)
-
-[Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
-
-[Motilal Oswal Consumption Fund Direct Growth](/mutual-funds/motilal-oswal-consumption-fund-direct-growth)
-
-[Motilal Oswal Diversified Equity Flexicap Passive FoF Direct Growth](/mutual-funds/motilal-oswal-diversified-equity-flexicap-passive-fof-direct-growth)
-
-[Motilal Oswal Financial Services Fund Direct Growth](/mutual-funds/motilal-oswal-financial-services-fund-direct-growth)
-
-[Motilal Oswal Multi Factor Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-factor-passive-fof-direct-growth)
-
-[Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
-
-[Motilal Oswal BSE Clean Environment Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-clean-environment-index-fund-direct-growth)
-
-[Motilal Oswal BSE Midcap 150 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-midcap-150-momentum-30-index-fund-direct-growth)
-
-[Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
-
-[Motilal Oswal Nifty REITs & Realty Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-reits-realty-index-fund-direct-growth)
-
-[Motilal Oswal Nifty Midcap150 Plus 8 13 Yr G Sec 70:30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap150-plus-8-13-yr-g-sec-70%3A30-index-fund-direct-growth)
-
-[Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
+* [Motilal Oswal Focused Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-25-fund-direct-growth)
+* [Motilal Oswal Ultra Short Term Fund Direct Growth](/mutual-funds/motilal-oswal-most-ultra-short-term-bond-fund-direct-growth)
+* [Motilal Oswal Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth)
+* [Motilal Oswal Flexi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth)
+* [Motilal Oswal ELSS Tax Saver Fund Direct Growth](/mutual-funds/motilal-oswal-most-focused-long-term-fund-direct-growth)
+* [Motilal Oswal Balanced Advantage Fund Direct Growth](/mutual-funds/motilal-oswal-balanced-advantage-fund-direct-growth)
+* [Motilal Oswal Nasdaq 100 FOF Direct Growth](/mutual-funds/motilal-oswal-nasdaq-100-fof-direct-growth)
+* [Motilal Oswal Liquid Fund Direct Growth](/mutual-funds/motilal-oswal-liquid-fund-direct-growth)
+* [Motilal Oswal Nifty Bank Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-bank-index-fund-direct-growth)
+* [Motilal Oswal Nifty Midcap 150 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap-150-index-fund-direct-growth)
+* [Motilal Oswal Nifty Smallcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-smallcap-250-index-fund-direct-growth)
+* [Motilal Oswal Nifty 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-index-fund-direct-growth)
+* [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth)
+* [Motilal Oswal Nifty Next 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-next-50-index-fund-direct-growth)
+* [Motilal Oswal Nifty 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-50-index-fund-direct-growth)
+* [Motilal Oswal S&P 500 Index Fund Direct Growth](/mutual-funds/motilal-oswal-s-p-500-index-fund-direct-growth)
+* [Motilal Oswal Multi Asset Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-passive-fof-direct-growth)
+* [Motilal Oswal 5 Year G Sec FoF Direct Growth](/mutual-funds/motilal-oswal-5-year-g-sec-fof-direct-growth)
+* [Motilal Oswal Nifty 200 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-200-momentum-30-index-fund-direct-growth)
+* [Motilal Oswal BSE Low Volatility Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-low-volatility-index-fund-direct-growth)
+* [Motilal Oswal BSE Financials ex Bank 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-financials-ex-bank-30-index-fund-direct-growth)
+* [Motilal Oswal BSE Enhanced Value Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-enhanced-value-index-fund-direct-growth)
+* [Motilal Oswal BSE Quality Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-quality-index-fund-direct-growth)
+* [Motilal Oswal Gold and Silver Passive FoF Direct Growth](/mutual-funds/motilal-oswal-gold-and-silver-passive-fof-direct-growth)
+* [Motilal Oswal Nifty Microcap 250 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-microcap-250-index-fund-direct-growth)
+* [Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FoF Direct Growth](/mutual-funds/motilal-oswal-developed-market-ex-us-etfs-overseas-equity-passive-fof-direct-growth)
+* [Motilal Oswal Small Cap Fund Direct Growth](/mutual-funds/motilal-oswal-small-cap-fund-direct-growth)
+* [Motilal Oswal Large Cap Fund Direct Growth](/mutual-funds/motilal-oswal-large-cap-fund-direct-growth)
+* [Motilal Oswal Multi Cap Fund Direct Growth](/mutual-funds/motilal-oswal-multi-cap-fund-direct-growth)
+* [Motilal Oswal Quant Fund Direct Growth](/mutual-funds/motilal-oswal-quant-fund-direct-growth)
+* [Motilal Oswal Nifty India Defence Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-india-defence-index-fund-direct-growth)
+* [Motilal Oswal Manufacturing Fund Direct Growth](/mutual-funds/motilal-oswal-manufacturing-fund-direct-growth)
+* [Motilal Oswal Business Cycle Fund Direct Growth](/mutual-funds/motilal-oswal-business-cycle-fund-direct-growth)
+* [Motilal Oswal Nifty 500 Momentum 50 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-500-momentum-50-index-fund-direct-growth)
+* [Motilal Oswal Digital India Fund Direct Growth](/mutual-funds/motilal-oswal-digital-india-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall India Consumption Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-india-consumption-index-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall Financial Services Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-financial-services-index-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall IT and Telecom Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-it-and-tel-com-index-fund-direct-growth)
+* [Motilal Oswal Nifty MidSmall Healthcare Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midsmall-healthcare-index-fund-direct-growth)
+* [Motilal Oswal Nifty Capital Market Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-capital-market-index-fund-direct-growth)
+* [Motilal Oswal Arbitrage Fund Direct Growth](/mutual-funds/motilal-oswal-arbitrage-fund-direct-growth)
+* [Motilal Oswal Innovation Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-innovation-opportunities-fund-direct-growth)
+* [Motilal Oswal Active Momentum Fund Direct Growth](/mutual-funds/motilal-oswal-active-momentum-fund-direct-growth)
+* [Motilal Oswal Infrastructure Fund Direct Growth](/mutual-funds/motilal-oswal-infrastructure-fund-direct-growth)
+* [Motilal Oswal Services Fund Direct Growth](/mutual-funds/motilal-oswal-services-fund-direct-growth)
+* [Motilal Oswal BSE 1000 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-1000-index-fund-direct-growth)
+* [Motilal Oswal Special Opportunities Fund Direct Growth](/mutual-funds/motilal-oswal-special-opportunities-fund-direct-growth)
+* [Motilal Oswal Consumption Fund Direct Growth](/mutual-funds/motilal-oswal-consumption-fund-direct-growth)
+* [Motilal Oswal Diversified Equity Flexicap Passive FoF Direct Growth](/mutual-funds/motilal-oswal-diversified-equity-flexicap-passive-fof-direct-growth)
+* [Motilal Oswal Financial Services Fund Direct Growth](/mutual-funds/motilal-oswal-financial-services-fund-direct-growth)
+* [Motilal Oswal Multi Factor Passive FoF Direct Growth](/mutual-funds/motilal-oswal-multi-factor-passive-fof-direct-growth)
+* [Motilal Oswal Contra Fund Direct Growth](/mutual-funds/motilal-oswal-contra-fund-direct-growth)
+* [Motilal Oswal BSE Clean Environment Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-clean-environment-index-fund-direct-growth)
+* [Motilal Oswal BSE Midcap 150 Momentum 30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-bse-midcap-150-momentum-30-index-fund-direct-growth)
+* [Motilal Oswal Quality Fund Direct Growth](/mutual-funds/motilal-oswal-quality-fund-direct-growth)
+* [Motilal Oswal Nifty REITs & Realty Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-reits-realty-index-fund-direct-growth)
+* [Motilal Oswal Nifty Midcap150 Plus 8 13 Yr G Sec 70:30 Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-midcap150-plus-8-13-yr-g-sec-70%3A30-index-fund-direct-growth)
+* [Motilal Oswal Multi Asset Omni FoF Direct Growth](/mutual-funds/motilal-oswal-multi-asset-omni-fof-direct-growth)
+* [Motilal Oswal Nifty Energy Index Fund Direct Growth](/mutual-funds/motilal-oswal-nifty-energy-index-fund-direct-growth)
 
 ### About Motilal Oswal Midcap Fund Direct Growth
 
 Motilal Oswal Midcap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Motilal Oswal Mutual Fund. This scheme was made available to investors on 28 Dec 2009. Ankit Agarwal is the Current Fund Manager of Motilal Oswal Midcap Fund Direct Growth fund. The fund currently has an Asset Under M
 
-Motilal Oswal Midcap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Motilal Oswal Mutual Fund. This scheme was made available to investors on 28 Dec 2009. Ankit Agarwal is the Current Fund Manager of Motilal Oswal Midcap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,68,035 Cr and the Latest NAV as of 18 Dec 2026 is ₹123.18.
+Motilal Oswal Midcap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Motilal Oswal Mutual Fund. This scheme was made available to investors on 28 Dec 2009. Ankit Agarwal is the Current Fund Manager of Motilal Oswal Midcap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,68,035 Cr and the Latest NAV as of 22 Dec 2026 is ₹120.70.
 The Motilal Oswal Midcap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 365 days.
 
 ...Read more
@@ -633,31 +490,44 @@ Fund benchmarkNIFTY Midcap 150 Total Return Index
 
 [Motilal Oswal Mutual Fund](/mutual-funds/amc/motilal-oswal-mutual-funds)
 
-Rank (total assets)#19 in India
+Rank (total assets)
+: #19 in India
 
-Total AUM₹1,68,035.36 Cr
+Total AUM
+: ₹1,68,035.36 Cr
 
-Date of Incorporation28 Dec 2009
+Date of Incorporation
+: 28 Dec 2009
 
-Phone022-39804238 / 1800-200-6626
+Phone
+: 022-39804238 / 1800-200-6626
 
-E-mail--
+E-mail
+: --
 
-Website<http://www.motilaloswalmf.com>
+Website
+: <http://www.motilaloswalmf.com>
 
-Launch Date28 Dec 2009
+Launch Date
+: 28 Dec 2009
 
-AddressMotilal Oswal Towers - 10th Floor,Rahimtullah Sayani Road,Opposite Parel ST Depot, Prabhadevi, Mumbai 400025
+Address
+: Motilal Oswal Towers - 10th Floor,Rahimtullah Sayani Road,Opposite Parel ST Depot, Prabhadevi, Mumbai 400025
 
-CustodianCitibank NA
+Custodian
+: Citibank NA
 
-Registrar & Transfer AgentKFin Tech
+Registrar & Transfer Agent
+: KFin Tech
 
-Email[mfshyderabad@kfintech.com](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=mfshyderabad@kfintech.com&su=Hello&shva=1)
+Email
+: [mfshyderabad@kfintech.com](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=mfshyderabad@kfintech.com&su=Hello&shva=1)
 
-Website[www.karvymfs.com](https://www.karvymfs.com)
+Website
+: [www.karvymfs.com](https://www.karvymfs.com)
 
-AddressKarvy House, No. 46, 8-2-609/K, Avenue 4, Street No.1 Banjara Hills,
+Address
+: Karvy House, No. 46, 8-2-609/K, Avenue 4, Street No.1 Banjara Hills,
 
 ### Other plans in the same fund
 
@@ -681,7 +551,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The Motilal Oswal Midcap Fund Direct Growth has been there from 24 Feb 2014 and the average annual returns provided by this fund is 21.63% since its inception.
+The Motilal Oswal Midcap Fund Direct Growth has been there from 24 Feb 2014 and the average annual returns provided by this fund is 21.42% since its inception.
 
 ###
 
@@ -689,13 +559,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Motilal Oswal Midcap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.65% as of 21 Dec 2026...
+The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.67% as of 23 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Motilal Oswal Midcap Fund Direct Growth is ₹44,187.49Cr as of 21 Dec 2026.
+of Motilal Oswal Midcap Fund Direct Growth is ₹44,187.49Cr as of 23 Dec 2026.
 
 ###
 
@@ -712,7 +582,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of Motilal Oswal Midcap Fund Direct Growth is ₹123.18 as of 18 Dec 2026.
+The NAV of Motilal Oswal Midcap Fund Direct Growth is ₹120.70 as of 22 Dec 2026.
 
 ###
 

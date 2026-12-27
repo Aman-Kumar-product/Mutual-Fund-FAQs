@@ -10,46 +10,46 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 25 Dec 2023 | ₹454.26 |
-| 11 Jan 2024 | ₹463.44 |
-| 31 Jan 2024 | ₹476.49 |
-| 19 Feb 2024 | ₹485.49 |
-| 06 Mar 2024 | ₹489.43 |
-| 27 Mar 2024 | ₹484.08 |
-| 15 Apr 2024 | ₹489.26 |
-| 06 May 2024 | ₹496.35 |
-| 23 May 2024 | ₹517.45 |
-| 11 Jun 2024 | ₹520.10 |
-| 30 Jun 2024 | ₹531.75 |
-| 18 Jul 2024 | ₹538.18 |
-| 05 Aug 2024 | ₹535.13 |
-| 25 Aug 2024 | ₹548.57 |
-| 10 Sep 2024 | ₹544.95 |
-| 29 Sep 2024 | ₹553.79 |
-| 16 Oct 2024 | ₹546.88 |
-| 05 Nov 2024 | ₹544.23 |
-| 25 Nov 2024 | ₹538.04 |
-| 12 Dec 2024 | ₹549.90 |
+| 26 Dec 2023 | ₹455.32 |
+| 14 Jan 2024 | ₹467.01 |
+| 01 Feb 2024 | ₹479.23 |
+| 20 Feb 2024 | ₹481.62 |
+| 10 Mar 2024 | ₹487.36 |
+| 30 Mar 2024 | ₹484.13 |
+| 17 Apr 2024 | ₹487.68 |
+| 07 May 2024 | ₹499.64 |
+| 26 May 2024 | ₹517.47 |
+| 12 Jun 2024 | ₹522.37 |
+| 01 Jul 2024 | ₹531.41 |
+| 21 Jul 2024 | ₹540.17 |
+| 06 Aug 2024 | ₹541.16 |
+| 26 Aug 2024 | ₹549.92 |
+| 11 Sep 2024 | ₹549.36 |
+| 30 Sep 2024 | ₹553.75 |
+| 17 Oct 2024 | ₹548.19 |
+| 06 Nov 2024 | ₹542.19 |
+| 26 Nov 2024 | ₹540.00 |
+| 15 Dec 2024 | ₹549.80 |
 | 01 Jan 2025 | ₹543.03 |
-| 19 Jan 2025 | ₹530.52 |
+| 20 Jan 2025 | ₹525.69 |
 | 05 Feb 2025 | ₹526.87 |
-| 23 Feb 2025 | ₹511.48 |
+| 24 Feb 2025 | ₹510.70 |
 | 16 Mar 2025 | ₹510.59 |
-| 01 Apr 2025 | ₹528.78 |
+| 02 Apr 2025 | ₹529.15 |
 | 23 Apr 2025 | ₹543.20 |
-| 12 May 2025 | ₹545.92 |
+| 13 May 2025 | ₹548.95 |
 | 29 May 2025 | ₹555.87 |
-| 16 Jun 2025 | ₹557.20 |
+| 17 Jun 2025 | ₹556.61 |
 | 03 Jul 2025 | ₹566.01 |
-| 21 Jul 2025 | ₹561.83 |
+| 22 Jul 2025 | ₹563.68 |
 | 07 Aug 2025 | ₹550.69 |
-| 27 Aug 2025 | ₹550.91 |
+| 28 Aug 2025 | ₹549.67 |
 | 15 Sep 2025 | ₹564.19 |
-| 02 Oct 2025 | ₹562.70 |
+| 05 Oct 2025 | ₹564.38 |
 | 23 Oct 2025 | ₹572.88 |
-| 11 Nov 2025 | ₹578.10 |
+| 12 Nov 2025 | ₹578.06 |
 | 30 Nov 2025 | ₹579.50 |
-| 16 Dec 2025 | ₹573.36 |
+| 17 Dec 2025 | ₹573.17 |
 | 05 Jan 2026 | ₹582.54 |
 | 26 Jan 2026 | ₹565.34 |
 | 11 Feb 2026 | ₹578.61 |
@@ -468,7 +468,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +8.9% | +15.3% | +14.3% | +14.4% |
-| Category average (Hybrid Dynamic Asset Allocation) | +8.8% | +10.2% | +11.1% | +11.2% |
+| Category average (Hybrid Dynamic Asset Allocation) | +8.4% | +10.0% | +11.1% | +11.1% |
 | Rank (Hybrid Dynamic Asset Allocation) | 14 | 1 | -- | -- |
 
 ## Understand terms
@@ -829,13 +829,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Balanced Advantage Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Balanced Advantage Fund Direct Growth is 0.65% as of 25 Dec 2026...
+The Expense Ratio of HDFC Balanced Advantage Fund Direct Growth is 0.65% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Balanced Advantage Fund Direct Growth is ₹1,10,118.08Cr as of 25 Dec 2026.
+of HDFC Balanced Advantage Fund Direct Growth is ₹1,10,118.08Cr as of 27 Dec 2026.
 
 ###
 

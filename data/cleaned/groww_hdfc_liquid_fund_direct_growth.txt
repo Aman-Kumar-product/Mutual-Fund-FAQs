@@ -10,70 +10,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 24 Dec 2023 | ₹46.51 |
-| 12 Jan 2024 | ₹46.70 |
-| 30 Jan 2024 | ₹46.85 |
-| 18 Feb 2024 | ₹47.03 |
-| 07 Mar 2024 | ₹47.21 |
-| 26 Mar 2024 | ₹47.37 |
-| 13 Apr 2024 | ₹47.60 |
-| 02 May 2024 | ₹47.76 |
-| 21 May 2024 | ₹47.94 |
-| 08 Jun 2024 | ₹48.10 |
-| 27 Jun 2024 | ₹48.27 |
-| 15 Jul 2024 | ₹48.45 |
-| 03 Aug 2024 | ₹48.62 |
-| 21 Aug 2024 | ₹48.79 |
-| 09 Sep 2024 | ₹48.96 |
-| 28 Sep 2024 | ₹49.14 |
-| 16 Oct 2024 | ₹49.32 |
-| 04 Nov 2024 | ₹49.50 |
-| 22 Nov 2024 | ₹49.66 |
-| 11 Dec 2024 | ₹49.84 |
-| 30 Dec 2024 | ₹50.02 |
-| 17 Jan 2025 | ₹50.19 |
-| 05 Feb 2025 | ₹50.38 |
-| 23 Feb 2025 | ₹50.55 |
-| 14 Mar 2025 | ₹50.72 |
-| 01 Apr 2025 | ₹50.98 |
-| 20 Apr 2025 | ₹51.17 |
-| 09 May 2025 | ₹51.32 |
-| 27 May 2025 | ₹51.50 |
-| 15 Jun 2025 | ₹51.67 |
-| 03 Jul 2025 | ₹51.84 |
-| 22 Jul 2025 | ₹51.98 |
-| 09 Aug 2025 | ₹52.12 |
-| 28 Aug 2025 | ₹52.27 |
-| 16 Sep 2025 | ₹52.43 |
-| 04 Oct 2025 | ₹52.58 |
-| 23 Oct 2025 | ₹52.73 |
-| 10 Nov 2025 | ₹52.89 |
-| 29 Nov 2025 | ₹53.05 |
-| 17 Dec 2025 | ₹53.19 |
-| 05 Jan 2026 | ₹53.37 |
-| 24 Jan 2026 | ₹53.50 |
-| 11 Feb 2026 | ₹53.69 |
-| 02 Mar 2026 | ₹53.85 |
-| 20 Mar 2026 | ₹53.99 |
-| 08 Apr 2026 | ₹54.29 |
-| 27 Apr 2026 | ₹54.45 |
-| 15 May 2026 | ₹54.59 |
-| 03 Jun 2026 | ₹54.77 |
-| 21 Jun 2026 | ₹54.99 |
-| 10 Jul 2026 | ₹55.18 |
-| 28 Jul 2026 | ₹55.34 |
-| 16 Aug 2026 | ₹55.53 |
-| 04 Sep 2026 | ₹55.74 |
-| 22 Sep 2026 | ₹55.89 |
-| 11 Oct 2026 | ₹56.06 |
-| 29 Oct 2026 | ₹56.18 |
-| 17 Nov 2026 | ₹56.40 |
-| 05 Dec 2026 | ₹56.57 |
-| 24 Dec 2026 | ₹56.77 |
+| 26 Dec 2023 | ₹46.52 |
+| 14 Jan 2024 | ₹46.72 |
+| 01 Feb 2024 | ₹46.87 |
+| 20 Feb 2024 | ₹47.05 |
+| 09 Mar 2024 | ₹47.23 |
+| 28 Mar 2024 | ₹47.42 |
+| 15 Apr 2024 | ₹47.62 |
+| 04 May 2024 | ₹47.78 |
+| 23 May 2024 | ₹47.96 |
+| 10 Jun 2024 | ₹48.12 |
+| 29 Jun 2024 | ₹48.29 |
+| 17 Jul 2024 | ₹48.47 |
+| 05 Aug 2024 | ₹48.64 |
+| 23 Aug 2024 | ₹48.81 |
+| 11 Sep 2024 | ₹48.98 |
+| 30 Sep 2024 | ₹49.17 |
+| 18 Oct 2024 | ₹49.34 |
+| 06 Nov 2024 | ₹49.51 |
+| 24 Nov 2024 | ₹49.68 |
+| 13 Dec 2024 | ₹49.85 |
+| 01 Jan 2025 | ₹50.04 |
+| 19 Jan 2025 | ₹50.21 |
+| 07 Feb 2025 | ₹50.40 |
+| 25 Feb 2025 | ₹50.57 |
+| 16 Mar 2025 | ₹50.74 |
+| 03 Apr 2025 | ₹51.02 |
+| 22 Apr 2025 | ₹51.19 |
+| 11 May 2025 | ₹51.34 |
+| 29 May 2025 | ₹51.52 |
+| 17 Jun 2025 | ₹51.69 |
+| 05 Jul 2025 | ₹51.85 |
+| 24 Jul 2025 | ₹52.00 |
+| 11 Aug 2025 | ₹52.14 |
+| 30 Aug 2025 | ₹52.29 |
+| 18 Sep 2025 | ₹52.44 |
+| 06 Oct 2025 | ₹52.60 |
+| 25 Oct 2025 | ₹52.75 |
+| 12 Nov 2025 | ₹52.90 |
+| 01 Dec 2025 | ₹53.06 |
+| 19 Dec 2025 | ₹53.21 |
+| 07 Jan 2026 | ₹53.37 |
+| 26 Jan 2026 | ₹53.52 |
+| 13 Feb 2026 | ₹53.71 |
+| 04 Mar 2026 | ₹53.87 |
+| 22 Mar 2026 | ₹54.01 |
+| 10 Apr 2026 | ₹54.32 |
+| 29 Apr 2026 | ₹54.46 |
+| 17 May 2026 | ₹54.61 |
+| 05 Jun 2026 | ₹54.80 |
+| 23 Jun 2026 | ₹55.00 |
+| 12 Jul 2026 | ₹55.20 |
+| 30 Jul 2026 | ₹55.36 |
+| 18 Aug 2026 | ₹55.55 |
+| 06 Sep 2026 | ₹55.75 |
+| 24 Sep 2026 | ₹55.89 |
+| 13 Oct 2026 | ₹56.07 |
+| 31 Oct 2026 | ₹56.20 |
+| 19 Nov 2026 | ₹56.42 |
+| 07 Dec 2026 | ₹56.59 |
+| 26 Dec 2026 | ₹56.79 |
 
-NAV: 25 Dec '26
+NAV: 27 Dec '26
 
-₹5,676.86
+₹5,679.12
 
 Min. for SIP
 
@@ -441,7 +441,7 @@ Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, 
 
 HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290
 
-HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 25 Dec 2026 is ₹5,676.86.
+HDFC Liquid Direct Plan Growth is a Debt Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Swapnil Jangam is the Current Fund Manager of HDFC Liquid Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 27 Dec 2026 is ₹5,679.12.
 The HDFC Liquid Direct Plan Growth is rated Moderate risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
 
 ...Read more
@@ -521,13 +521,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Liquid Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Liquid Direct Plan Growth is 0.17% as of 25 Dec 2026...
+The Expense Ratio of HDFC Liquid Direct Plan Growth is 0.17% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Liquid Direct Plan Growth is ₹75,878.05Cr as of 25 Dec 2026.
+of HDFC Liquid Direct Plan Growth is ₹75,878.05Cr as of 27 Dec 2026.
 
 ###
 
@@ -544,7 +544,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Liquid Direct Plan Growth is ₹5,676.86 as of 25 Dec 2026.
+The NAV of HDFC Liquid Direct Plan Growth is ₹5,679.12 as of 27 Dec 2026.
 
 ###
 

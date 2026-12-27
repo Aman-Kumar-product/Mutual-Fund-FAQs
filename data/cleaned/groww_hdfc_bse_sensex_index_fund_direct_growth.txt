@@ -10,46 +10,46 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 25 Dec 2023 | ₹665.69 |
-| 11 Jan 2024 | ₹677.11 |
-| 31 Jan 2024 | ₹668.60 |
-| 19 Feb 2024 | ₹682.49 |
-| 06 Mar 2024 | ₹692.34 |
-| 27 Mar 2024 | ₹687.88 |
-| 15 Apr 2024 | ₹681.19 |
-| 06 May 2024 | ₹686.56 |
-| 23 May 2024 | ₹706.09 |
-| 11 Jun 2024 | ₹718.43 |
-| 30 Jun 2024 | ₹746.05 |
-| 18 Jul 2024 | ₹757.09 |
-| 05 Aug 2024 | ₹738.46 |
-| 25 Aug 2024 | ₹768.78 |
-| 10 Sep 2024 | ₹767.02 |
-| 29 Sep 2024 | ₹793.04 |
-| 16 Oct 2024 | ₹761.99 |
-| 05 Nov 2024 | ₹757.08 |
-| 25 Nov 2024 | ₹753.67 |
-| 12 Dec 2024 | ₹773.64 |
+| 26 Dec 2023 | ₹672.24 |
+| 14 Jan 2024 | ₹684.19 |
+| 01 Feb 2024 | ₹672.71 |
+| 20 Feb 2024 | ₹678.43 |
+| 10 Mar 2024 | ₹686.56 |
+| 30 Mar 2024 | ₹687.87 |
+| 17 Apr 2024 | ₹676.93 |
+| 07 May 2024 | ₹686.13 |
+| 26 May 2024 | ₹705.89 |
+| 12 Jun 2024 | ₹720.34 |
+| 01 Jul 2024 | ₹745.72 |
+| 21 Jul 2024 | ₹756.12 |
+| 06 Aug 2024 | ₹746.96 |
+| 26 Aug 2024 | ₹768.90 |
+| 11 Sep 2024 | ₹780.56 |
+| 30 Sep 2024 | ₹792.72 |
+| 17 Oct 2024 | ₹764.12 |
+| 06 Nov 2024 | ₹749.21 |
+| 26 Nov 2024 | ₹755.83 |
+| 15 Dec 2024 | ₹770.01 |
 | 01 Jan 2025 | ₹752.86 |
-| 19 Jan 2025 | ₹725.94 |
+| 20 Jan 2025 | ₹714.31 |
 | 05 Feb 2025 | ₹735.33 |
-| 23 Feb 2025 | ₹701.96 |
+| 24 Feb 2025 | ₹703.34 |
 | 16 Mar 2025 | ₹699.17 |
-| 01 Apr 2025 | ₹722.17 |
+| 02 Apr 2025 | ₹719.13 |
 | 23 Apr 2025 | ₹752.08 |
-| 12 May 2025 | ₹764.84 |
+| 13 May 2025 | ₹766.56 |
 | 29 May 2025 | ₹769.44 |
-| 16 Jun 2025 | ₹771.62 |
+| 17 Jun 2025 | ₹770.31 |
 | 03 Jul 2025 | ₹790.80 |
-| 21 Jul 2025 | ₹779.59 |
+| 22 Jul 2025 | ₹784.68 |
 | 07 Aug 2025 | ₹757.70 |
-| 27 Aug 2025 | ₹760.72 |
+| 28 Aug 2025 | ₹758.14 |
 | 15 Sep 2025 | ₹782.61 |
-| 02 Oct 2025 | ₹771.37 |
+| 05 Oct 2025 | ₹776.89 |
 | 23 Oct 2025 | ₹800.08 |
-| 11 Nov 2025 | ₹803.47 |
+| 12 Nov 2025 | ₹803.58 |
 | 30 Nov 2025 | ₹814.50 |
-| 16 Dec 2025 | ₹804.13 |
+| 17 Dec 2025 | ₹803.39 |
 | 05 Jan 2026 | ₹808.80 |
 | 26 Jan 2026 | ₹778.42 |
 | 11 Feb 2026 | ₹795.93 |
@@ -172,8 +172,8 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +5.8% | +8.6% | +13.2% | +11.9% |
-| Category average (Equity Large Cap) | +9.4% | +11.5% | +13.8% | +13.1% |
-| Rank (Equity Large Cap) | 77 | 62 | 26 | -- |
+| Category average (Equity Large Cap) | +8.9% | +11.0% | +13.8% | +13.0% |
+| Rank (Equity Large Cap) | 78 | 62 | 26 | -- |
 
 ## Understand terms
 
@@ -411,13 +411,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC BSE Sensex Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.18% as of 25 Dec 2026...
+The Expense Ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.18% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC BSE Sensex Index Fund Direct Growth is ₹9,352.43Cr as of 25 Dec 2026.
+of HDFC BSE Sensex Index Fund Direct Growth is ₹9,352.43Cr as of 27 Dec 2026.
 
 ###
 

@@ -10,46 +10,46 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 25 Dec 2023 | ₹1,613.59 |
-| 11 Jan 2024 | ₹1,656.42 |
-| 31 Jan 2024 | ₹1,674.62 |
-| 19 Feb 2024 | ₹1,732.94 |
-| 06 Mar 2024 | ₹1,754.20 |
-| 27 Mar 2024 | ₹1,740.43 |
-| 15 Apr 2024 | ₹1,747.00 |
-| 06 May 2024 | ₹1,774.72 |
-| 23 May 2024 | ₹1,861.23 |
-| 11 Jun 2024 | ₹1,906.43 |
-| 30 Jun 2024 | ₹1,967.11 |
-| 18 Jul 2024 | ₹2,001.12 |
-| 05 Aug 2024 | ₹1,957.23 |
-| 25 Aug 2024 | ₹2,034.06 |
-| 10 Sep 2024 | ₹2,061.89 |
-| 29 Sep 2024 | ₹2,121.39 |
-| 16 Oct 2024 | ₹2,062.95 |
-| 05 Nov 2024 | ₹2,073.63 |
-| 25 Nov 2024 | ₹2,051.08 |
-| 12 Dec 2024 | ₹2,087.13 |
+| 26 Dec 2023 | ₹1,624.61 |
+| 14 Jan 2024 | ₹1,670.67 |
+| 01 Feb 2024 | ₹1,679.14 |
+| 20 Feb 2024 | ₹1,722.00 |
+| 10 Mar 2024 | ₹1,751.15 |
+| 30 Mar 2024 | ₹1,740.46 |
+| 17 Apr 2024 | ₹1,736.38 |
+| 07 May 2024 | ₹1,779.74 |
+| 26 May 2024 | ₹1,861.92 |
+| 12 Jun 2024 | ₹1,910.20 |
+| 01 Jul 2024 | ₹1,963.92 |
+| 21 Jul 2024 | ₹2,002.13 |
+| 06 Aug 2024 | ₹1,979.19 |
+| 26 Aug 2024 | ₹2,040.49 |
+| 11 Sep 2024 | ₹2,091.32 |
+| 30 Sep 2024 | ₹2,123.99 |
+| 17 Oct 2024 | ₹2,079.04 |
+| 06 Nov 2024 | ₹2,059.25 |
+| 26 Nov 2024 | ₹2,054.98 |
+| 15 Dec 2024 | ₹2,086.55 |
 | 01 Jan 2025 | ₹2,060.71 |
-| 19 Jan 2025 | ₹1,981.50 |
+| 20 Jan 2025 | ₹1,956.59 |
 | 05 Feb 2025 | ₹1,998.87 |
-| 23 Feb 2025 | ₹1,933.47 |
+| 24 Feb 2025 | ₹1,932.86 |
 | 16 Mar 2025 | ₹1,923.86 |
-| 01 Apr 2025 | ₹2,007.96 |
+| 02 Apr 2025 | ₹2,007.05 |
 | 23 Apr 2025 | ₹2,095.69 |
-| 12 May 2025 | ₹2,106.86 |
+| 13 May 2025 | ₹2,113.49 |
 | 29 May 2025 | ₹2,125.73 |
-| 16 Jun 2025 | ₹2,136.24 |
+| 17 Jun 2025 | ₹2,134.72 |
 | 03 Jul 2025 | ₹2,177.90 |
-| 21 Jul 2025 | ₹2,168.04 |
+| 22 Jul 2025 | ₹2,179.83 |
 | 07 Aug 2025 | ₹2,126.96 |
-| 27 Aug 2025 | ₹2,158.21 |
+| 28 Aug 2025 | ₹2,155.55 |
 | 15 Sep 2025 | ₹2,229.83 |
-| 02 Oct 2025 | ₹2,218.20 |
+| 05 Oct 2025 | ₹2,228.74 |
 | 23 Oct 2025 | ₹2,263.41 |
-| 11 Nov 2025 | ₹2,261.80 |
+| 12 Nov 2025 | ₹2,264.62 |
 | 30 Nov 2025 | ₹2,282.65 |
-| 16 Dec 2025 | ₹2,246.48 |
+| 17 Dec 2025 | ₹2,245.05 |
 | 05 Jan 2026 | ₹2,303.31 |
 | 26 Jan 2026 | ₹2,233.22 |
 | 11 Feb 2026 | ₹2,292.82 |
@@ -235,8 +235,8 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +14.8% | +18.9% | +17.5% | +16.2% |
-| Category average (Equity Flexi Cap) | +10.6% | +12.5% | +14.9% | +14.4% |
-| Rank (Equity Flexi Cap) | 6 | 1 | 2 | -- |
+| Category average (Equity Flexi Cap) | +10.1% | +12.1% | +15.0% | +14.3% |
+| Rank (Equity Flexi Cap) | 7 | 1 | 3 | -- |
 
 ## Understand terms
 
@@ -495,13 +495,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Flexi Cap Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Flexi Cap Direct Plan Growth is 0.56% as of 25 Dec 2026...
+The Expense Ratio of HDFC Flexi Cap Direct Plan Growth is 0.56% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Flexi Cap Direct Plan Growth is ₹1,24,983.04Cr as of 25 Dec 2026.
+of HDFC Flexi Cap Direct Plan Growth is ₹1,24,983.04Cr as of 27 Dec 2026.
 
 ###
 

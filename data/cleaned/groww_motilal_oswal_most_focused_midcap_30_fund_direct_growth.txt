@@ -10,46 +10,46 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 25 Dec 2023 | ₹80.59 |
-| 11 Jan 2024 | ₹84.62 |
-| 31 Jan 2024 | ₹82.71 |
-| 19 Feb 2024 | ₹85.93 |
-| 06 Mar 2024 | ₹87.22 |
-| 27 Mar 2024 | ₹89.54 |
-| 15 Apr 2024 | ₹90.48 |
-| 06 May 2024 | ₹91.92 |
-| 23 May 2024 | ₹96.83 |
-| 11 Jun 2024 | ₹101.43 |
-| 30 Jun 2024 | ₹108.94 |
-| 18 Jul 2024 | ₹109.35 |
-| 05 Aug 2024 | ₹109.08 |
-| 25 Aug 2024 | ₹115.51 |
-| 10 Sep 2024 | ₹118.70 |
-| 29 Sep 2024 | ₹122.24 |
-| 16 Oct 2024 | ₹122.66 |
-| 05 Nov 2024 | ₹121.63 |
-| 25 Nov 2024 | ₹120.94 |
-| 12 Dec 2024 | ₹129.71 |
+| 26 Dec 2023 | ₹80.90 |
+| 14 Jan 2024 | ₹84.85 |
+| 01 Feb 2024 | ₹83.06 |
+| 20 Feb 2024 | ₹85.83 |
+| 10 Mar 2024 | ₹87.50 |
+| 30 Mar 2024 | ₹89.54 |
+| 17 Apr 2024 | ₹91.72 |
+| 07 May 2024 | ₹92.49 |
+| 26 May 2024 | ₹97.36 |
+| 12 Jun 2024 | ₹102.35 |
+| 01 Jul 2024 | ₹108.36 |
+| 21 Jul 2024 | ₹110.24 |
+| 06 Aug 2024 | ₹111.84 |
+| 26 Aug 2024 | ₹115.55 |
+| 11 Sep 2024 | ₹120.39 |
+| 30 Sep 2024 | ₹123.56 |
+| 17 Oct 2024 | ₹122.29 |
+| 06 Nov 2024 | ₹120.99 |
+| 26 Nov 2024 | ₹121.93 |
+| 15 Dec 2024 | ₹130.66 |
 | 01 Jan 2025 | ₹129.99 |
-| 19 Jan 2025 | ₹115.59 |
+| 20 Jan 2025 | ₹110.74 |
 | 05 Feb 2025 | ₹110.25 |
-| 23 Feb 2025 | ₹104.54 |
+| 24 Feb 2025 | ₹104.19 |
 | 16 Mar 2025 | ₹101.64 |
-| 01 Apr 2025 | ₹106.10 |
+| 02 Apr 2025 | ₹104.20 |
 | 23 Apr 2025 | ₹107.19 |
-| 12 May 2025 | ₹112.59 |
+| 13 May 2025 | ₹113.11 |
 | 29 May 2025 | ₹114.07 |
-| 16 Jun 2025 | ₹115.35 |
+| 17 Jun 2025 | ₹115.29 |
 | 03 Jul 2025 | ₹118.77 |
-| 21 Jul 2025 | ₹118.66 |
+| 22 Jul 2025 | ₹119.07 |
 | 07 Aug 2025 | ₹113.96 |
-| 27 Aug 2025 | ₹117.51 |
+| 28 Aug 2025 | ₹116.93 |
 | 15 Sep 2025 | ₹121.49 |
-| 02 Oct 2025 | ₹115.84 |
+| 05 Oct 2025 | ₹117.86 |
 | 23 Oct 2025 | ₹119.00 |
-| 11 Nov 2025 | ₹118.96 |
+| 12 Nov 2025 | ₹118.42 |
 | 30 Nov 2025 | ₹118.91 |
-| 16 Dec 2025 | ₹114.07 |
+| 17 Dec 2025 | ₹114.13 |
 | 05 Jan 2026 | ₹113.98 |
 | 26 Jan 2026 | ₹105.34 |
 | 11 Feb 2026 | ₹108.68 |
@@ -172,7 +172,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +14.2% | +19.6% | +18.7% | +21.4% |
-| Category average (Equity Mid Cap) | +12.6% | +15.9% | +17.4% | +18.4% |
+| Category average (Equity Mid Cap) | +12.0% | +15.5% | +17.5% | +18.2% |
 | Rank (Equity Mid Cap) | 10 | 3 | 5 | -- |
 
 ## Understand terms
@@ -559,13 +559,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Motilal Oswal Midcap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.67% as of 25 Dec 2026...
+The Expense Ratio of Motilal Oswal Midcap Fund Direct Growth is 0.67% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Motilal Oswal Midcap Fund Direct Growth is ₹44,187.49Cr as of 25 Dec 2026.
+of Motilal Oswal Midcap Fund Direct Growth is ₹44,187.49Cr as of 27 Dec 2026.
 
 ###
 

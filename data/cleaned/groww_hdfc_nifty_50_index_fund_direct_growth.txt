@@ -10,46 +10,46 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 25 Dec 2023 | ₹204.50 |
-| 11 Jan 2024 | ₹208.80 |
-| 31 Jan 2024 | ₹206.98 |
-| 19 Feb 2024 | ₹212.00 |
-| 06 Mar 2024 | ₹214.81 |
-| 27 Mar 2024 | ₹213.20 |
-| 15 Apr 2024 | ₹211.45 |
-| 06 May 2024 | ₹212.93 |
-| 23 May 2024 | ₹219.66 |
-| 11 Jun 2024 | ₹223.52 |
-| 30 Jun 2024 | ₹231.53 |
-| 18 Jul 2024 | ₹235.33 |
-| 05 Aug 2024 | ₹230.29 |
-| 25 Aug 2024 | ₹240.43 |
-| 10 Sep 2024 | ₹239.51 |
-| 29 Sep 2024 | ₹248.05 |
-| 16 Oct 2024 | ₹237.83 |
-| 05 Nov 2024 | ₹235.55 |
-| 25 Nov 2024 | ₹232.81 |
-| 12 Dec 2024 | ₹238.30 |
+| 26 Dec 2023 | ₹206.54 |
+| 14 Jan 2024 | ₹210.73 |
+| 01 Feb 2024 | ₹208.47 |
+| 20 Feb 2024 | ₹210.64 |
+| 10 Mar 2024 | ₹213.27 |
+| 30 Mar 2024 | ₹213.20 |
+| 17 Apr 2024 | ₹210.00 |
+| 07 May 2024 | ₹212.93 |
+| 26 May 2024 | ₹219.42 |
+| 12 Jun 2024 | ₹224.24 |
+| 01 Jul 2024 | ₹231.35 |
+| 21 Jul 2024 | ₹235.12 |
+| 06 Aug 2024 | ₹233.30 |
+| 26 Aug 2024 | ₹240.50 |
+| 11 Sep 2024 | ₹244.03 |
+| 30 Sep 2024 | ₹247.91 |
+| 17 Oct 2024 | ₹238.85 |
+| 06 Nov 2024 | ₹232.83 |
+| 26 Nov 2024 | ₹233.58 |
+| 15 Dec 2024 | ₹237.33 |
 | 01 Jan 2025 | ₹232.69 |
-| 19 Jan 2025 | ₹224.76 |
+| 20 Jan 2025 | ₹221.67 |
 | 05 Feb 2025 | ₹227.32 |
-| 23 Feb 2025 | ₹217.40 |
+| 24 Feb 2025 | ₹217.34 |
 | 16 Mar 2025 | ₹216.95 |
-| 01 Apr 2025 | ₹224.85 |
+| 02 Apr 2025 | ₹224.06 |
 | 23 Apr 2025 | ₹233.62 |
-| 12 May 2025 | ₹236.84 |
+| 13 May 2025 | ₹237.70 |
 | 29 May 2025 | ₹238.97 |
-| 16 Jun 2025 | ₹240.14 |
+| 17 Jun 2025 | ₹239.74 |
 | 03 Jul 2025 | ₹246.46 |
-| 21 Jul 2025 | ₹242.77 |
+| 22 Jul 2025 | ₹244.30 |
 | 07 Aug 2025 | ₹236.25 |
-| 27 Aug 2025 | ₹237.86 |
+| 28 Aug 2025 | ₹237.14 |
 | 15 Sep 2025 | ₹245.04 |
-| 02 Oct 2025 | ₹241.65 |
+| 05 Oct 2025 | ₹243.43 |
 | 23 Oct 2025 | ₹250.44 |
-| 11 Nov 2025 | ₹251.49 |
+| 12 Nov 2025 | ₹251.52 |
 | 30 Nov 2025 | ₹254.37 |
-| 16 Dec 2025 | ₹250.88 |
+| 17 Dec 2025 | ₹250.85 |
 | 05 Jan 2026 | ₹254.34 |
 | 26 Jan 2026 | ₹244.72 |
 | 11 Feb 2026 | ₹250.93 |
@@ -192,8 +192,8 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +6.7% | +9.2% | +13.2% | +11.9% |
-| Category average (Equity Large Cap) | +9.4% | +11.5% | +13.8% | +13.1% |
-| Rank (Equity Large Cap) | 70 | 53 | 22 | -- |
+| Category average (Equity Large Cap) | +8.9% | +11.0% | +13.8% | +13.0% |
+| Rank (Equity Large Cap) | 71 | 53 | 22 | -- |
 
 ## Understand terms
 
@@ -435,13 +435,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC NIFTY 50 Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC NIFTY 50 Index Fund Direct Growth is 0.22% as of 25 Dec 2026...
+The Expense Ratio of HDFC NIFTY 50 Index Fund Direct Growth is 0.22% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC NIFTY 50 Index Fund Direct Growth is ₹25,666.97Cr as of 25 Dec 2026.
+of HDFC NIFTY 50 Index Fund Direct Growth is ₹25,666.97Cr as of 27 Dec 2026.
 
 ###
 

@@ -10,46 +10,46 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 25 Dec 2023 | ₹151.74 |
-| 11 Jan 2024 | ₹156.32 |
-| 31 Jan 2024 | ₹158.62 |
-| 19 Feb 2024 | ₹159.20 |
-| 06 Mar 2024 | ₹157.88 |
-| 27 Mar 2024 | ₹156.69 |
-| 15 Apr 2024 | ₹162.11 |
-| 06 May 2024 | ₹167.34 |
-| 23 May 2024 | ₹176.66 |
-| 11 Jun 2024 | ₹183.58 |
-| 30 Jun 2024 | ₹191.93 |
-| 18 Jul 2024 | ₹190.80 |
-| 05 Aug 2024 | ₹189.91 |
-| 25 Aug 2024 | ₹199.56 |
-| 10 Sep 2024 | ₹200.11 |
-| 29 Sep 2024 | ₹202.86 |
-| 16 Oct 2024 | ₹201.49 |
-| 05 Nov 2024 | ₹199.94 |
-| 25 Nov 2024 | ₹192.88 |
-| 12 Dec 2024 | ₹201.92 |
+| 26 Dec 2023 | ₹152.47 |
+| 14 Jan 2024 | ₹156.94 |
+| 01 Feb 2024 | ₹159.19 |
+| 20 Feb 2024 | ₹158.11 |
+| 10 Mar 2024 | ₹155.88 |
+| 30 Mar 2024 | ₹156.68 |
+| 17 Apr 2024 | ₹162.28 |
+| 07 May 2024 | ₹168.41 |
+| 26 May 2024 | ₹176.20 |
+| 12 Jun 2024 | ₹185.07 |
+| 01 Jul 2024 | ₹192.19 |
+| 21 Jul 2024 | ₹192.16 |
+| 06 Aug 2024 | ₹193.92 |
+| 26 Aug 2024 | ₹200.77 |
+| 11 Sep 2024 | ₹201.82 |
+| 30 Sep 2024 | ₹203.79 |
+| 17 Oct 2024 | ₹201.66 |
+| 06 Nov 2024 | ₹198.86 |
+| 26 Nov 2024 | ₹194.89 |
+| 15 Dec 2024 | ₹202.95 |
 | 01 Jan 2025 | ₹197.45 |
-| 19 Jan 2025 | ₹185.74 |
+| 20 Jan 2025 | ₹182.33 |
 | 05 Feb 2025 | ₹177.45 |
-| 23 Feb 2025 | ₹162.22 |
+| 24 Feb 2025 | ₹161.40 |
 | 16 Mar 2025 | ₹159.01 |
-| 01 Apr 2025 | ₹168.76 |
+| 02 Apr 2025 | ₹169.78 |
 | 23 Apr 2025 | ₹177.22 |
-| 12 May 2025 | ₹177.25 |
+| 13 May 2025 | ₹179.39 |
 | 29 May 2025 | ₹185.63 |
-| 16 Jun 2025 | ₹188.14 |
+| 17 Jun 2025 | ₹187.85 |
 | 03 Jul 2025 | ₹194.35 |
-| 21 Jul 2025 | ₹195.08 |
+| 22 Jul 2025 | ₹195.26 |
 | 07 Aug 2025 | ₹184.60 |
-| 27 Aug 2025 | ₹184.95 |
+| 28 Aug 2025 | ₹184.38 |
 | 15 Sep 2025 | ₹192.49 |
-| 02 Oct 2025 | ₹189.02 |
+| 05 Oct 2025 | ₹189.29 |
 | 23 Oct 2025 | ₹191.34 |
-| 11 Nov 2025 | ₹191.23 |
+| 12 Nov 2025 | ₹190.87 |
 | 30 Nov 2025 | ₹189.26 |
-| 16 Dec 2025 | ₹184.30 |
+| 17 Dec 2025 | ₹183.58 |
 | 05 Jan 2026 | ₹187.65 |
 | 26 Jan 2026 | ₹174.82 |
 | 11 Feb 2026 | ₹185.15 |
@@ -401,7 +401,7 @@ The total return of a mutual fund over a given period.
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
 | Fund returns | +10.6% | +17.5% | +21.3% | +23.3% |
-| Category average (Equity Small Cap) | +12.2% | +16.1% | +18.6% | +20.1% |
+| Category average (Equity Small Cap) | +11.8% | +15.8% | +18.8% | +19.9% |
 | Rank (Equity Small Cap) | 19 | 7 | 1 | -- |
 
 ## Understand terms
@@ -694,13 +694,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Nippon India Small Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.52% as of 25 Dec 2026...
+The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.52% as of 27 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 25 Dec 2026.
+of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 27 Dec 2026.
 
 ###
 

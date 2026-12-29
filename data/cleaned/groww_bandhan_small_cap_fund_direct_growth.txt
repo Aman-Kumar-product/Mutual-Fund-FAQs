@@ -1,8 +1,8 @@
-+1012345678970123456789.3012345678960123456789%
++1012345678970123456789.0012345678900123456789%
 
 3Y annualised
 
--0.35% 1D
+-0.16% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -10,70 +10,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 26 Dec 2023 | ₹34.69 |
-| 14 Jan 2024 | ₹36.49 |
-| 01 Feb 2024 | ₹38.09 |
-| 20 Feb 2024 | ₹37.84 |
-| 11 Mar 2024 | ₹36.24 |
-| 30 Mar 2024 | ₹36.78 |
-| 18 Apr 2024 | ₹38.73 |
-| 08 May 2024 | ₹38.86 |
-| 27 May 2024 | ₹40.66 |
-| 13 Jun 2024 | ₹43.32 |
-| 02 Jul 2024 | ₹45.43 |
-| 21 Jul 2024 | ₹45.72 |
-| 07 Aug 2024 | ₹46.95 |
-| 27 Aug 2024 | ₹50.60 |
-| 11 Sep 2024 | ₹51.63 |
-| 30 Sep 2024 | ₹52.53 |
-| 20 Oct 2024 | ₹51.08 |
-| 07 Nov 2024 | ₹50.28 |
-| 27 Nov 2024 | ₹50.52 |
-| 15 Dec 2024 | ₹52.68 |
-| 02 Jan 2025 | ₹51.65 |
-| 20 Jan 2025 | ₹47.46 |
-| 06 Feb 2025 | ₹46.76 |
-| 26 Feb 2025 | ₹42.04 |
-| 17 Mar 2025 | ₹42.98 |
-| 03 Apr 2025 | ₹43.67 |
-| 27 Apr 2025 | ₹46.01 |
-| 14 May 2025 | ₹47.59 |
-| 01 Jun 2025 | ₹49.78 |
-| 18 Jun 2025 | ₹49.64 |
-| 06 Jul 2025 | ₹51.38 |
-| 23 Jul 2025 | ₹52.18 |
-| 11 Aug 2025 | ₹49.74 |
-| 30 Aug 2025 | ₹49.23 |
-| 16 Sep 2025 | ₹52.29 |
-| 06 Oct 2025 | ₹50.99 |
-| 26 Oct 2025 | ₹52.62 |
-| 13 Nov 2025 | ₹52.27 |
-| 01 Dec 2025 | ₹51.53 |
-| 17 Dec 2025 | ₹50.12 |
-| 06 Jan 2026 | ₹51.96 |
-| 27 Jan 2026 | ₹48.66 |
-| 11 Feb 2026 | ₹51.00 |
-| 01 Mar 2026 | ₹48.13 |
-| 19 Mar 2026 | ₹46.48 |
-| 09 Apr 2026 | ₹49.49 |
-| 28 Apr 2026 | ₹52.50 |
-| 18 May 2026 | ₹52.32 |
-| 04 Jun 2026 | ₹52.80 |
-| 22 Jun 2026 | ₹54.50 |
-| 12 Jul 2026 | ₹56.07 |
-| 29 Jul 2026 | ₹55.66 |
-| 16 Aug 2026 | ₹56.70 |
-| 02 Sep 2026 | ₹57.36 |
-| 22 Sep 2026 | ₹58.12 |
-| 11 Oct 2026 | ₹56.15 |
-| 29 Oct 2026 | ₹53.23 |
-| 17 Nov 2026 | ₹56.26 |
-| 06 Dec 2026 | ₹57.11 |
-| 23 Dec 2026 | ₹55.87 |
+| 28 Dec 2023 | ₹35.01 |
+| 16 Jan 2024 | ₹36.08 |
+| 05 Feb 2024 | ₹38.50 |
+| 22 Feb 2024 | ₹38.17 |
+| 13 Mar 2024 | ₹35.49 |
+| 01 Apr 2024 | ₹37.98 |
+| 22 Apr 2024 | ₹39.50 |
+| 12 May 2024 | ₹39.15 |
+| 29 May 2024 | ₹40.22 |
+| 18 Jun 2024 | ₹43.44 |
+| 04 Jul 2024 | ₹45.88 |
+| 23 Jul 2024 | ₹46.41 |
+| 11 Aug 2024 | ₹47.56 |
+| 29 Aug 2024 | ₹50.84 |
+| 15 Sep 2024 | ₹52.29 |
+| 03 Oct 2024 | ₹51.21 |
+| 22 Oct 2024 | ₹49.87 |
+| 10 Nov 2024 | ₹49.88 |
+| 29 Nov 2024 | ₹50.87 |
+| 17 Dec 2024 | ₹52.16 |
+| 05 Jan 2025 | ₹50.02 |
+| 22 Jan 2025 | ₹47.15 |
+| 10 Feb 2025 | ₹44.30 |
+| 27 Feb 2025 | ₹41.24 |
+| 19 Mar 2025 | ₹44.13 |
+| 07 Apr 2025 | ₹42.85 |
+| 28 Apr 2025 | ₹45.99 |
+| 18 May 2025 | ₹48.52 |
+| 03 Jun 2025 | ₹49.88 |
+| 19 Jun 2025 | ₹49.94 |
+| 08 Jul 2025 | ₹51.48 |
+| 24 Jul 2025 | ₹51.54 |
+| 12 Aug 2025 | ₹49.90 |
+| 01 Sep 2025 | ₹50.09 |
+| 17 Sep 2025 | ₹52.32 |
+| 07 Oct 2025 | ₹50.79 |
+| 28 Oct 2025 | ₹52.99 |
+| 16 Nov 2025 | ₹52.65 |
+| 02 Dec 2025 | ₹51.14 |
+| 21 Dec 2025 | ₹51.08 |
+| 07 Jan 2026 | ₹51.07 |
+| 28 Jan 2026 | ₹48.52 |
+| 15 Feb 2026 | ₹50.19 |
+| 03 Mar 2026 | ₹47.16 |
+| 22 Mar 2026 | ₹44.86 |
+| 12 Apr 2026 | ₹49.29 |
+| 29 Apr 2026 | ₹52.16 |
+| 19 May 2026 | ₹52.46 |
+| 07 Jun 2026 | ₹51.94 |
+| 23 Jun 2026 | ₹54.85 |
+| 13 Jul 2026 | ₹55.56 |
+| 30 Jul 2026 | ₹55.84 |
+| 17 Aug 2026 | ₹56.63 |
+| 03 Sep 2026 | ₹57.72 |
+| 23 Sep 2026 | ₹57.58 |
+| 12 Oct 2026 | ₹56.45 |
+| 30 Oct 2026 | ₹53.23 |
+| 18 Nov 2026 | ₹56.65 |
+| 07 Dec 2026 | ₹57.18 |
+| 27 Dec 2026 | ₹55.78 |
 
-NAV: 24 Dec '26
+NAV: 28 Dec '26
 
-₹55.87
+₹55.78
 
 Min. for SIP
 
@@ -101,10 +101,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 6 months | ₹600 | ₹600 | | +0.00% |
-| 1 year | ₹1,200 | ₹1,265 | | +5.42% |
-| 3 years | ₹3,600 | ₹4,185 | | +16.25% |
-| 5 years | ₹6,000 | ₹9,798 | | +63.30% |
+| 6 months | ₹600 | ₹599 | | -0.17% |
+| 1 year | ₹1,200 | ₹1,262 | | +5.17% |
+| 3 years | ₹3,600 | ₹4,175 | | +15.97% |
+| 5 years | ₹6,000 | ₹9,761 | | +62.68% |
 
 ## Holdings (271)
 
@@ -410,7 +410,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 1Y | 3Y | 5Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +9.4% | +17.4% | +19.9% | +28.6% |
+| Fund returns | +9.5% | +17.0% | +19.5% | +28.6% |
 | Category average (Equity Small Cap) | +12.5% | +11.8% | +15.8% | +19.9% |
 | Rank (Equity Small Cap) | 28 | 3 | 3 | -- |
 
@@ -456,11 +456,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Small Cap Fund Direct Growth to compare | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +26.92% | +20.76% | 19,297.84 |
-| Select ITI Small Cap Fund Direct Growth to compare | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +24.82% | +18.87% | 3,936.31 |
-| Select Bandhan Small Cap Fund Direct Growth to compare | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +9.45% | +17.36% | 38,707.51 |
-| Select Quant Small Cap Fund Direct Plan Growth to compare | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +11.98% | +11.31% | 35,265.52 |
-| Select Nippon India Small Cap Fund Direct Growth to compare | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +9.65% | +10.61% | 82,507.19 |
+| Select Invesco India Small Cap Fund Direct Growth to compare | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +27.38% | +20.62% | 19,297.84 |
+| Select ITI Small Cap Fund Direct Growth to compare | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +24.54% | +18.51% | 3,936.31 |
+| Select Bandhan Small Cap Fund Direct Growth to compare | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +9.48% | +17.00% | 38,707.51 |
+| Select Quant Small Cap Fund Direct Plan Growth to compare | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +11.76% | +10.59% | 35,265.52 |
+| Select Nippon India Small Cap Fund Direct Growth to compare | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +9.69% | +10.33% | 82,507.19 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/bandhan-small-cap-fund-direct-growth) | | | | |
@@ -581,7 +581,7 @@ Prior to joining Bandhan Mutual Fund, he was associated with Canara HSBC Life In
 
 Bandhan Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Bandhan Mutual Fund. This scheme was made available to investors on 19 Dec 1999. Manish Gunwani is the Current Fund Manager of Bandhan Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(A
 
-Bandhan Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Bandhan Mutual Fund. This scheme was made available to investors on 19 Dec 1999. Manish Gunwani is the Current Fund Manager of Bandhan Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹2,26,107 Cr and the Latest NAV as of 24 Dec 2026 is ₹55.87.
+Bandhan Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Bandhan Mutual Fund. This scheme was made available to investors on 19 Dec 1999. Manish Gunwani is the Current Fund Manager of Bandhan Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹2,26,107 Cr and the Latest NAV as of 28 Dec 2026 is ₹55.78.
 The Bandhan Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹1,000. Exit load of 1%, if redeemed within 1 year.
 
 ...Read more
@@ -659,7 +659,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The Bandhan Small Cap Fund Direct Growth has been there from 25 Feb 2020 and the average annual returns provided by this fund is 28.63% since its inception.
+The Bandhan Small Cap Fund Direct Growth has been there from 25 Feb 2020 and the average annual returns provided by this fund is 28.55% since its inception.
 
 ###
 
@@ -667,13 +667,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Bandhan Small Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Bandhan Small Cap Fund Direct Growth is 0.43% as of 27 Dec 2026...
+The Expense Ratio of Bandhan Small Cap Fund Direct Growth is 0.43% as of 29 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Bandhan Small Cap Fund Direct Growth is ₹38,707.51Cr as of 27 Dec 2026.
+of Bandhan Small Cap Fund Direct Growth is ₹38,707.51Cr as of 29 Dec 2026.
 
 ###
 
@@ -690,7 +690,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of Bandhan Small Cap Fund Direct Growth is ₹55.87 as of 24 Dec 2026.
+The NAV of Bandhan Small Cap Fund Direct Growth is ₹55.78 as of 28 Dec 2026.
 
 ###
 

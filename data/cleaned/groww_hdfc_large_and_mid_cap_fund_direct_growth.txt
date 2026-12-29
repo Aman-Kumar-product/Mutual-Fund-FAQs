@@ -2,7 +2,7 @@
 
 3Y annualised
 
--0.82% 1D
++0.29% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -10,70 +10,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 26 Dec 2023 | ₹283.74 |
-| 14 Jan 2024 | ₹294.43 |
-| 01 Feb 2024 | ₹296.55 |
-| 20 Feb 2024 | ₹299.13 |
-| 10 Mar 2024 | ₹301.42 |
-| 30 Mar 2024 | ₹299.38 |
-| 17 Apr 2024 | ₹303.02 |
-| 07 May 2024 | ₹310.80 |
-| 26 May 2024 | ₹323.59 |
-| 12 Jun 2024 | ₹335.49 |
-| 01 Jul 2024 | ₹342.86 |
-| 21 Jul 2024 | ₹347.85 |
-| 06 Aug 2024 | ₹347.13 |
-| 26 Aug 2024 | ₹359.17 |
-| 11 Sep 2024 | ₹365.51 |
-| 30 Sep 2024 | ₹369.27 |
-| 17 Oct 2024 | ₹358.71 |
-| 06 Nov 2024 | ₹348.00 |
-| 26 Nov 2024 | ₹345.58 |
-| 15 Dec 2024 | ₹356.30 |
-| 01 Jan 2025 | ₹351.23 |
-| 20 Jan 2025 | ₹327.84 |
-| 05 Feb 2025 | ₹330.60 |
-| 24 Feb 2025 | ₹309.93 |
-| 16 Mar 2025 | ₹307.35 |
-| 02 Apr 2025 | ₹324.41 |
-| 23 Apr 2025 | ₹339.02 |
-| 13 May 2025 | ₹342.81 |
-| 29 May 2025 | ₹347.34 |
-| 17 Jun 2025 | ₹352.85 |
-| 03 Jul 2025 | ₹363.84 |
-| 22 Jul 2025 | ₹362.97 |
-| 07 Aug 2025 | ₹347.21 |
-| 28 Aug 2025 | ₹348.02 |
-| 15 Sep 2025 | ₹362.84 |
-| 05 Oct 2025 | ₹361.16 |
-| 23 Oct 2025 | ₹367.05 |
-| 12 Nov 2025 | ₹369.89 |
-| 30 Nov 2025 | ₹370.05 |
-| 17 Dec 2025 | ₹362.45 |
-| 05 Jan 2026 | ₹372.27 |
-| 26 Jan 2026 | ₹352.71 |
-| 11 Feb 2026 | ₹367.14 |
-| 03 Mar 2026 | ₹347.44 |
-| 19 Mar 2026 | ₹328.89 |
-| 09 Apr 2026 | ₹345.63 |
-| 28 Apr 2026 | ₹353.62 |
-| 18 May 2026 | ₹350.70 |
-| 04 Jun 2026 | ₹349.84 |
-| 23 Jun 2026 | ₹363.35 |
-| 12 Jul 2026 | ₹368.73 |
-| 29 Jul 2026 | ₹369.50 |
-| 16 Aug 2026 | ₹374.31 |
-| 02 Sep 2026 | ₹370.19 |
-| 21 Sep 2026 | ₹363.32 |
-| 11 Oct 2026 | ₹347.08 |
-| 28 Oct 2026 | ₹346.34 |
-| 17 Nov 2026 | ₹369.24 |
-| 06 Dec 2026 | ₹379.39 |
-| 23 Dec 2026 | ₹373.46 |
+| 28 Dec 2023 | ₹286.27 |
+| 15 Jan 2024 | ₹293.35 |
+| 05 Feb 2024 | ₹299.10 |
+| 21 Feb 2024 | ₹300.93 |
+| 12 Mar 2024 | ₹290.18 |
+| 31 Mar 2024 | ₹303.26 |
+| 21 Apr 2024 | ₹306.14 |
+| 08 May 2024 | ₹305.38 |
+| 28 May 2024 | ₹320.33 |
+| 13 Jun 2024 | ₹337.98 |
+| 03 Jul 2024 | ₹346.81 |
+| 22 Jul 2024 | ₹346.51 |
+| 08 Aug 2024 | ₹348.63 |
+| 27 Aug 2024 | ₹359.88 |
+| 15 Sep 2024 | ₹366.18 |
+| 02 Oct 2024 | ₹361.60 |
+| 21 Oct 2024 | ₹346.93 |
+| 07 Nov 2024 | ₹345.66 |
+| 28 Nov 2024 | ₹346.50 |
+| 16 Dec 2024 | ₹352.78 |
+| 05 Jan 2025 | ₹342.75 |
+| 21 Jan 2025 | ₹326.63 |
+| 09 Feb 2025 | ₹325.34 |
+| 26 Feb 2025 | ₹308.55 |
+| 18 Mar 2025 | ₹317.37 |
+| 03 Apr 2025 | ₹316.72 |
+| 27 Apr 2025 | ₹336.50 |
+| 14 May 2025 | ₹346.58 |
+| 02 Jun 2025 | ₹346.80 |
+| 18 Jun 2025 | ₹349.56 |
+| 07 Jul 2025 | ₹363.60 |
+| 23 Jul 2025 | ₹361.01 |
+| 11 Aug 2025 | ₹349.72 |
+| 31 Aug 2025 | ₹352.24 |
+| 17 Sep 2025 | ₹365.49 |
+| 06 Oct 2025 | ₹361.68 |
+| 27 Oct 2025 | ₹369.50 |
+| 13 Nov 2025 | ₹369.60 |
+| 02 Dec 2025 | ₹367.02 |
+| 18 Dec 2025 | ₹365.63 |
+| 07 Jan 2026 | ₹366.96 |
+| 27 Jan 2026 | ₹357.00 |
+| 15 Feb 2026 | ₹364.30 |
+| 04 Mar 2026 | ₹351.67 |
+| 23 Mar 2026 | ₹324.53 |
+| 12 Apr 2026 | ₹343.02 |
+| 03 May 2026 | ₹352.85 |
+| 19 May 2026 | ₹350.99 |
+| 08 Jun 2026 | ₹349.43 |
+| 24 Jun 2026 | ₹362.81 |
+| 14 Jul 2026 | ₹367.59 |
+| 30 Jul 2026 | ₹371.15 |
+| 18 Aug 2026 | ₹371.66 |
+| 03 Sep 2026 | ₹369.97 |
+| 23 Sep 2026 | ₹359.04 |
+| 12 Oct 2026 | ₹350.98 |
+| 01 Nov 2026 | ₹348.77 |
+| 18 Nov 2026 | ₹373.22 |
+| 08 Dec 2026 | ₹381.82 |
+| 27 Dec 2026 | ₹374.56 |
 
-NAV: 24 Dec '26
+NAV: 28 Dec '26
 
-₹373.46
+₹374.56
 
 Min. for SIP
 
@@ -434,10 +434,10 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Large & Mid Cap Fund Direct Growth to compare | [Invesco India Large & Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-large-mid-cap-fund-direct-growth) | +21.11% | +22.02% | 14,965.10 |
-| Select Motilal Oswal Large and Midcap Fund Direct Growth to compare | [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth) | +11.05% | +17.59% | 21,572.88 |
-| Select Bandhan Large & Mid Cap Fund Direct Growth to compare | [Bandhan Large & Mid Cap Fund Direct Growth](/mutual-funds/bandhan-large-mid-cap-fund-direct-growth) | +3.18% | +14.20% | 23,460.20 |
-| Select ICICI Prudential Large & Mid Cap Fund Direct Plan Growth to compare | [ICICI Prudential Large & Mid Cap Fund Direct Plan Growth](/mutual-funds/icici-prudential-top-100-fund-direct-growth) | -4.73% | +10.53% | 33,114.17 |
+| Select Invesco India Large & Mid Cap Fund Direct Growth to compare | [Invesco India Large & Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-large-mid-cap-fund-direct-growth) | +22.15% | +21.80% | 14,965.10 |
+| Select Motilal Oswal Large and Midcap Fund Direct Growth to compare | [Motilal Oswal Large and Midcap Fund Direct Growth](/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth) | +11.41% | +17.43% | 21,572.88 |
+| Select Bandhan Large & Mid Cap Fund Direct Growth to compare | [Bandhan Large & Mid Cap Fund Direct Growth](/mutual-funds/bandhan-large-mid-cap-fund-direct-growth) | +3.81% | +13.70% | 23,460.20 |
+| Select ICICI Prudential Large & Mid Cap Fund Direct Plan Growth to compare | [ICICI Prudential Large & Mid Cap Fund Direct Plan Growth](/mutual-funds/icici-prudential-top-100-fund-direct-growth) | -4.42% | +9.85% | 33,114.17 |
 | Select SBI Large & Midcap Fund Direct Plan Growth to compare | [SBI Large & Midcap Fund Direct Plan Growth](/mutual-funds/sbi-magnum-multiplier-fund-direct-growth) | -1.54% | +9.77% | 43,050.93 |
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -548,7 +548,7 @@ Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat
 
 HDFC Large & Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Gopal Agrawal is the Current Fund Manager of HDFC Large & Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management
 
-HDFC Large & Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Gopal Agrawal is the Current Fund Manager of HDFC Large & Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹373.46.
+HDFC Large & Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Gopal Agrawal is the Current Fund Manager of HDFC Large & Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹374.56.
 The HDFC Large & Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 
 ...Read more
@@ -634,13 +634,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Large & Mid Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Large & Mid Cap Fund Direct Growth is 0.75% as of 27 Dec 2026...
+The Expense Ratio of HDFC Large & Mid Cap Fund Direct Growth is 0.75% as of 29 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Large & Mid Cap Fund Direct Growth is ₹31,005.54Cr as of 27 Dec 2026.
+of HDFC Large & Mid Cap Fund Direct Growth is ₹31,005.54Cr as of 29 Dec 2026.
 
 ###
 
@@ -657,7 +657,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Large & Mid Cap Fund Direct Growth is ₹373.46 as of 24 Dec 2026.
+The NAV of HDFC Large & Mid Cap Fund Direct Growth is ₹374.56 as of 28 Dec 2026.
 
 ###
 

@@ -1,8 +1,8 @@
-+30123456789.4012345678940123456789%
++20123456789.4012345678940123456789%
 
 1M return
 
--0.68% 1D
+-0.23% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -10,7 +10,6 @@ NAV by date, 1M range
 
 | Date | NAV |
 | --- | --- |
-| 26 Nov 2026 | ₹12.29 |
 | 29 Nov 2026 | ₹12.48 |
 | 30 Nov 2026 | ₹12.55 |
 | 01 Dec 2026 | ₹12.54 |
@@ -30,10 +29,11 @@ NAV by date, 1M range
 | 21 Dec 2026 | ₹12.64 |
 | 22 Dec 2026 | ₹12.71 |
 | 23 Dec 2026 | ₹12.62 |
+| 27 Dec 2026 | ₹12.59 |
 
-NAV: 24 Dec '26
+NAV: 28 Dec '26
 
-₹12.62
+₹12.59
 
 Min. for SIP
 
@@ -190,8 +190,8 @@ The total return of a mutual fund over a given period.
 
 | Name | 3M | 6M | 1Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +4.1% | +8.3% | +12.6% | +26.2% |
-| Category average (Equity Thematic) | +2.1% | +4.9% | +12.9% | +66.1% |
+| Fund returns | +4.9% | +8.0% | +12.7% | +25.9% |
+| Category average (Equity Thematic) | +3.4% | +5.0% | +13.3% | +66.3% |
 | Rank (Equity Thematic) | 4 | 4 | 6 | -- |
 
 ## Understand terms
@@ -351,7 +351,7 @@ Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, 
 
 HDFC Manufacturing Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rakesh Sethia is the Current Fund Manager of HDFC Manufacturing Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM
 
-HDFC Manufacturing Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rakesh Sethia is the Current Fund Manager of HDFC Manufacturing Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹12.62.
+HDFC Manufacturing Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rakesh Sethia is the Current Fund Manager of HDFC Manufacturing Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹12.59.
 The HDFC Manufacturing Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 1 month.
 
 ...Read more
@@ -437,13 +437,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Manufacturing Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Manufacturing Fund Direct Growth is 0.72% as of 27 Dec 2026...
+The Expense Ratio of HDFC Manufacturing Fund Direct Growth is 0.72% as of 29 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Manufacturing Fund Direct Growth is ₹10,597.92Cr as of 27 Dec 2026.
+of HDFC Manufacturing Fund Direct Growth is ₹10,597.92Cr as of 29 Dec 2026.
 
 ###
 
@@ -460,7 +460,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Manufacturing Fund Direct Growth is ₹12.62 as of 24 Dec 2026.
+The NAV of HDFC Manufacturing Fund Direct Growth is ₹12.59 as of 28 Dec 2026.
 
 ###
 

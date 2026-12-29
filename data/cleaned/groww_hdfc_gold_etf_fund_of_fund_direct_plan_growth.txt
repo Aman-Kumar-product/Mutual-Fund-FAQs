@@ -2,7 +2,7 @@
 
 3Y annualised
 
-+1.17% 1D
+-0.71% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -10,70 +10,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 26 Dec 2023 | ₹20.26 |
-| 14 Jan 2024 | ₹20.09 |
-| 01 Feb 2024 | ₹20.15 |
-| 20 Feb 2024 | ₹19.89 |
-| 10 Mar 2024 | ₹21.09 |
-| 30 Mar 2024 | ₹21.38 |
-| 17 Apr 2024 | ₹23.41 |
-| 07 May 2024 | ₹22.85 |
-| 26 May 2024 | ₹23.01 |
-| 12 Jun 2024 | ₹22.89 |
-| 01 Jul 2024 | ₹22.97 |
-| 21 Jul 2024 | ₹23.41 |
-| 06 Aug 2024 | ₹22.10 |
-| 26 Aug 2024 | ₹22.86 |
-| 11 Sep 2024 | ₹22.88 |
-| 30 Sep 2024 | ₹24.00 |
-| 17 Oct 2024 | ₹24.59 |
-| 06 Nov 2024 | ₹24.25 |
-| 26 Nov 2024 | ₹24.18 |
-| 15 Dec 2024 | ₹24.34 |
-| 01 Jan 2025 | ₹24.39 |
-| 20 Jan 2025 | ₹25.33 |
-| 05 Feb 2025 | ₹26.93 |
-| 24 Feb 2025 | ₹27.47 |
-| 16 Mar 2025 | ₹27.70 |
-| 02 Apr 2025 | ₹28.70 |
-| 23 Apr 2025 | ₹30.36 |
-| 13 May 2025 | ₹29.69 |
-| 29 May 2025 | ₹30.06 |
-| 17 Jun 2025 | ₹31.26 |
-| 03 Jul 2025 | ₹30.53 |
-| 22 Jul 2025 | ₹31.63 |
-| 07 Aug 2025 | ₹31.82 |
-| 28 Aug 2025 | ₹32.19 |
-| 15 Sep 2025 | ₹34.81 |
-| 05 Oct 2025 | ₹37.41 |
-| 23 Oct 2025 | ₹37.76 |
-| 12 Nov 2025 | ₹39.72 |
-| 30 Nov 2025 | ₹40.31 |
-| 17 Dec 2025 | ₹41.50 |
-| 05 Jan 2026 | ₹42.72 |
-| 26 Jan 2026 | ₹49.58 |
-| 11 Feb 2026 | ₹48.52 |
-| 03 Mar 2026 | ₹50.54 |
-| 19 Mar 2026 | ₹45.71 |
-| 09 Apr 2026 | ₹46.57 |
-| 28 Apr 2026 | ₹45.84 |
-| 18 May 2026 | ₹49.25 |
-| 04 Jun 2026 | ₹48.20 |
-| 23 Jun 2026 | ₹44.32 |
-| 12 Jul 2026 | ₹44.07 |
-| 29 Jul 2026 | ₹44.27 |
-| 16 Aug 2026 | ₹47.67 |
-| 02 Sep 2026 | ₹47.58 |
-| 21 Sep 2026 | ₹47.17 |
-| 11 Oct 2026 | ₹45.76 |
-| 28 Oct 2026 | ₹43.87 |
-| 17 Nov 2026 | ₹40.57 |
-| 06 Dec 2026 | ₹39.99 |
-| 23 Dec 2026 | ₹38.78 |
+| 28 Dec 2023 | ₹20.27 |
+| 15 Jan 2024 | ₹20.03 |
+| 05 Feb 2024 | ₹19.95 |
+| 21 Feb 2024 | ₹19.90 |
+| 12 Mar 2024 | ₹20.97 |
+| 31 Mar 2024 | ₹21.99 |
+| 21 Apr 2024 | ₹23.35 |
+| 08 May 2024 | ₹22.78 |
+| 28 May 2024 | ₹23.06 |
+| 13 Jun 2024 | ₹22.93 |
+| 03 Jul 2024 | ₹23.15 |
+| 22 Jul 2024 | ₹22.91 |
+| 08 Aug 2024 | ₹22.10 |
+| 27 Aug 2024 | ₹22.87 |
+| 15 Sep 2024 | ₹23.43 |
+| 02 Oct 2024 | ₹24.02 |
+| 21 Oct 2024 | ₹24.80 |
+| 07 Nov 2024 | ₹24.50 |
+| 28 Nov 2024 | ₹24.29 |
+| 16 Dec 2024 | ₹24.26 |
+| 05 Jan 2025 | ₹24.39 |
+| 21 Jan 2025 | ₹25.54 |
+| 09 Feb 2025 | ₹27.28 |
+| 26 Feb 2025 | ₹27.10 |
+| 18 Mar 2025 | ₹27.95 |
+| 03 Apr 2025 | ₹28.37 |
+| 27 Apr 2025 | ₹29.88 |
+| 14 May 2025 | ₹29.10 |
+| 02 Jun 2025 | ₹30.58 |
+| 18 Jun 2025 | ₹31.22 |
+| 07 Jul 2025 | ₹30.49 |
+| 23 Jul 2025 | ₹31.07 |
+| 11 Aug 2025 | ₹31.31 |
+| 31 Aug 2025 | ₹32.70 |
+| 17 Sep 2025 | ₹34.59 |
+| 06 Oct 2025 | ₹37.62 |
+| 27 Oct 2025 | ₹36.45 |
+| 13 Nov 2025 | ₹39.17 |
+| 02 Dec 2025 | ₹40.18 |
+| 18 Dec 2025 | ₹41.43 |
+| 07 Jan 2026 | ₹42.37 |
+| 27 Jan 2026 | ₹51.20 |
+| 15 Feb 2026 | ₹47.92 |
+| 04 Mar 2026 | ₹49.89 |
+| 23 Mar 2026 | ₹43.49 |
+| 12 Apr 2026 | ₹46.69 |
+| 03 May 2026 | ₹46.23 |
+| 19 May 2026 | ₹49.14 |
+| 08 Jun 2026 | ₹47.28 |
+| 24 Jun 2026 | ₹43.28 |
+| 14 Jul 2026 | ₹43.93 |
+| 30 Jul 2026 | ₹44.17 |
+| 18 Aug 2026 | ₹47.47 |
+| 03 Sep 2026 | ₹47.97 |
+| 23 Sep 2026 | ₹46.58 |
+| 12 Oct 2026 | ₹45.64 |
+| 01 Nov 2026 | ₹42.53 |
+| 18 Nov 2026 | ₹40.07 |
+| 08 Dec 2026 | ₹39.81 |
+| 27 Dec 2026 | ₹38.50 |
 
-NAV: 24 Dec '26
+NAV: 28 Dec '26
 
-₹38.78
+₹38.50
 
 Min. for SIP
 
@@ -281,7 +281,7 @@ Prior to joining HDFC AMC, she was associated with S.V. Ghatalia & Associates LL
 
 HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset
 
-HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹38.78.
+HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹38.50.
 The HDFC Gold ETF Fund of Fund Direct Plan Growth is rated High risk. Exit load of 1%, if redeemed within 15 days.
 
 ...Read more
@@ -361,13 +361,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.17% as of 27 Dec 2026...
+The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.17% as of 29 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 27 Dec 2026.
+of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 29 Dec 2026.
 
 ###
 
@@ -384,7 +384,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.78 as of 24 Dec 2026.
+The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.50 as of 28 Dec 2026.
 
 ###
 

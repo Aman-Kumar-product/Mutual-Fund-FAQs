@@ -1,8 +1,8 @@
-+1012345678940123456789.8012345678920123456789%
++1012345678930123456789.9012345678940123456789%
 
 3Y annualised
 
-+0.29% 1D
+-0.55% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -10,70 +10,70 @@ NAV by date, 3Y range
 
 | Date | NAV |
 | --- | --- |
-| 28 Dec 2023 | ₹1,629.70 |
-| 15 Jan 2024 | ₹1,662.72 |
-| 05 Feb 2024 | ₹1,687.18 |
-| 21 Feb 2024 | ₹1,732.54 |
-| 12 Mar 2024 | ₹1,710.30 |
-| 31 Mar 2024 | ₹1,755.67 |
-| 21 Apr 2024 | ₹1,761.62 |
-| 08 May 2024 | ₹1,760.27 |
-| 28 May 2024 | ₹1,843.62 |
-| 13 Jun 2024 | ₹1,916.60 |
-| 03 Jul 2024 | ₹1,987.80 |
-| 22 Jul 2024 | ₹1,997.73 |
-| 08 Aug 2024 | ₹1,987.26 |
-| 27 Aug 2024 | ₹2,042.57 |
-| 15 Sep 2024 | ₹2,090.84 |
-| 02 Oct 2024 | ₹2,083.51 |
-| 21 Oct 2024 | ₹2,048.30 |
-| 07 Nov 2024 | ₹2,050.73 |
-| 28 Nov 2024 | ₹2,051.04 |
-| 16 Dec 2024 | ₹2,069.90 |
-| 05 Jan 2025 | ₹2,020.49 |
-| 21 Jan 2025 | ₹1,960.22 |
-| 09 Feb 2025 | ₹1,987.62 |
-| 26 Feb 2025 | ₹1,924.79 |
-| 18 Mar 2025 | ₹1,963.58 |
-| 03 Apr 2025 | ₹1,983.26 |
-| 27 Apr 2025 | ₹2,096.15 |
-| 14 May 2025 | ₹2,136.79 |
-| 02 Jun 2025 | ₹2,112.56 |
-| 18 Jun 2025 | ₹2,130.92 |
-| 07 Jul 2025 | ₹2,178.37 |
-| 23 Jul 2025 | ₹2,170.90 |
-| 11 Aug 2025 | ₹2,141.97 |
-| 31 Aug 2025 | ₹2,173.14 |
-| 17 Sep 2025 | ₹2,246.62 |
-| 06 Oct 2025 | ₹2,230.27 |
-| 27 Oct 2025 | ₹2,279.51 |
-| 13 Nov 2025 | ₹2,263.97 |
-| 02 Dec 2025 | ₹2,272.10 |
-| 18 Dec 2025 | ₹2,256.39 |
-| 07 Jan 2026 | ₹2,281.36 |
-| 27 Jan 2026 | ₹2,243.14 |
-| 15 Feb 2026 | ₹2,289.94 |
-| 04 Mar 2026 | ₹2,210.39 |
-| 23 Mar 2026 | ₹2,047.88 |
-| 12 Apr 2026 | ₹2,145.07 |
-| 03 May 2026 | ₹2,149.50 |
-| 19 May 2026 | ₹2,128.67 |
-| 08 Jun 2026 | ₹2,120.95 |
-| 24 Jun 2026 | ₹2,215.09 |
-| 14 Jul 2026 | ₹2,236.68 |
-| 30 Jul 2026 | ₹2,267.18 |
-| 18 Aug 2026 | ₹2,277.53 |
-| 03 Sep 2026 | ₹2,271.32 |
-| 23 Sep 2026 | ₹2,208.48 |
-| 12 Oct 2026 | ₹2,166.94 |
-| 01 Nov 2026 | ₹2,207.19 |
-| 18 Nov 2026 | ₹2,395.85 |
-| 08 Dec 2026 | ₹2,467.37 |
-| 27 Dec 2026 | ₹2,432.29 |
+| 31 Dec 2023 | ₹1,630.73 |
+| 17 Jan 2024 | ₹1,633.21 |
+| 06 Feb 2024 | ₹1,686.69 |
+| 25 Feb 2024 | ₹1,731.59 |
+| 13 Mar 2024 | ₹1,721.19 |
+| 02 Apr 2024 | ₹1,759.76 |
+| 22 Apr 2024 | ₹1,767.30 |
+| 12 May 2024 | ₹1,777.06 |
+| 29 May 2024 | ₹1,833.95 |
+| 18 Jun 2024 | ₹1,930.44 |
+| 04 Jul 2024 | ₹1,987.27 |
+| 24 Jul 2024 | ₹1,993.26 |
+| 11 Aug 2024 | ₹1,992.15 |
+| 29 Aug 2024 | ₹2,059.76 |
+| 16 Sep 2024 | ₹2,096.25 |
+| 06 Oct 2024 | ₹2,051.09 |
+| 22 Oct 2024 | ₹2,046.15 |
+| 11 Nov 2024 | ₹2,027.02 |
+| 01 Dec 2024 | ₹2,059.33 |
+| 18 Dec 2024 | ₹2,047.19 |
+| 06 Jan 2025 | ₹2,027.41 |
+| 23 Jan 2025 | ₹1,946.64 |
+| 10 Feb 2025 | ₹1,957.67 |
+| 02 Mar 2025 | ₹1,891.76 |
+| 19 Mar 2025 | ₹1,981.64 |
+| 07 Apr 2025 | ₹1,953.45 |
+| 28 Apr 2025 | ₹2,092.39 |
+| 18 May 2025 | ₹2,138.09 |
+| 03 Jun 2025 | ₹2,115.52 |
+| 22 Jun 2025 | ₹2,145.88 |
+| 08 Jul 2025 | ₹2,180.03 |
+| 27 Jul 2025 | ₹2,148.16 |
+| 12 Aug 2025 | ₹2,154.09 |
+| 02 Sep 2025 | ₹2,186.31 |
+| 18 Sep 2025 | ₹2,245.44 |
+| 08 Oct 2025 | ₹2,230.97 |
+| 28 Oct 2025 | ₹2,290.52 |
+| 17 Nov 2025 | ₹2,271.20 |
+| 03 Dec 2025 | ₹2,273.85 |
+| 22 Dec 2025 | ₹2,269.03 |
+| 08 Jan 2026 | ₹2,264.30 |
+| 29 Jan 2026 | ₹2,243.71 |
+| 16 Feb 2026 | ₹2,294.45 |
+| 08 Mar 2026 | ₹2,137.68 |
+| 24 Mar 2026 | ₹2,079.57 |
+| 15 Apr 2026 | ₹2,178.87 |
+| 04 May 2026 | ₹2,136.67 |
+| 21 May 2026 | ₹2,139.11 |
+| 09 Jun 2026 | ₹2,118.33 |
+| 29 Jun 2026 | ₹2,201.72 |
+| 15 Jul 2026 | ₹2,232.61 |
+| 03 Aug 2026 | ₹2,295.52 |
+| 19 Aug 2026 | ₹2,292.77 |
+| 07 Sep 2026 | ₹2,260.53 |
+| 24 Sep 2026 | ₹2,214.57 |
+| 14 Oct 2026 | ₹2,180.47 |
+| 02 Nov 2026 | ₹2,237.60 |
+| 22 Nov 2026 | ₹2,392.86 |
+| 09 Dec 2026 | ₹2,450.08 |
+| 29 Dec 2026 | ₹2,412.57 |
 
-NAV: 28 Dec '26
+NAV: 30 Dec '26
 
-₹2,432.29
+₹2,412.57
 
 Min. for SIP
 
@@ -101,10 +101,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,300 | | +8.33% |
-| 3 years | ₹3,600 | ₹4,214 | | +17.06% |
-| 5 years | ₹6,000 | ₹8,962 | | +49.37% |
-| 10 years | ₹12,000 | ₹30,452 | | +153.77% |
+| 1 year | ₹1,200 | ₹1,291 | | +7.58% |
+| 3 years | ₹3,600 | ₹4,186 | | +16.28% |
+| 5 years | ₹6,000 | ₹8,896 | | +48.27% |
+| 10 years | ₹12,000 | ₹30,210 | | +151.75% |
 
 ## Holdings (95)
 
@@ -128,10 +128,10 @@ Monthly investment
 | [Power Grid Corporation of India Ltd](/stocks/power-grid-corporation-of-india-ltd) | Energy & Utilities | Equity | 1.90% |
 | [Divi's Laboratories Ltd](/stocks/divis-laboratories-ltd) | Healthcare | Equity | 1.59% |
 | [Reliance Industries Ltd](/stocks/reliance-industries-ltd) | Energy & Utilities | Equity | 1.53% |
-| Repo | Unspecified | Repo | 1.52% |
+| Repo | Unspecified | Govt. Bond | 1.52% |
 | [Persistent Systems Ltd](/stocks/persistent-systems-ltd) | Technology | Equity | 1.48% |
 | [Hyundai Motor India Ltd.](/stocks/hyundai-motor-india-ltd) | Consumer Discretionary | Equity | 1.43% |
-| [Nexus Select Trust](/stocks/nexus-select-trust) | Industrials | Real Estate Investment Trusts | 1.40% |
+| [Nexus Select Trust](/stocks/nexus-select-trust) | Industrials | REITs | 1.40% |
 | [JSW Steel Ltd](/stocks/jsw-steel-ltd) | Materials | Equity | 1.34% |
 | [Bosch Ltd](/stocks/bosch-ltd) | Consumer Discretionary | Equity | 1.23% |
 | [PB Fintech Ltd](/stocks/pb-fintech-ltd) | Financial | Equity | 1.13% |
@@ -159,7 +159,7 @@ Monthly investment
 | [NUVOCO Vistas Corp Ltd](/stocks/nuvoco-vistas-corporation-ltd) | Materials | Equity | 0.52% |
 | [Prestige Estates Projects Ltd](/stocks/prestige-estate-projects-ltd) | Real Estate | Equity | 0.51% |
 | [Kalpataru Power Transmission Ltd](/stocks/kalpataru-power-transmission-ltd) | Industrials | Equity | 0.49% |
-| [Embassy Office Parks REIT](/stocks/embassy-office-parks-reit) | Real Estate | Real Estate Investment Trusts | 0.48% |
+| [Embassy Office Parks REIT](/stocks/embassy-office-parks-reit) | Real Estate | REITs | 0.48% |
 | [Vishal Mega Mart Ltd.](/stocks/vishal-mega-mart-ltd) | Consumer Discretionary | Equity | 0.47% |
 | [Nippon Life India Asset Management Ltd](/stocks/reliance-nippon-life-asset-management-ltd) | Financial | Equity | 0.46% |
 | [Havells India Ltd](/stocks/havells-india-ltd) | Consumer Discretionary | Equity | 0.44% |
@@ -185,7 +185,7 @@ Monthly investment
 | [Crompton Greaves Consumer Electricals Ltd](/stocks/crompton-greaves-consumer-electricals-ltd) | Consumer Discretionary | Equity | 0.24% |
 | [EAAA India Alternatives Ltd.](/stocks/eaaa-india-alternatives-ltd) | Financial | Equity | 0.24% |
 | [Restaurant Brands Asia Ltd](/stocks/burger-king-india-ltd) | Consumer Discretionary | Equity | 0.23% |
-| [GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100](/stocks/goi-351) | Entities | GOI Securities | 0.23% |
+| [GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100](/stocks/goi-351) | Entities | Govt. Bond | 0.23% |
 | [Rubicon Research Ltd.](/stocks/rubicon-research-ltd) | Healthcare | Equity | 0.22% |
 | [Escorts Kubota Ltd](/stocks/escorts-ltd) | Industrials | Equity | 0.22% |
 | [Biocon Ltd](/stocks/biocon-ltd) | Healthcare | Equity | 0.21% |
@@ -197,14 +197,14 @@ Monthly investment
 | [Multi Commodity Exchange Of India Ltd](/stocks/multi-commodity-exchange-of-india-ltd) | Financial | Equity | 0.14% |
 | [Hitachi Energy India Ltd](/stocks/abb-power-products-systems-india-ltd) | Industrials | Equity | 0.13% |
 | [Tenneco Clean Air India Ltd.](/stocks/tenneco-clean-air-india-ltd) | Consumer Discretionary | Equity | 0.11% |
-| [GOVERNMENT OF INDIA 33618 GOI 13NV30 7.32 FV RS 100](/stocks/government-of-india-210806) | Entities | GOI Securities | 0.09% |
-| 7.37% GOI CG 23-10-2028 | Entities | GOI Securities | 0.08% |
+| [GOVERNMENT OF INDIA 33618 GOI 13NV30 7.32 FV RS 100](/stocks/government-of-india-210806) | Entities | Govt. Bond | 0.09% |
+| 7.37% GOI CG 23-10-2028 | Entities | Govt. Bond | 0.08% |
 | [Infosys Ltd](/stocks/infosys-ltd) | Technology | Equity | 0.06% |
 | [Mahanadi Coalfields Ltd.](/stocks/mahanadi-coalfields-ltd) | Materials | Equity | 0.05% |
 | [Meesho Ltd.](/stocks/meesho-ltd) | Consumer Discretionary | Equity | 0.03% |
 | [TATA CAPITAL LIMITED EQ](/stocks/tata-capital-ltd) | Financial | Equity | 0.01% |
 | [Dr. Reddy's Laboratories Ltd](/stocks/dr-reddys-laboratories-ltd) | Healthcare | Equity | 0.01% |
-| Net Payables | Unspecified | Net Payables | -0.11% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.11% |
 | | | | |
 | --- | --- | --- | --- |
 | | | | |
@@ -234,9 +234,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +14.8% | +18.9% | +17.5% | +16.2% |
+| Fund returns | +13.9% | +18.5% | +17.2% | +16.1% |
 | Category average (Equity Flexi Cap) | +10.1% | +12.1% | +15.0% | +14.3% |
-| Rank (Equity Flexi Cap) | 7 | 1 | 3 | -- |
+| Rank (Equity Flexi Cap) | 6 | 1 | 2 | -- |
 
 ## Understand terms
 
@@ -280,11 +280,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select ITI Flexi Cap Fund Direct Growth to compare | [ITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +18.31% | +16.44% | 1,884.09 |
-| Select Helios Flexi Cap Fund Direct Growth to compare | [Helios Flexi Cap Fund Direct Growth](/mutual-funds/helios-flexi-cap-fund-direct-growth) | +10.83% | +15.56% | 10,488.23 |
-| Select HDFC Flexi Cap Direct Plan Growth to compare | [HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +7.01% | +14.82% | 1,24,983.04 |
-| Select Bank of India Flexi Cap Fund Direct Growth to compare | [Bank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +12.03% | +13.91% | 3,597.87 |
-| Select HSBC Flexi Cap Fund Direct Growth to compare | [HSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +8.75% | +12.71% | 6,166.09 |
+| Select ITI Flexi Cap Fund Direct Growth to compare | [ITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +17.60% | +16.03% | 1,884.09 |
+| Select Helios Flexi Cap Fund Direct Growth to compare | [Helios Flexi Cap Fund Direct Growth](/mutual-funds/helios-flexi-cap-fund-direct-growth) | +10.77% | +15.26% | 10,488.23 |
+| Select HDFC Flexi Cap Direct Plan Growth to compare | [HDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +7.09% | +13.94% | 1,24,983.04 |
+| Select Bank of India Flexi Cap Fund Direct Growth to compare | [Bank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +10.62% | +13.16% | 3,597.87 |
+| Select HSBC Flexi Cap Fund Direct Growth to compare | [HSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +8.26% | +12.33% | 6,166.09 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-equity-fund-direct-growth) | | | | |
@@ -409,7 +409,7 @@ Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, 
 
 HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amit Ganatra is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,
 
-HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amit Ganatra is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹2,432.29.
+HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amit Ganatra is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹2,412.57.
 The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 
 ...Read more
@@ -487,7 +487,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Flexi Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.20% since its inception.
+The HDFC Flexi Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.14% since its inception.
 
 ###
 
@@ -495,13 +495,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Flexi Cap Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Flexi Cap Direct Plan Growth is 0.56% as of 29 Dec 2026...
+The Expense Ratio of HDFC Flexi Cap Direct Plan Growth is 0.56% as of 31 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Flexi Cap Direct Plan Growth is ₹1,24,983.04Cr as of 29 Dec 2026.
+of HDFC Flexi Cap Direct Plan Growth is ₹1,24,983.04Cr as of 31 Dec 2026.
 
 ###
 
@@ -518,7 +518,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Flexi Cap Direct Plan Growth is ₹2,432.29 as of 28 Dec 2026.
+The NAV of HDFC Flexi Cap Direct Plan Growth is ₹2,412.57 as of 30 Dec 2026.
 
 ###
 

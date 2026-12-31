@@ -1,8 +1,8 @@
-+20123456789.4012345678940123456789%
+-00123456789.7012345678950123456789%
 
 1M return
 
--0.23% 1D
+-1.16% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -30,10 +30,12 @@ NAV by date, 1M range
 | 22 Dec 2026 | ₹12.71 |
 | 23 Dec 2026 | ₹12.62 |
 | 27 Dec 2026 | ₹12.59 |
+| 28 Dec 2026 | ₹12.54 |
+| 29 Dec 2026 | ₹12.39 |
 
-NAV: 28 Dec '26
+NAV: 30 Dec '26
 
-₹12.59
+₹12.39
 
 Min. for SIP
 
@@ -45,7 +47,7 @@ Fund size (AUM)
 
 Expense ratio
 
-0.72%
+0.73%
 
 Exclusive of GST & statutory charges
 
@@ -61,9 +63,9 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 3 months | ₹300 | ₹310 | | +3.33% |
-| 6 months | ₹600 | ₹624 | | +4.00% |
-| 1 year | ₹1,200 | ₹1,300 | | +8.33% |
+| 3 months | ₹300 | ₹306 | | +2.00% |
+| 6 months | ₹600 | ₹614 | | +2.33% |
+| 1 year | ₹1,200 | ₹1,276 | | +6.33% |
 
 ## Holdings (92)
 
@@ -102,7 +104,7 @@ Monthly investment
 | [HEG Ltd](/stocks/heg-ltd) | Industrials | Equity | 1.07% |
 | [Craftsman Automation Ltd](/stocks/craftsman-automation-ltd) | Consumer Discretionary | Equity | 1.03% |
 | [Sudeep Pharma Ltd.](/stocks/sudeep-pharma-ltd) | Healthcare | Equity | 1.02% |
-| Repo | Unspecified | Repo | 0.97% |
+| Repo | Unspecified | Govt. Bond | 0.97% |
 | [Escorts Kubota Ltd](/stocks/escorts-ltd) | Industrials | Equity | 0.93% |
 | [Atlanta Electricals Ltd.](/stocks/atlanta-electricals-ltd) | Industrials | Equity | 0.93% |
 | [Zetwerk Manufacturing Businesses Ltd.](/stocks/zetwerk-manufacturing-businesses-ltd) | Industrials | Equity | 0.93% |
@@ -133,7 +135,7 @@ Monthly investment
 | [Amber Enterprises India Ltd](/stocks/amber-enterprises-india-ltd) | Consumer Discretionary | Equity | 0.51% |
 | [Anthem Biosciences Ltd.](/stocks/anthem-biosciences-ltd) | Healthcare | Equity | 0.48% |
 | [Eris Lifesciences Ltd](/stocks/eris-lifesciences-ltd) | Healthcare | Equity | 0.47% |
-| GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 | Entities | GOI Securities | 0.46% |
+| GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100 | Entities | Govt. Bond | 0.46% |
 | [GMM Pfaudler Ltd](/stocks/gmm-pfaudler-ltd) | Industrials | Equity | 0.45% |
 | [HEG Graphite Ltd](/stocks/heg-graphite-ltd) | Industrials | Equity | 0.44% |
 | [Jubilant Pharmova Ltd](/stocks/jubilant-life-sciences-ltd) | Healthcare | Equity | 0.44% |
@@ -160,7 +162,7 @@ Monthly investment
 | [Lumino Industries Ltd.](/stocks/lumino-industries-ltd) | Industrials | Equity | 0.08% |
 | [Endurance Technologies Ltd](/stocks/endurance-technologies-ltd) | Consumer Discretionary | Equity | 0.06% |
 | [Schneider Electric Infrastructure Ltd](/stocks/schneider-electric-infrastructure-ltd) | Industrials | Equity | 0.04% |
-| Net Payables | Unspecified | Net Payables | -0.14% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.14% |
 | | | | |
 | --- | --- | --- | --- |
 | | | | |
@@ -190,9 +192,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3M | 6M | 1Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +4.9% | +8.0% | +12.7% | +25.9% |
-| Category average (Equity Thematic) | +3.4% | +5.0% | +13.3% | +66.3% |
-| Rank (Equity Thematic) | 4 | 4 | 6 | -- |
+| Fund returns | +4.0% | +6.6% | +11.2% | +23.9% |
+| Category average (Equity Thematic) | +2.7% | +3.6% | +12.3% | +64.3% |
+| Rank (Equity Thematic) | 5 | 4 | 8 | -- |
 
 ## Understand terms
 
@@ -351,7 +353,7 @@ Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, 
 
 HDFC Manufacturing Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rakesh Sethia is the Current Fund Manager of HDFC Manufacturing Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM
 
-HDFC Manufacturing Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rakesh Sethia is the Current Fund Manager of HDFC Manufacturing Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹12.59.
+HDFC Manufacturing Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rakesh Sethia is the Current Fund Manager of HDFC Manufacturing Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹12.39.
 The HDFC Manufacturing Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 1 month.
 
 ...Read more
@@ -429,7 +431,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The HDFC Manufacturing Fund Direct Growth has been there from 16 May 2024 and the average annual returns provided by this fund is 9.33% since its inception.
+The HDFC Manufacturing Fund Direct Growth has been there from 16 May 2024 and the average annual returns provided by this fund is 8.50% since its inception.
 
 ###
 
@@ -437,13 +439,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Manufacturing Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Manufacturing Fund Direct Growth is 0.72% as of 29 Dec 2026...
+The Expense Ratio of HDFC Manufacturing Fund Direct Growth is 0.73% as of 31 Dec 2026...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Manufacturing Fund Direct Growth is ₹10,597.92Cr as of 29 Dec 2026.
+of HDFC Manufacturing Fund Direct Growth is ₹10,597.92Cr as of 31 Dec 2026.
 
 ###
 
@@ -460,7 +462,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Manufacturing Fund Direct Growth is ₹12.59 as of 28 Dec 2026.
+The NAV of HDFC Manufacturing Fund Direct Growth is ₹12.39 as of 30 Dec 2026.
 
 ###
 

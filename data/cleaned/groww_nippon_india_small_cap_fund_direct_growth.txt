@@ -1,8 +1,8 @@
-+90123456789.5012345678930123456789%
++90123456789.8012345678940123456789%
 
 3Y annualised
 
--1.38% 1D
++0.88% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -30,50 +30,50 @@ NAV by date, 3Y range
 | 11 Nov 2024 | ₹191.37 |
 | 01 Dec 2024 | ₹197.64 |
 | 18 Dec 2024 | ₹199.75 |
-| 06 Jan 2025 | ₹194.40 |
+| 07 Jan 2025 | ₹191.75 |
 | 23 Jan 2025 | ₹177.11 |
-| 10 Feb 2025 | ₹168.30 |
+| 11 Feb 2025 | ₹167.66 |
 | 02 Mar 2025 | ₹154.92 |
-| 19 Mar 2025 | ₹166.86 |
+| 20 Mar 2025 | ₹169.51 |
 | 07 Apr 2025 | ₹163.07 |
-| 28 Apr 2025 | ₹175.00 |
+| 29 Apr 2025 | ₹172.75 |
 | 18 May 2025 | ₹183.85 |
-| 03 Jun 2025 | ₹186.92 |
+| 04 Jun 2025 | ₹188.07 |
 | 22 Jun 2025 | ₹187.43 |
-| 08 Jul 2025 | ₹194.41 |
+| 09 Jul 2025 | ₹194.41 |
 | 27 Jul 2025 | ₹189.04 |
-| 12 Aug 2025 | ₹186.03 |
+| 13 Aug 2025 | ₹185.38 |
 | 02 Sep 2025 | ₹189.14 |
-| 18 Sep 2025 | ₹193.57 |
+| 21 Sep 2025 | ₹192.40 |
 | 08 Oct 2025 | ₹188.52 |
-| 28 Oct 2025 | ₹193.43 |
+| 29 Oct 2025 | ₹193.21 |
 | 17 Nov 2025 | ₹191.57 |
-| 03 Dec 2025 | ₹186.93 |
+| 04 Dec 2025 | ₹185.99 |
 | 22 Dec 2025 | ₹187.29 |
-| 08 Jan 2026 | ₹182.18 |
-| 29 Jan 2026 | ₹179.18 |
-| 16 Feb 2026 | ₹184.50 |
-| 08 Mar 2026 | ₹173.99 |
-| 24 Mar 2026 | ₹172.44 |
-| 15 Apr 2026 | ₹186.34 |
-| 04 May 2026 | ₹193.76 |
-| 21 May 2026 | ₹194.77 |
-| 09 Jun 2026 | ₹192.24 |
-| 29 Jun 2026 | ₹203.51 |
-| 15 Jul 2026 | ₹204.69 |
-| 03 Aug 2026 | ₹206.22 |
-| 19 Aug 2026 | ₹210.37 |
-| 07 Sep 2026 | ₹211.08 |
-| 24 Sep 2026 | ₹208.02 |
-| 14 Oct 2026 | ₹202.27 |
-| 02 Nov 2026 | ₹196.56 |
-| 22 Nov 2026 | ₹202.01 |
-| 09 Dec 2026 | ₹206.39 |
-| 29 Dec 2026 | ₹201.59 |
+| 11 Jan 2026 | ₹181.09 |
+| 01 Feb 2026 | ₹177.04 |
+| 17 Feb 2026 | ₹185.11 |
+| 09 Mar 2026 | ₹176.91 |
+| 26 Mar 2026 | ₹169.09 |
+| 16 Apr 2026 | ₹188.77 |
+| 05 May 2026 | ₹196.05 |
+| 24 May 2026 | ₹196.45 |
+| 10 Jun 2026 | ₹190.54 |
+| 30 Jun 2026 | ₹204.14 |
+| 16 Jul 2026 | ₹203.59 |
+| 04 Aug 2026 | ₹207.77 |
+| 20 Aug 2026 | ₹210.35 |
+| 08 Sep 2026 | ₹209.99 |
+| 27 Sep 2026 | ₹204.75 |
+| 15 Oct 2026 | ₹202.27 |
+| 03 Nov 2026 | ₹199.48 |
+| 24 Nov 2026 | ₹202.09 |
+| 10 Dec 2026 | ₹206.57 |
+| 30 Dec 2026 | ₹203.37 |
 
-NAV: 30 Dec '26
+NAV: 31 Dec '26
 
-₹201.59
+₹203.37
 
 Min. for SIP
 
@@ -101,10 +101,10 @@ Monthly investment
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹1,200 | ₹1,246 | | +3.83% |
-| 3 years | ₹3,600 | ₹3,920 | | +8.89% |
-| 5 years | ₹6,000 | ₹8,486 | | +41.43% |
-| 10 years | ₹12,000 | ₹35,165 | | +193.04% |
+| 1 year | ₹1,200 | ₹1,255 | | +4.58% |
+| 3 years | ₹3,600 | ₹3,952 | | +9.78% |
+| 5 years | ₹6,000 | ₹8,555 | | +42.58% |
+| 10 years | ₹12,000 | ₹35,447 | | +195.39% |
 
 ## Holdings (261)
 
@@ -400,9 +400,9 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +9.5% | +16.4% | +20.9% | +23.1% |
+| Fund returns | +9.8% | +16.4% | +21.0% | +23.1% |
 | Category average (Equity Small Cap) | +11.8% | +15.8% | +18.8% | +19.9% |
-| Rank (Equity Small Cap) | 19 | 7 | 1 | -- |
+| Rank (Equity Small Cap) | 20 | 7 | 1 | -- |
 
 ## Understand terms
 
@@ -462,11 +462,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Small Cap Fund Direct Growth to compare | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +28.39% | +20.34% | 19,297.84 |
-| Select ITI Small Cap Fund Direct Growth to compare | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +24.88% | +17.86% | 3,936.31 |
-| Select Bandhan Small Cap Fund Direct Growth to compare | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +8.53% | +15.99% | 38,707.51 |
-| Select Quant Small Cap Fund Direct Plan Growth to compare | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +11.04% | +10.07% | 35,265.52 |
-| Select Nippon India Small Cap Fund Direct Growth to compare | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +8.93% | +9.53% | 82,507.19 |
+| Select Invesco India Small Cap Fund Direct Growth to compare | [Invesco India Small Cap Fund Direct Growth](/mutual-funds/invesco-india-small-cap-fund-direct-growth) | +28.05% | +20.60% | 19,297.84 |
+| Select ITI Small Cap Fund Direct Growth to compare | [ITI Small Cap Fund Direct Growth](/mutual-funds/iti-small-cap-fund-direct-growth) | +24.09% | +18.07% | 3,936.31 |
+| Select Bandhan Small Cap Fund Direct Growth to compare | [Bandhan Small Cap Fund Direct Growth](/mutual-funds/bandhan-small-cap-fund-direct-growth) | +8.51% | +16.36% | 38,707.51 |
+| Select Quant Small Cap Fund Direct Plan Growth to compare | [Quant Small Cap Fund Direct Plan Growth](/mutual-funds/quant-small-cap-fund-direct-plan-growth) | +10.93% | +10.53% | 35,265.52 |
+| Select Nippon India Small Cap Fund Direct Growth to compare | [Nippon India Small Cap Fund Direct Growth](/mutual-funds/nippon-india-small-cap-fund-direct-growth) | +8.74% | +9.84% | 82,507.19 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/nippon-india-small-cap-fund-direct-growth) | | | | |
@@ -608,7 +608,7 @@ She has been working with Nippon India Mutual Fund since year, 2012
 
 Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under
 
-Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,06,805 Cr and the Latest NAV as of 30 Dec 2026 is ₹201.59.
+Nippon India Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Nippon India Mutual Fund. This scheme was made available to investors on 29 Jun 1995. Samir Rachh is the Current Fund Manager of Nippon India Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹8,06,805 Cr and the Latest NAV as of 31 Dec 2026 is ₹203.37.
 The Nippon India Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Exit load of 1% if redeemed within 1 year.
 
 ...Read more
@@ -686,7 +686,7 @@ process is extremely simple, quick and completely paperless. Invest in a few min
 
 ###
 
-The Nippon India Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 23.08% since its inception.
+The Nippon India Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 23.15% since its inception.
 
 ###
 
@@ -694,13 +694,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for Nippon India Small Cap Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.52% as of 31 Dec 2026...
+The Expense Ratio of Nippon India Small Cap Fund Direct Growth is 0.52% as of 01 Jan 2027...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 31 Dec 2026.
+of Nippon India Small Cap Fund Direct Growth is ₹82,507.19Cr as of 01 Jan 2027.
 
 ###
 
@@ -717,7 +717,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of Nippon India Small Cap Fund Direct Growth is ₹201.59 as of 30 Dec 2026.
+The NAV of Nippon India Small Cap Fund Direct Growth is ₹203.37 as of 31 Dec 2026.
 
 ###
 

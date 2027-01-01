@@ -2,7 +2,7 @@
 
 3Y annualised
 
--0.95% 1D
++0.96% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -30,50 +30,50 @@ NAV by date, 3Y range
 | 11 Nov 2024 | ₹16.07 |
 | 01 Dec 2024 | ₹16.71 |
 | 18 Dec 2024 | ₹16.58 |
-| 06 Jan 2025 | ₹15.69 |
+| 07 Jan 2025 | ₹15.57 |
 | 23 Jan 2025 | ₹14.65 |
-| 10 Feb 2025 | ₹14.26 |
+| 11 Feb 2025 | ₹14.26 |
 | 02 Mar 2025 | ₹13.53 |
-| 19 Mar 2025 | ₹14.62 |
+| 20 Mar 2025 | ₹14.75 |
 | 07 Apr 2025 | ₹14.27 |
-| 28 Apr 2025 | ₹15.23 |
+| 29 Apr 2025 | ₹15.14 |
 | 18 May 2025 | ₹15.82 |
-| 03 Jun 2025 | ₹15.69 |
+| 04 Jun 2025 | ₹15.76 |
 | 22 Jun 2025 | ₹15.68 |
-| 08 Jul 2025 | ₹16.13 |
+| 09 Jul 2025 | ₹16.09 |
 | 27 Jul 2025 | ₹15.69 |
-| 12 Aug 2025 | ₹15.69 |
+| 13 Aug 2025 | ₹15.66 |
 | 02 Sep 2025 | ₹15.90 |
-| 18 Sep 2025 | ₹16.43 |
+| 21 Sep 2025 | ₹16.49 |
 | 08 Oct 2025 | ₹16.14 |
-| 28 Oct 2025 | ₹16.55 |
+| 29 Oct 2025 | ₹16.51 |
 | 17 Nov 2025 | ₹16.41 |
-| 03 Dec 2025 | ₹16.16 |
+| 04 Dec 2025 | ₹16.19 |
 | 22 Dec 2025 | ₹16.28 |
-| 08 Jan 2026 | ₹16.13 |
-| 29 Jan 2026 | ₹15.98 |
-| 16 Feb 2026 | ₹16.46 |
-| 08 Mar 2026 | ₹15.58 |
-| 24 Mar 2026 | ₹15.01 |
-| 15 Apr 2026 | ₹16.36 |
-| 04 May 2026 | ₹16.67 |
-| 21 May 2026 | ₹16.47 |
-| 09 Jun 2026 | ₹16.33 |
-| 29 Jun 2026 | ₹16.92 |
-| 15 Jul 2026 | ₹16.98 |
-| 03 Aug 2026 | ₹17.56 |
-| 19 Aug 2026 | ₹17.57 |
-| 07 Sep 2026 | ₹17.27 |
-| 24 Sep 2026 | ₹17.00 |
-| 14 Oct 2026 | ₹16.26 |
-| 02 Nov 2026 | ₹16.49 |
-| 22 Nov 2026 | ₹17.11 |
-| 09 Dec 2026 | ₹17.39 |
-| 29 Dec 2026 | ₹16.79 |
+| 11 Jan 2026 | ₹16.18 |
+| 01 Feb 2026 | ₹15.80 |
+| 17 Feb 2026 | ₹16.58 |
+| 09 Mar 2026 | ₹15.85 |
+| 26 Mar 2026 | ₹14.65 |
+| 16 Apr 2026 | ₹16.59 |
+| 05 May 2026 | ₹16.93 |
+| 24 May 2026 | ₹16.72 |
+| 10 Jun 2026 | ₹16.14 |
+| 30 Jun 2026 | ₹17.03 |
+| 16 Jul 2026 | ₹16.97 |
+| 04 Aug 2026 | ₹17.62 |
+| 20 Aug 2026 | ₹17.52 |
+| 08 Sep 2026 | ₹17.25 |
+| 27 Sep 2026 | ₹16.65 |
+| 15 Oct 2026 | ₹16.34 |
+| 03 Nov 2026 | ₹16.77 |
+| 24 Nov 2026 | ₹17.24 |
+| 10 Dec 2026 | ₹17.43 |
+| 30 Dec 2026 | ₹16.95 |
 
-NAV: 30 Dec '26
+NAV: 31 Dec '26
 
-₹16.79
+₹16.95
 
 Min. for SIP
 
@@ -191,7 +191,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 1Y | 3Y | 5Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +3.8% | +10.2% | +11.6% | +10.6% |
+| Fund returns | +2.7% | +10.2% | +11.2% | +10.6% |
 | Category average (Equity Large Cap) | +0.4% | +8.9% | +11.0% | +13.0% |
 | Rank (Equity Large Cap) | 19 | 16 | 19 | -- |
 
@@ -237,11 +237,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Invesco India Large Cap Fund Direct Growth to compare | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +9.32% | +12.16% | 2,355.46 |
-| Select Bandhan Large Cap Fund Direct Growth to compare | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +5.41% | +11.17% | 2,473.86 |
-| Select Nippon India Large Cap Fund Direct Growth to compare | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +0.64% | +9.46% | 59,236.23 |
-| Select DSP Large Cap Fund Direct Growth to compare | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | -1.20% | +9.21% | 7,740.28 |
-| Select HDFC Large Cap Fund Direct Growth to compare | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | -0.42% | +6.39% | 41,863.23 |
+| Select Invesco India Large Cap Fund Direct Growth to compare | [Invesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +9.39% | +12.43% | 2,355.46 |
+| Select Bandhan Large Cap Fund Direct Growth to compare | [Bandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +5.28% | +11.41% | 2,473.86 |
+| Select Nippon India Large Cap Fund Direct Growth to compare | [Nippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +0.78% | +9.77% | 59,236.23 |
+| Select DSP Large Cap Fund Direct Growth to compare | [DSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | -1.27% | +9.45% | 7,740.28 |
+| Select HDFC Large Cap Fund Direct Growth to compare | [HDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | -1.24% | +6.39% | 41,863.23 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-nifty-next-50-index-fund-direct-growth) | | | | |
@@ -347,7 +347,7 @@ Prior to joining HDFC AMC, she was associated with S.V. Ghatalia & Associates LL
 
 HDFC NIFTY Next 50 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC NIFTY Next 50 Index Fund Direct Growth fund. The fund currently has an Asset Under Man
 
-HDFC NIFTY Next 50 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC NIFTY Next 50 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹16.79.
+HDFC NIFTY Next 50 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC NIFTY Next 50 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹16.95.
 The HDFC NIFTY Next 50 Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100.
 
 ...Read more
@@ -427,13 +427,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC NIFTY Next 50 Index Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC NIFTY Next 50 Index Fund Direct Growth is 0.25% as of 31 Dec 2026...
+The Expense Ratio of HDFC NIFTY Next 50 Index Fund Direct Growth is 0.25% as of 01 Jan 2027...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC NIFTY Next 50 Index Fund Direct Growth is ₹2,816.17Cr as of 31 Dec 2026.
+of HDFC NIFTY Next 50 Index Fund Direct Growth is ₹2,816.17Cr as of 01 Jan 2027.
 
 ###
 
@@ -450,7 +450,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC NIFTY Next 50 Index Fund Direct Growth is ₹16.79 as of 30 Dec 2026.
+The NAV of HDFC NIFTY Next 50 Index Fund Direct Growth is ₹16.95 as of 31 Dec 2026.
 
 ###
 

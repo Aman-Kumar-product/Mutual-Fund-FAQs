@@ -2,7 +2,7 @@
 
 3Y annualised
 
--0.51% 1D
++0.54% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -30,50 +30,50 @@ NAV by date, 3Y range
 | 11 Nov 2024 | ₹535.46 |
 | 01 Dec 2024 | ₹542.47 |
 | 18 Dec 2024 | ₹541.41 |
-| 06 Jan 2025 | ₹536.75 |
+| 07 Jan 2025 | ₹534.76 |
 | 23 Jan 2025 | ₹522.62 |
-| 10 Feb 2025 | ₹517.05 |
+| 11 Feb 2025 | ₹516.68 |
 | 02 Mar 2025 | ₹504.00 |
-| 19 Mar 2025 | ₹522.59 |
+| 20 Mar 2025 | ₹526.45 |
 | 07 Apr 2025 | ₹517.68 |
-| 28 Apr 2025 | ₹542.90 |
+| 29 Apr 2025 | ₹541.94 |
 | 18 May 2025 | ₹554.80 |
-| 03 Jun 2025 | ₹555.65 |
+| 04 Jun 2025 | ₹557.21 |
 | 22 Jun 2025 | ₹558.24 |
-| 08 Jul 2025 | ₹566.38 |
+| 09 Jul 2025 | ₹564.95 |
 | 27 Jul 2025 | ₹555.14 |
-| 12 Aug 2025 | ₹554.59 |
+| 13 Aug 2025 | ₹554.78 |
 | 02 Sep 2025 | ₹555.22 |
-| 18 Sep 2025 | ₹567.26 |
+| 21 Sep 2025 | ₹565.05 |
 | 08 Oct 2025 | ₹565.69 |
-| 28 Oct 2025 | ₹578.30 |
+| 29 Oct 2025 | ₹576.48 |
 | 17 Nov 2025 | ₹579.08 |
-| 03 Dec 2025 | ₹577.02 |
+| 04 Dec 2025 | ₹578.24 |
 | 22 Dec 2025 | ₹579.50 |
-| 08 Jan 2026 | ₹574.43 |
-| 29 Jan 2026 | ₹570.36 |
-| 16 Feb 2026 | ₹578.85 |
-| 08 Mar 2026 | ₹552.01 |
-| 24 Mar 2026 | ₹541.37 |
-| 15 Apr 2026 | ₹560.94 |
-| 04 May 2026 | ₹559.58 |
-| 21 May 2026 | ₹551.96 |
-| 09 Jun 2026 | ₹548.19 |
-| 29 Jun 2026 | ₹564.49 |
-| 15 Jul 2026 | ₹568.41 |
-| 03 Aug 2026 | ₹576.44 |
-| 19 Aug 2026 | ₹572.87 |
-| 07 Sep 2026 | ₹565.84 |
-| 24 Sep 2026 | ₹557.73 |
-| 14 Oct 2026 | ₹551.98 |
-| 02 Nov 2026 | ₹558.85 |
-| 22 Nov 2026 | ₹583.17 |
-| 09 Dec 2026 | ₹590.85 |
-| 29 Dec 2026 | ₹579.51 |
+| 11 Jan 2026 | ₹575.89 |
+| 01 Feb 2026 | ₹565.86 |
+| 17 Feb 2026 | ₹580.62 |
+| 09 Mar 2026 | ₹556.78 |
+| 26 Mar 2026 | ₹533.51 |
+| 16 Apr 2026 | ₹563.70 |
+| 05 May 2026 | ₹565.41 |
+| 24 May 2026 | ₹557.56 |
+| 10 Jun 2026 | ₹546.88 |
+| 30 Jun 2026 | ₹566.49 |
+| 16 Jul 2026 | ₹570.89 |
+| 04 Aug 2026 | ₹577.27 |
+| 20 Aug 2026 | ₹572.89 |
+| 08 Sep 2026 | ₹562.80 |
+| 27 Sep 2026 | ₹551.04 |
+| 15 Oct 2026 | ₹553.29 |
+| 03 Nov 2026 | ₹562.89 |
+| 24 Nov 2026 | ₹589.71 |
+| 10 Dec 2026 | ₹594.11 |
+| 30 Dec 2026 | ₹582.63 |
 
-NAV: 30 Dec '26
+NAV: 31 Dec '26
 
-₹579.51
+₹582.63
 
 Min. for SIP
 
@@ -467,7 +467,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +8.2% | +15.0% | +14.2% | +14.3% |
+| Fund returns | +8.2% | +14.9% | +14.2% | +14.3% |
 | Category average (Hybrid Dynamic Asset Allocation) | +8.4% | +10.0% | +11.1% | +11.1% |
 | Rank (Hybrid Dynamic Asset Allocation) | 16 | 1 | -- | -- |
 
@@ -525,11 +525,11 @@ If you redeem within one year, returns are taxed at 20%. If you redeem after one
 
 | | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-| Select Aditya Birla Sun Life Balanced Advantage Fund Direct Growth to compare | [Aditya Birla Sun Life Balanced Advantage Fund Direct Growth](/mutual-funds/birla-sun-life-balanced-advantage-fund-direct-growth) | +6.28% | +10.39% | 10,635.04 |
-| Select ICICI Prudential Balanced Advantage Direct Growth to compare | [ICICI Prudential Balanced Advantage Direct Growth](/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth) | +5.02% | +10.03% | 77,495.02 |
-| Select DSP Dynamic Asset Allocation Fund Direct Growth to compare | [DSP Dynamic Asset Allocation Fund Direct Growth](/mutual-funds/dsp-blackrock-dynamic-asset-allocation-fund-direct-growth) | +6.23% | +9.80% | 3,970.11 |
-| Select Nippon India Balanced Advantage Fund Direct Growth to compare | [Nippon India Balanced Advantage Fund Direct Growth](/mutual-funds/nippon-india-balanced-advantage-fund-direct-growth) | +4.62% | +8.89% | 10,190.47 |
-| Select HDFC Balanced Advantage Fund Direct Growth to compare | [HDFC Balanced Advantage Fund Direct Growth](/mutual-funds/hdfc-balanced-advantage-fund-direct-growth) | +0.60% | +8.18% | 1,10,118.08 |
+| Select Aditya Birla Sun Life Balanced Advantage Fund Direct Growth to compare | [Aditya Birla Sun Life Balanced Advantage Fund Direct Growth](/mutual-funds/birla-sun-life-balanced-advantage-fund-direct-growth) | +6.62% | +10.66% | 10,635.04 |
+| Select ICICI Prudential Balanced Advantage Direct Growth to compare | [ICICI Prudential Balanced Advantage Direct Growth](/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth) | +5.01% | +10.20% | 77,495.02 |
+| Select DSP Dynamic Asset Allocation Fund Direct Growth to compare | [DSP Dynamic Asset Allocation Fund Direct Growth](/mutual-funds/dsp-blackrock-dynamic-asset-allocation-fund-direct-growth) | +6.30% | +9.95% | 3,970.11 |
+| Select Nippon India Balanced Advantage Fund Direct Growth to compare | [Nippon India Balanced Advantage Fund Direct Growth](/mutual-funds/nippon-india-balanced-advantage-fund-direct-growth) | +4.73% | +9.13% | 10,190.47 |
+| Select HDFC Balanced Advantage Fund Direct Growth to compare | [HDFC Balanced Advantage Fund Direct Growth](/mutual-funds/hdfc-balanced-advantage-fund-direct-growth) | -0.04% | +8.18% | 1,10,118.08 |
 | | | | | |
 | --- | --- | --- | --- | --- |
 | [Compare](/mutual-funds/compare/hdfc-balanced-advantage-fund-direct-growth) | | | | |
@@ -743,7 +743,7 @@ Prior to joining the HDFC AMC, he was associated with ICICI Prudential AMC.
 
 HDFC Balanced Advantage Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Anil Bamboli is the Current Fund Manager of HDFC Balanced Advantage Fund Direct Growth fund. The fund currently has an Asset Under Manag
 
-HDFC Balanced Advantage Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Anil Bamboli is the Current Fund Manager of HDFC Balanced Advantage Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹579.51.
+HDFC Balanced Advantage Fund Direct Growth is a Hybrid Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Anil Bamboli is the Current Fund Manager of HDFC Balanced Advantage Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹582.63.
 The HDFC Balanced Advantage Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 year.
 
 ...Read more
@@ -829,13 +829,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Balanced Advantage Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Balanced Advantage Fund Direct Growth is 0.65% as of 31 Dec 2026...
+The Expense Ratio of HDFC Balanced Advantage Fund Direct Growth is 0.65% as of 01 Jan 2027...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Balanced Advantage Fund Direct Growth is ₹1,10,118.08Cr as of 31 Dec 2026.
+of HDFC Balanced Advantage Fund Direct Growth is ₹1,10,118.08Cr as of 01 Jan 2027.
 
 ###
 
@@ -852,7 +852,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Balanced Advantage Fund Direct Growth is ₹579.51 as of 30 Dec 2026.
+The NAV of HDFC Balanced Advantage Fund Direct Growth is ₹582.63 as of 31 Dec 2026.
 
 ###
 

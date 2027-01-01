@@ -2,7 +2,7 @@
 
 3Y annualised
 
--0.72% 1D
++1.38% 1D
 
 Use left and right arrow keys to step through sampled data points.
 
@@ -30,50 +30,50 @@ NAV by date, 3Y range
 | 11 Nov 2024 | ₹21.25 |
 | 01 Dec 2024 | ₹22.65 |
 | 18 Dec 2024 | ₹22.44 |
-| 06 Jan 2025 | ₹21.46 |
+| 07 Jan 2025 | ₹21.21 |
 | 23 Jan 2025 | ₹19.58 |
-| 10 Feb 2025 | ₹18.11 |
+| 11 Feb 2025 | ₹17.94 |
 | 02 Mar 2025 | ₹16.74 |
-| 19 Mar 2025 | ₹19.11 |
+| 20 Mar 2025 | ₹19.36 |
 | 07 Apr 2025 | ₹19.31 |
-| 28 Apr 2025 | ₹21.90 |
+| 29 Apr 2025 | ₹21.43 |
 | 18 May 2025 | ₹24.16 |
-| 03 Jun 2025 | ₹25.87 |
+| 04 Jun 2025 | ₹26.23 |
 | 22 Jun 2025 | ₹26.56 |
-| 08 Jul 2025 | ₹26.24 |
+| 09 Jul 2025 | ₹25.81 |
 | 27 Jul 2025 | ₹23.71 |
-| 12 Aug 2025 | ₹24.08 |
+| 13 Aug 2025 | ₹24.09 |
 | 02 Sep 2025 | ₹23.90 |
-| 18 Sep 2025 | ₹25.73 |
+| 21 Sep 2025 | ₹25.43 |
 | 08 Oct 2025 | ₹25.40 |
-| 28 Oct 2025 | ₹25.28 |
+| 29 Oct 2025 | ₹25.36 |
 | 17 Nov 2025 | ₹25.40 |
-| 03 Dec 2025 | ₹24.16 |
+| 04 Dec 2025 | ₹23.98 |
 | 22 Dec 2025 | ₹24.06 |
-| 08 Jan 2026 | ₹24.49 |
-| 29 Jan 2026 | ₹24.92 |
-| 16 Feb 2026 | ₹25.13 |
-| 08 Mar 2026 | ₹25.58 |
-| 24 Mar 2026 | ₹23.66 |
-| 15 Apr 2026 | ₹26.79 |
-| 04 May 2026 | ₹27.92 |
-| 21 May 2026 | ₹28.47 |
-| 09 Jun 2026 | ₹28.53 |
-| 29 Jun 2026 | ₹30.50 |
-| 15 Jul 2026 | ₹29.95 |
-| 03 Aug 2026 | ₹30.53 |
-| 19 Aug 2026 | ₹31.60 |
-| 07 Sep 2026 | ₹32.58 |
-| 24 Sep 2026 | ₹31.08 |
-| 14 Oct 2026 | ₹30.41 |
-| 02 Nov 2026 | ₹29.69 |
-| 22 Nov 2026 | ₹29.69 |
-| 09 Dec 2026 | ₹32.69 |
-| 29 Dec 2026 | ₹31.98 |
+| 11 Jan 2026 | ₹24.52 |
+| 01 Feb 2026 | ₹24.13 |
+| 17 Feb 2026 | ₹25.33 |
+| 09 Mar 2026 | ₹25.83 |
+| 26 Mar 2026 | ₹23.09 |
+| 16 Apr 2026 | ₹27.06 |
+| 05 May 2026 | ₹28.00 |
+| 24 May 2026 | ₹29.03 |
+| 10 Jun 2026 | ₹27.97 |
+| 30 Jun 2026 | ₹30.61 |
+| 16 Jul 2026 | ₹30.10 |
+| 04 Aug 2026 | ₹30.52 |
+| 20 Aug 2026 | ₹31.63 |
+| 08 Sep 2026 | ₹32.18 |
+| 27 Sep 2026 | ₹30.50 |
+| 15 Oct 2026 | ₹30.29 |
+| 03 Nov 2026 | ₹30.29 |
+| 24 Nov 2026 | ₹29.85 |
+| 10 Dec 2026 | ₹32.70 |
+| 30 Dec 2026 | ₹32.42 |
 
-NAV: 30 Dec '26
+NAV: 31 Dec '26
 
-₹31.98
+₹32.42
 
 Min. for SIP
 
@@ -168,7 +168,7 @@ The total return of a mutual fund over a given period.
 
 | Name | 6M | 1Y | 3Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +4.8% | +34.9% | +27.8% | +38.4% |
+| Fund returns | +6.3% | +32.9% | +27.8% | +38.4% |
 | Category average (Equity Thematic) | +2.8% | +4.3% | +11.8% | +15.0% |
 | Rank (Equity Thematic) | -- | 1 | 1 | -- |
 
@@ -347,7 +347,7 @@ Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, 
 
 HDFC Defence Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Priya Ranjan is the Current Fund Manager of HDFC Defence Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,2
 
-HDFC Defence Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Priya Ranjan is the Current Fund Manager of HDFC Defence Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 30 Dec 2026 is ₹31.98.
+HDFC Defence Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Priya Ranjan is the Current Fund Manager of HDFC Defence Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹32.42.
 The HDFC Defence Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Exit load of 1%, if redeemed within 1 year.
 
 ...Read more
@@ -433,13 +433,13 @@ The term
  [Expense Ratio](https://groww.in/p/expense-ratio/) used for HDFC Defence Fund Direct Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund. 
  
-The Expense Ratio of HDFC Defence Fund Direct Growth is 0.70% as of 31 Dec 2026...
+The Expense Ratio of HDFC Defence Fund Direct Growth is 0.70% as of 01 Jan 2027...
 
 ###
 
 The AUM, short for
  [Assets Under Management](https://groww.in/p/asset-under-management/) 
-of HDFC Defence Fund Direct Growth is ₹12,530.79Cr as of 31 Dec 2026.
+of HDFC Defence Fund Direct Growth is ₹12,530.79Cr as of 01 Jan 2027.
 
 ###
 
@@ -456,7 +456,7 @@ your investment objective and risk tolerance.
 
 ###
 
-The NAV of HDFC Defence Fund Direct Growth is ₹31.98 as of 30 Dec 2026.
+The NAV of HDFC Defence Fund Direct Growth is ₹32.42 as of 31 Dec 2026.
 
 ###
 
